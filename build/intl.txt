@@ -1,0 +1,126 @@
+1|1 March 2006|St. Jakob-Park, Basel|Croatia|2–1|2–3|Friendly
+2|16 June 2006|Arena AufSchalke, Gelsenkirchen|Serbia and Montenegro|6–0|6–0|2006 FIFA World Cup
+3|5 June 2007|Camp Nou, Barcelona|Algeria|2–2|4–3|Friendly
+4|5 June 2007|Camp Nou, Barcelona|Algeria|4–2|4–3|Friendly
+5|8 July 2007|Estadio Metropolitano de Lara, Barquisimeto|Peru|2–0|4–0|2007 Copa América
+6|11 July 2007|Polideportivo Cachamay, Puerto Ordaz|Mexico|2–0|3–0|2007 Copa América
+7|16 October 2007|Estadio José Pachencho Romero, Maracaibo|Venezuela|2–0|2–0|2010 World Cup qualifying
+8|20 November 2007|Estadio El Campín, Bogotá|Colombia|1–0|1–2|2010 World Cup qualifying
+9|4 June 2008|Qualcomm Stadium, San Diego|Mexico|2–0|4–1|Friendly
+10|11 October 2008|Estadio Monumental, Buenos Aires|Uruguay|1–0|2–1|2010 World Cup qualifying
+11|11 February 2009|Stade Vélodrome, Marseille|France|2–0|2–0|Friendly
+12|28 March 2009|Estadio Monumental, Buenos Aires|Venezuela|1–0|4–0|2010 World Cup qualifying
+13|14 November 2009|Estadio Vicente Calderón, Madrid|Spain|1–1|1–2|Friendly
+14|7 September 2010|Estadio Monumental, Buenos Aires|Spain|1–0|4–1|Friendly
+15|17 November 2010|Khalifa International Stadium, Doha|Brazil|1–0|1–0|Friendly
+16|9 February 2011|Stade de Genève, Geneva|Portugal|2–1|2–1|Friendly
+17|20 June 2011|Estadio Monumental, Buenos Aires|Albania|2–0|4–0|Friendly
+18|7 October 2011|Estadio Monumental, Buenos Aires|Chile|2–0|4–1|2014 World Cup qualifying
+19|15 November 2011|Estadio Metropolitano Roberto Meléndez, Barranquilla|Colombia|1–1|2–1|2014 World Cup qualifying
+20|29 February 2012|Stade de Suisse, Bern|Switzerland|1–0|3–1|Friendly
+21|29 February 2012|Stade de Suisse, Bern|Switzerland|2–1|3–1|Friendly
+22|29 February 2012|Stade de Suisse, Bern|Switzerland|3–1|3–1|Friendly
+23|2 June 2012|Estadio Monumental, Buenos Aires|Ecuador|3–0|4–0|2014 World Cup qualifying
+24|9 June 2012|MetLife Stadium, East Rutherford|Brazil|1–1|4–3|Friendly
+25|9 June 2012|MetLife Stadium, East Rutherford|Brazil|2–1|4–3|Friendly
+26|9 June 2012|MetLife Stadium, East Rutherford|Brazil|4–3|4–3|Friendly
+27|15 August 2012|Waldstadion, Frankfurt|Germany|2–0|3–1|Friendly
+28|7 September 2012|Estadio Mario Alberto Kempes, Córdoba|Paraguay|3–1|3–1|2014 World Cup qualifying
+29|12 October 2012|Estadio Malvinas Argentinas, Mendoza|Uruguay|1–0|3–0|2014 World Cup qualifying
+30|12 October 2012|Estadio Malvinas Argentinas, Mendoza|Uruguay|3–0|3–0|2014 World Cup qualifying
+31|16 October 2012|Estadio Nacional, Santiago|Chile|1–0|2–1|2014 World Cup qualifying
+32|22 March 2013|Estadio Monumental, Buenos Aires|Venezuela|2–0|3–0|2014 World Cup qualifying
+33|14 June 2013|Estadio Nacional Mateo Flores, Guatemala City|Guatemala|1–0|4–0|Friendly
+34|14 June 2013|Estadio Nacional Mateo Flores, Guatemala City|Guatemala|3–0|4–0|Friendly
+35|14 June 2013|Estadio Nacional Mateo Flores, Guatemala City|Guatemala|4–0|4–0|Friendly
+36|10 September 2013|Estadio Defensores del Chaco, Asunción|Paraguay|1–0|5–2|2014 World Cup qualifying
+37|10 September 2013|Estadio Defensores del Chaco, Asunción|Paraguay|4–1|5–2|2014 World Cup qualifying
+38|7 June 2014|Estadio Ciudad de La Plata, La Plata|Slovenia|2–0|2–0|Friendly
+39|15 June 2014|Maracanã, Rio de Janeiro|Bosnia and Herzegovina|2–0|2–1|2014 FIFA World Cup
+40|21 June 2014|Mineirão, Belo Horizonte|Iran|1–0|1–0|2014 FIFA World Cup
+41|25 June 2014|Beira-Rio, Porto Alegre|Nigeria|1–0|3–2|2014 FIFA World Cup
+42|25 June 2014|Beira-Rio, Porto Alegre|Nigeria|2–1|3–2|2014 FIFA World Cup
+43|14 October 2014|Hong Kong Stadium, Hong Kong|Hong Kong|5–0|7–0|Friendly
+44|14 October 2014|Hong Kong Stadium, Hong Kong|Hong Kong|7–0|7–0|Friendly
+45|12 November 2014|Upton Park, London|Croatia|2–1|2–1|Friendly
+46|13 June 2015|Estadio La Portada, La Serena|Paraguay|2–0|2–2|2015 Copa América
+47|4 September 2015|BBVA Compass Stadium, Houston|Bolivia|5–0|7–0|Friendly
+48|4 September 2015|BBVA Compass Stadium, Houston|Bolivia|6–0|7–0|Friendly
+49|8 September 2015|AT&T Stadium, Arlington|Mexico|2–2|2–2|Friendly
+50|29 March 2016|Estadio Mario Alberto Kempes, Córdoba|Bolivia|2–0|2–0|2018 World Cup qualifying
+51|10 June 2016|Soldier Field, Chicago|Panama|2–0|5–0|Copa América Centenario
+52|10 June 2016|Soldier Field, Chicago|Panama|3–0|5–0|Copa América Centenario
+53|10 June 2016|Soldier Field, Chicago|Panama|4–0|5–0|Copa América Centenario
+54|18 June 2016|Gillette Stadium, Foxborough|Venezuela|3–0|4–1|Copa América Centenario
+55|21 June 2016|NRG Stadium, Houston|United States|2–0|4–0|Copa América Centenario
+56|1 September 2016|Estadio Malvinas Argentinas, Mendoza|Uruguay|1–0|1–0|2018 World Cup qualifying
+57|15 November 2016|Estadio San Juan del Bicentenario, San Juan|Colombia|1–0|3–0|2018 World Cup qualifying
+58|23 March 2017|Estadio Monumental, Buenos Aires|Chile|1–0|1–0|2018 World Cup qualifying
+59|10 October 2017|Estadio Olímpico Atahualpa, Quito|Ecuador|1–1|3–1|2018 World Cup qualifying
+60|10 October 2017|Estadio Olímpico Atahualpa, Quito|Ecuador|2–1|3–1|2018 World Cup qualifying
+61|10 October 2017|Estadio Olímpico Atahualpa, Quito|Ecuador|3–1|3–1|2018 World Cup qualifying
+62|29 May 2018|La Bombonera, Buenos Aires|Haiti|1–0|4–0|Friendly
+63|29 May 2018|La Bombonera, Buenos Aires|Haiti|2–0|4–0|Friendly
+64|29 May 2018|La Bombonera, Buenos Aires|Haiti|3–0|4–0|Friendly
+65|26 June 2018|Krestovsky Stadium, Saint Petersburg|Nigeria|1–0|2–1|2018 FIFA World Cup
+66|7 June 2019|Estadio San Juan del Bicentenario, San Juan|Nicaragua|1–0|5–1|Friendly
+67|7 June 2019|Estadio San Juan del Bicentenario, San Juan|Nicaragua|2–0|5–1|Friendly
+68|19 June 2019|Mineirão, Belo Horizonte|Paraguay|1–1|1–1|2019 Copa América
+69|15 November 2019|King Saud University Stadium, Riyadh|Brazil|1–0|1–0|Superclásico de las Américas
+70|18 November 2019|Bloomfield Stadium, Tel Aviv|Uruguay|2–2|2–2|Friendly
+71|8 October 2020|La Bombonera, Buenos Aires|Ecuador|1–0|1–0|2022 World Cup qualifying
+72|3 June 2021|Estadio Único Madre de Ciudades, Santiago del Estero|Chile|1–0|1–1|2022 World Cup qualifying
+73|14 June 2021|Estádio Nilton Santos, Rio de Janeiro|Chile|1–0|1–1|2021 Copa América
+74|28 June 2021|Arena Pantanal, Cuiabá|Bolivia|2–0|4–1|2021 Copa América
+75|28 June 2021|Arena Pantanal, Cuiabá|Bolivia|3–0|4–1|2021 Copa América
+76|3 July 2021|Estádio Olímpico Pedro Ludovico, Goiânia|Ecuador|3–0|3–0|2021 Copa América
+77|9 September 2021|Estadio Monumental, Buenos Aires|Bolivia|1–0|3–0|2022 World Cup qualifying
+78|9 September 2021|Estadio Monumental, Buenos Aires|Bolivia|2–0|3–0|2022 World Cup qualifying
+79|9 September 2021|Estadio Monumental, Buenos Aires|Bolivia|3–0|3–0|2022 World Cup qualifying
+80|10 October 2021|Estadio Monumental, Buenos Aires|Uruguay|1–0|3–0|2022 World Cup qualifying
+81|25 March 2022|La Bombonera, Buenos Aires|Venezuela|3–0|3–0|2022 World Cup qualifying
+82|5 June 2022|Estadio El Sadar, Pamplona|Estonia|1–0|5–0|Friendly
+83|5 June 2022|Estadio El Sadar, Pamplona|Estonia|2–0|5–0|Friendly
+84|5 June 2022|Estadio El Sadar, Pamplona|Estonia|3–0|5–0|Friendly
+85|5 June 2022|Estadio El Sadar, Pamplona|Estonia|4–0|5–0|Friendly
+86|5 June 2022|Estadio El Sadar, Pamplona|Estonia|5–0|5–0|Friendly
+87|23 September 2022|Hard Rock Stadium, Miami Gardens|Honduras|2–0|3–0|Friendly
+88|23 September 2022|Hard Rock Stadium, Miami Gardens|Honduras|3–0|3–0|Friendly
+89|27 September 2022|Red Bull Arena, Harrison|Jamaica|2–0|3–0|Friendly
+90|27 September 2022|Red Bull Arena, Harrison|Jamaica|3–0|3–0|Friendly
+91|16 November 2022|Mohammed bin Zayed Stadium, Abu Dhabi|United Arab Emirates|4–0|5–0|Friendly
+92|22 November 2022|Lusail Stadium, Lusail|Saudi Arabia|1–0|1–2|2022 FIFA World Cup
+93|26 November 2022|Lusail Stadium, Lusail|Mexico|1–0|2–0|2022 FIFA World Cup
+94|3 December 2022|Ahmad bin Ali Stadium, Al Rayyan|Australia|1–0|2–1|2022 FIFA World Cup
+95|9 December 2022|Lusail Stadium, Lusail|Netherlands|2–0|2–2 (a.e.t.), won 4–3 on pens|2022 FIFA World Cup
+96|13 December 2022|Lusail Stadium, Lusail|Croatia|1–0|3–0|2022 FIFA World Cup
+97|18 December 2022|Lusail Stadium, Lusail|France|1–0|3–3 (a.e.t.), won 4–2 on pens|2022 FIFA World Cup
+98|18 December 2022|Lusail Stadium, Lusail|France|3–2|3–3 (a.e.t.), won 4–2 on pens|2022 FIFA World Cup
+99|23 March 2023|Estadio Monumental, Buenos Aires|Panama|2–0|2–0|Friendly
+100|28 March 2023|Estadio Único Madre de Ciudades, Santiago del Estero|Curaçao|1–0|7–0|Friendly
+101|28 March 2023|Estadio Único Madre de Ciudades, Santiago del Estero|Curaçao|3–0|7–0|Friendly
+102|28 March 2023|Estadio Único Madre de Ciudades, Santiago del Estero|Curaçao|5–0|7–0|Friendly
+103|15 June 2023|Workers' Stadium, Beijing|Australia|1–0|2–0|Friendly
+104|7 September 2023|Estadio Monumental, Buenos Aires|Ecuador|1–0|1–0|2026 World Cup qualifying
+105|17 October 2023|Estadio Nacional, Lima|Peru|1–0|2–0|2026 World Cup qualifying
+106|17 October 2023|Estadio Nacional, Lima|Peru|2–0|2–0|2026 World Cup qualifying
+107|14 June 2024|Commanders Field, Landover|Guatemala|1–1|4–1|Friendly
+108|14 June 2024|Commanders Field, Landover|Guatemala|4–1|4–1|Friendly
+109|9 July 2024|MetLife Stadium, East Rutherford|Canada|2–0|2–0|2024 Copa América
+110|15 October 2024|Estadio Monumental, Buenos Aires|Bolivia|1–0|6–0|2026 World Cup qualifying
+111|15 October 2024|Estadio Monumental, Buenos Aires|Bolivia|5–0|6–0|2026 World Cup qualifying
+112|15 October 2024|Estadio Monumental, Buenos Aires|Bolivia|6–0|6–0|2026 World Cup qualifying
+113|4 September 2025|Estadio Monumental, Buenos Aires|Venezuela|1–0|3–0|2026 World Cup qualifying
+114|4 September 2025|Estadio Monumental, Buenos Aires|Venezuela|3–0|3–0|2026 World Cup qualifying
+115|14 November 2025|Estádio 11 de Novembro, Luanda|Angola|2–0|2–0|Friendly
+116|31 March 2026|La Bombonera, Buenos Aires|Zambia|2–0|5–0|Friendly
+117|9 June 2026|Jordan–Hare Stadium, Auburn|Iceland|2–0|3–0|Friendly
+118|16 June 2026|Arrowhead Stadium, Kansas City|Algeria|1–0|3–0|2026 FIFA World Cup
+119|16 June 2026|Arrowhead Stadium, Kansas City|Algeria|2–0|3–0|2026 FIFA World Cup
+120|16 June 2026|Arrowhead Stadium, Kansas City|Algeria|3–0|3–0|2026 FIFA World Cup
+121|22 June 2026|AT&T Stadium, Arlington|Austria|1–0|2–0|2026 FIFA World Cup
+122|22 June 2026|AT&T Stadium, Arlington|Austria|2–0|2–0|2026 FIFA World Cup
+123|27 June 2026|AT&T Stadium, Arlington|Jordan|3–1|3–1|2026 FIFA World Cup
+124|3 July 2026|Hard Rock Stadium, Miami Gardens|Cape Verde|1–0|3–2 (a.e.t.)|2026 FIFA World Cup
+125|7 July 2026|Mercedes-Benz Stadium, Atlanta|Egypt|2–2|3–2|2026 FIFA World Cup
+126|6 October 2026|Estadio Monumental, Buenos Aires|Benin|3–0|3–0|Friendly

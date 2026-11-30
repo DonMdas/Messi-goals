@@ -1,0 +1,937 @@
+937|83|2-1|New England|A|W|Left foot|Inside box|Telasco Segovia|1 Nov 2026|MLS
+936|60|3-1|Atlanta United|A|W|Left foot|Inside box|Luis Suárez|17 Oct 2026|MLS
+935|56|3-1|Atlanta United|A|W|Left foot|Inside box|Germán Berterame|17 Oct 2026|MLS
+934|60|4-0|DC United|H|W|Left foot|Inside box|Rodrigo De Paul|10 Oct 2026|MLS
+933|47|4-0|DC United|H|W|Left foot|Inside box|Luis Suárez|10 Oct 2026|MLS
+932|71|3-0|Benin|H|W|Left foot|Penalty|-|6 Oct 2026|International Friendly
+931|33|1-2|Columbus|A|L|Left foot|Free kick|-|27 Sep 2026|MLS
+930|24|2-2|San Diego|H|D|Left foot|Free kick|-|20 Sep 2026|MLS
+929|24|2-0|Cruz Azul|H|W|Header|Inside box|Luis Suárez|16 Sep 2026|Campeones Cup Final
+928|62|2-2|Nashville SC|H|D|Left foot|Outside box|Rodrigo De Paul|12 Sep 2026|MLS
+927|90+6|7-1|Montreal|H|W|Left foot|Free kick|-|29 Aug 2026|MLS
+926|83|7-1|Montreal|H|W|Left foot|Inside box|Rodrigo De Paul|29 Aug 2026|MLS
+925|52|7-1|Montreal|H|W|Right foot|Inside box|-|29 Aug 2026|MLS
+924|40|7-1|Montreal|H|W|Left foot|Free kick|-|29 Aug 2026|MLS
+923|82|1-2|Toronto|H|L|Left foot|Inside box|Rodrigo De Paul|22 Aug 2026|MLS
+922|26|2-2|Philadelphia Union|A|D|Left foot|Inside box|Ian Fray|19 Aug 2026|MLS
+921|44|4-2|San Luis|H|W|Left foot|Inside box|Noah Allen|5 Aug 2026|Leagues Cup Group
+920|11|4-2|San Luis|H|W|Left foot|Inside box|Noah Allen|5 Aug 2026|Leagues Cup Group
+919|83|3-2|Egypt|N|W|Left foot|Inside box|Gonzalo Montiel|7 Jul 2026|World Cup Round of 16
+918|29|3-2|Cape Verde|N|W|Left foot|Inside box|Lisandro Martínez|3 Jul 2026|World Cup Round of 32
+917|80|3-1|Jordan|N|W|Left foot|Free kick|-|27 Jun 2026|World Cup Group
+916|90+5|2-0|Austria|N|W|Left foot|Inside box|-|22 Jun 2026|World Cup Group
+915|38|2-0|Austria|N|W|Left foot|Inside box|Facundo Medina|22 Jun 2026|World Cup Group
+914|76|3-0|Algeria|N|W|Left foot|Inside box|Nicolás González|16 Jun 2026|World Cup Group
+913|60|3-0|Algeria|N|W|Right foot|Inside box|-|16 Jun 2026|World Cup Group
+912|17|3-0|Algeria|N|W|Left foot|Outside box|Rodrigo De Paul|16 Jun 2026|World Cup Group
+911|72|3-0|Iceland|N|W|Left foot|Penalty|-|9 Jun 2026|International Friendly
+910|31|2-0|Portland Timbers|H|W|Left foot|Inside box|Telasco Segovia|17 May 2026|MLS
+909|55|5-3|FC Cincinnati|A|W|Left foot|Inside box|Rodrigo De Paul|13 May 2026|MLS
+908|24|5-3|FC Cincinnati|A|W|Right foot|Inside box|-|13 May 2026|MLS
+907|75|4-2|Toronto|A|W|Left foot|Inside box|Rodrigo De Paul|9 May 2026|MLS
+906|33|3-4|Orlando City|H|L|Left foot|Outside box|Luis Suárez|2 May 2026|MLS
+905|79|3-2|Colorado Rapids|A|W|Left foot|Inside box|Rodrigo De Paul|18 Apr 2026|MLS
+904|18|3-2|Colorado Rapids|A|W|Left foot|Penalty|-|18 Apr 2026|MLS
+903|10|2-2|Austin|H|D|Header|Inside box|Ian Fray|4 Apr 2026|MLS
+902|43|5-0|Zambia|H|W|Left foot|Inside box|Alexis Mac Allister|31 Mar 2026|International Friendly
+901|61|3-2|New York City|A|W|Left foot|Free kick|-|22 Mar 2026|MLS
+900|7|1-1|Nashville SC|H|D|Left foot|Inside box|Sergio Reguilón|18 Mar 2026|Champions Cup Round of 16
+899|27|2-1|DC United|A|W|Left foot|Inside box|Mateo Silvetti|7 Mar 2026|MLS
+898|90|4-2|Orlando City|A|W|Left foot|Free kick|-|1 Mar 2026|MLS
+897|57|4-2|Orlando City|A|W|Left foot|Outside box|Telasco Segovia|1 Mar 2026|MLS
+896|19|4-0|FC Cincinnati|A|W|Header|Inside box|Mateo Silvetti|23 Nov 2025|MLS Cup Quarter-final
+895|82|2-0|Angola|A|W|Left foot|Inside box|Lautaro Martínez|14 Nov 2025|International Friendly
+894|39|4-0|Nashville SC|H|W|Left foot|Outside box|Mateo Silvetti|8 Nov 2025|MLS Cup Round of 16
+893|10|4-0|Nashville SC|H|W|Left foot|Outside box|-|8 Nov 2025|MLS Cup Round of 16
+892|89|1-2|Nashville SC|A|L|Left foot|Inside box|Rodrigo De Paul|1 Nov 2025|MLS Cup Round of 16
+891|90+6|3-1|Nashville SC|H|W|Left foot|Inside box|-|24 Oct 2025|MLS Cup Round of 16
+890|19|3-1|Nashville SC|H|W|Header|Inside box|Luis Suárez|24 Oct 2025|MLS Cup Round of 16
+889|81|5-2|Nashville SC|A|W|Left foot|Inside box|Ian Fray|18 Oct 2025|MLS
+888|63|5-2|Nashville SC|A|W|Left foot|Penalty|-|18 Oct 2025|MLS
+887|34|5-2|Nashville SC|A|W|Left foot|Outside box|Jordi Alba|18 Oct 2025|MLS
+886|87|4-0|Atlanta United|H|W|Left foot|Inside box|Jordi Alba|12 Oct 2025|MLS
+885|39|4-0|Atlanta United|H|W|Left foot|Inside box|Baltasar Rodríguez|12 Oct 2025|MLS
+884|86|4-0|New York City|A|W|Right foot|Inside box|Marcelo Weigandt|24 Sep 2025|MLS
+883|74|4-0|New York City|A|W|Left foot|Inside box|Sergio Busquets|24 Sep 2025|MLS
+882|85|3-2|DC United|H|W|Left foot|Outside box|Sergio Busquets|20 Sep 2025|MLS
+881|66|3-2|DC United|H|W|Left foot|Inside box|Jordi Alba|20 Sep 2025|MLS
+880|41|3-1|Seattle Sounders|H|W|Left foot|Inside box|Jordi Alba|16 Sep 2025|MLS
+879|80|3-0|Venezuela|H|W|Left foot|Inside box|Thiago Almada|4 Sep 2025|World Cup Qualifier
+878|39|3-0|Venezuela|H|W|Left foot|Inside box|Julián Álvarez|4 Sep 2025|World Cup Qualifier
+877|88|3-1|Orlando City|H|W|Left foot|Inside box|Jordi Alba|27 Aug 2025|Leagues Cup Semi-final
+876|77|3-1|Orlando City|H|W|Left foot|Penalty|-|27 Aug 2025|Leagues Cup Semi-final
+875|84|3-1|LA Galaxy|H|W|Left foot|Outside box|Rodrigo De Paul|16 Aug 2025|MLS
+874|75|5-1|New York Red Bulls|A|W|Left foot|Inside box|Luis Suárez|19 Jul 2025|MLS
+873|60|5-1|New York Red Bulls|A|W|Left foot|Inside box|Sergio Busquets|19 Jul 2025|MLS
+872|62|2-1|Nashville SC|H|W|Left foot|Inside box|-|13 Jul 2025|MLS
+871|17|2-1|Nashville SC|H|W|Left foot|Free kick|-|13 Jul 2025|MLS
+870|38|2-1|New England|A|W|Left foot|Outside box|Sergio Busquets|10 Jul 2025|MLS
+869|27|2-1|New England|A|W|Left foot|Inside box|-|10 Jul 2025|MLS
+868|62|4-1|Montreal|A|W|Left foot|Inside box|-|5 Jul 2025|MLS
+867|40|4-1|Montreal|A|W|Left foot|Inside box|Luis Suárez|5 Jul 2025|MLS
+866|54|2-1|FC Porto|N|W|Left foot|Free kick|-|19 Jun 2025|Club World Cup Group
+865|24|5-1|Columbus|H|W|Left foot|Inside box|Sergio Busquets|31 May 2025|MLS
+864|15|5-1|Columbus|H|W|Left foot|Outside box|-|31 May 2025|MLS
+863|87|4-2|Montreal|H|W|Left foot|Inside box|Luis Suárez|28 May 2025|MLS
+862|27|4-2|Montreal|H|W|Left foot|Outside box|Sergio Busquets|28 May 2025|MLS
+861|87|3-3|Philadelphia Union|A|D|Left foot|Free kick|-|24 May 2025|MLS
+860|48|1-4|Minnesota United|A|L|Left foot|Inside box|Jordi Alba|10 May 2025|MLS
+859|67|4-1|New York Red Bulls|H|W|Left foot|Inside box|Telasco Segovia|3 May 2025|MLS
+858|84|3-1|LAFC|H|W|Left foot|Penalty|-|9 Apr 2025|Champions Cup Quarter-final
+857|35|3-1|LAFC|H|W|Left foot|Inside box|-|9 Apr 2025|Champions Cup Quarter-final
+856|45+5|1-1|Toronto|H|D|Left foot|Inside box|Telasco Segovia|7 Apr 2025|MLS
+855|57|2-1|Philadelphia Union|H|W|Right foot|Inside box|Luis Suárez|29 Mar 2025|MLS
+854|20|2-1|Atlanta United|A|W|Left foot|Inside box|-|16 Mar 2025|MLS
+853|90+2|2-0|Cavalier|A|W|Left foot|Inside box|Santiago Morales|13 Mar 2025|Champions Cup Round of 16
+852|19|3-1|Sporting Kansas City|H|W|Left foot|Inside box|Luis Suárez|25 Feb 2025|Champions Cup Round of 32
+851|56|1-0|Sporting Kansas City|A|W|Right foot|Inside box|Sergio Busquets|19 Feb 2025|Champions Cup Round of 32
+850|65|2-3|Atlanta United|H|L|Header|Inside box|Marcelo Weigandt|9 Nov 2024|MLS Cup Round of 16
+849|89|6-2|New England|H|W|Left foot|Inside box|Luis Suárez|19 Oct 2024|MLS
+848|81|6-2|New England|H|W|Left foot|Inside box|Jordi Alba|19 Oct 2024|MLS
+847|78|6-2|New England|H|W|Left foot|Outside box|Luis Suárez|19 Oct 2024|MLS
+846|86|6-0|Bolivia|H|W|Left foot|Inside box|Nico Paz|15 Oct 2024|World Cup Qualifier
+845|84|6-0|Bolivia|H|W|Right foot|Inside box|Exequiel Palacios|15 Oct 2024|World Cup Qualifier
+844|19|6-0|Bolivia|H|W|Left foot|Inside box|Lautaro Martínez|15 Oct 2024|World Cup Qualifier
+843|45+5|3-2|Columbus|A|W|Left foot|Free kick|-|2 Oct 2024|MLS
+842|45|3-2|Columbus|A|W|Left foot|Inside box|-|2 Oct 2024|MLS
+841|67|1-1|Charlotte FC|H|D|Left foot|Outside box|Marcelo Weigandt|29 Sep 2024|MLS
+840|30|3-1|Philadelphia Union|H|W|Left foot|Inside box|Jordi Alba|14 Sep 2024|MLS
+839|26|3-1|Philadelphia Union|H|W|Right foot|Inside box|Luis Suárez|14 Sep 2024|MLS
+838|51|2-0|Canada|N|W|Left foot|Inside box|Enzo Fernández|9 Jul 2024|Copa America Semi-final
+837|77|4-1|Guatemala|N|W|Left foot|Inside box|Ángel Di María|14 Jun 2024|International Friendly
+836|12|4-1|Guatemala|N|W|Left foot|Inside box|-|14 Jun 2024|International Friendly
+835|25|3-3|St. Louis City|H|D|Left foot|Inside box|Jordi Alba|1 Jun 2024|MLS
+834|62|1-3|Atlanta United|H|L|Left foot|Outside box|Sergio Busquets|29 May 2024|MLS
+833|51|6-2|New York Red Bulls|H|W|Left foot|Inside box|Luis Suárez|4 May 2024|MLS
+832|67|4-1|New England|A|W|Left foot|Inside box|Sergio Busquets|27 Apr 2024|MLS
+831|32|4-1|New England|A|W|Left foot|Inside box|Robert Taylor|27 Apr 2024|MLS
+830|81|3-1|Nashville SC|H|W|Left foot|Penalty|-|20 Apr 2024|MLS
+829|11|3-1|Nashville SC|H|W|Left foot|Inside box|Luis Suárez|20 Apr 2024|MLS
+828|51|3-2|Sporting Kansas City|A|W|Left foot|Outside box|David Ruiz|13 Apr 2024|MLS
+827|58|2-2|Colorado Rapids|H|D|Left foot|Inside box|Franco Negri|6 Apr 2024|MLS
+826|23|3-1|Nashville SC|H|W|Left foot|Inside box|Diego Gómez|13 Mar 2024|Champions Cup Round of 16
+825|52|2-2|Nashville SC|A|D|Left foot|Outside box|Luis Suárez|7 Mar 2024|Champions Cup Round of 16
+824|62|5-0|Orlando City|H|W|Header|Inside box|Luis Suárez|2 Mar 2024|MLS
+823|57|5-0|Orlando City|H|W|Other|Inside box|-|2 Mar 2024|MLS
+822|90+2|1-1|LA Galaxy|A|D|Left foot|Inside box|Jordi Alba|25 Feb 2024|MLS
+821|42|2-0|Peru|A|W|Left foot|Inside box|Enzo Fernández|17 Oct 2023|World Cup Qualifier
+820|32|2-0|Peru|A|W|Left foot|Inside box|Nicolás González|17 Oct 2023|World Cup Qualifier
+819|78|1-0|Ecuador|H|W|Left foot|Free kick|-|7 Sep 2023|World Cup Qualifier
+818|89|2-0|New York Red Bulls|A|W|Left foot|Inside box|Benjamin Cremaschi|26 Aug 2023|MLS
+817|23|1-1|Nashville SC|A|D|Left foot|Outside box|-|19 Aug 2023|Leagues Cup Final
+816|20|4-1|Philadelphia Union|A|W|Left foot|Outside box|Josef Martínez|15 Aug 2023|Leagues Cup Semi-final
+815|86|4-0|Charlotte FC|H|W|Left foot|Inside box|Leonardo Campana|12 Aug 2023|Leagues Cup Quarter-final
+814|85|4-4|FC Dallas|A|D|Left foot|Free kick|-|6 Aug 2023|Leagues Cup Round of 16
+813|6|4-4|FC Dallas|A|D|Left foot|Outside box|Jordi Alba|6 Aug 2023|Leagues Cup Round of 16
+812|72|3-1|Orlando City|H|W|Right foot|Inside box|Josef Martínez|2 Aug 2023|Leagues Cup Round of 32
+811|7|3-1|Orlando City|H|W|Left foot|Inside box|Robert Taylor|2 Aug 2023|Leagues Cup Round of 32
+810|22|4-0|Atlanta United|H|W|Right foot|Inside box|Robert Taylor|25 Jul 2023|Leagues Cup Group
+809|8|4-0|Atlanta United|H|W|Right foot|Inside box|-|25 Jul 2023|Leagues Cup Group
+808|90+4|2-1|Cruz Azul|H|W|Left foot|Free kick|-|21 Jul 2023|Leagues Cup Group
+807|2|2-0|Australia|N|W|Left foot|Outside box|Enzo Fernández|15 Jun 2023|International Friendly
+806|59|1-1|Strasbourg|A|D|Left foot|Inside box|Kylian Mbappé|27 May 2023|Ligue 1
+805|40|3-1|Lens|H|W|Left foot|Inside box|Kylian Mbappé|15 Apr 2023|Ligue 1
+804|26|2-0|Nice|A|W|Left foot|Inside box|Nuno Mendes|8 Apr 2023|Ligue 1
+803|37|7-0|Curaçao|H|W|Left foot|Inside box|Giovani Lo Celso|28 Mar 2023|International Friendly
+802|33|7-0|Curaçao|H|W|Left foot|Inside box|Nicolás González|28 Mar 2023|International Friendly
+801|20|7-0|Curaçao|H|W|Right foot|Inside box|Giovani Lo Celso|28 Mar 2023|International Friendly
+800|89|2-0|Panama|H|W|Left foot|Free kick|-|23 Mar 2023|International Friendly
+799|12|4-2|Nantes|H|W|Left foot|Inside box|-|4 Mar 2023|Ligue 1
+798|29|3-0|Marseille|A|W|Right foot|Inside box|Kylian Mbappé|26 Feb 2023|Ligue 1
+797|90+5|4-3|Lille|H|W|Left foot|Free kick|-|19 Feb 2023|Ligue 1
+796|58|2-1|Toulouse|H|W|Left foot|Outside box|Achraf Hakimi|4 Feb 2023|Ligue 1
+795|72|3-1|Montpellier|A|W|Left foot|Inside box|Fabián Ruiz|1 Feb 2023|Ligue 1
+794|72|2-0|Angers|H|W|Right foot|Inside box|Nordi Mukiele|11 Jan 2023|Ligue 1
+793|109|3-3|France|N|D|Right foot|Inside box|-|18 Dec 2022|World Cup Final
+792|23|3-3|France|N|D|Left foot|Penalty|-|18 Dec 2022|World Cup Final
+791|34|3-0|Croatia|N|W|Left foot|Penalty|-|13 Dec 2022|World Cup Semi-final
+790|73|2-2|Netherlands|N|D|Left foot|Penalty|-|9 Dec 2022|World Cup Quarter-final
+789|35|2-1|Australia|N|W|Left foot|Inside box|Nicolás Otamendi|3 Dec 2022|World Cup Round of 16
+788|64|2-0|Mexico|N|W|Left foot|Outside box|Ángel Di María|26 Nov 2022|World Cup Group
+787|10|1-2|Saudi Arabia|N|L|Left foot|Penalty|-|22 Nov 2022|World Cup Group
+786|44|5-0|United Arab Emirates|A|W|Right foot|Inside box|Ángel Di María|16 Nov 2022|International Friendly
+785|55|4-3|Troyes|H|W|Left foot|Outside box|Sergio Ramos|29 Oct 2022|Ligue 1
+784|45|7-2|Maccabi Haifa|H|W|Left foot|Outside box|Kylian Mbappé|25 Oct 2022|Champions League Group
+783|19|7-2|Maccabi Haifa|H|W|Left foot|Inside box|Kylian Mbappé|25 Oct 2022|Champions League Group
+782|79|3-0|Ajaccio|A|W|Left foot|Inside box|Kylian Mbappé|21 Oct 2022|Ligue 1
+781|22|1-1|Benfica|A|D|Left foot|Outside box|Neymar|5 Oct 2022|Champions League Group
+780|28|2-1|Nice|H|W|Left foot|Free kick|-|1 Oct 2022|Ligue 1
+779|89|3-0|Jamaica|N|W|Left foot|Free kick|-|27 Sep 2022|International Friendly
+778|86|3-0|Jamaica|N|W|Left foot|Outside box|Giovani Lo Celso|27 Sep 2022|International Friendly
+777|69|3-0|Honduras|N|W|Left foot|Outside box|-|23 Sep 2022|International Friendly
+776|45+2|3-0|Honduras|N|W|Left foot|Penalty|-|23 Sep 2022|International Friendly
+775|5|1-0|Lyon|A|W|Left foot|Inside box|Neymar|18 Sep 2022|Ligue 1
+774|37|3-1|Maccabi Haifa|A|W|Left foot|Inside box|-|14 Sep 2022|Champions League Group
+773|28|7-1|Lille|A|W|Right foot|Inside box|Nuno Mendes|21 Aug 2022|Ligue 1
+772|86|5-0|Clermont Foot|A|W|Left foot|Inside box|Leandro Paredes|6 Aug 2022|Ligue 1
+771|80|5-0|Clermont Foot|A|W|Left foot|Inside box|Neymar|6 Aug 2022|Ligue 1
+770|22|4-0|Nantes|N|W|Right foot|Inside box|-|31 Jul 2022|Trophée des Champions Final
+769|76|5-0|Estonia|N|W|Left foot|Inside box|-|5 Jun 2022|International Friendly
+768|71|5-0|Estonia|N|W|Right foot|Inside box|-|5 Jun 2022|International Friendly
+767|47|5-0|Estonia|N|W|Left foot|Inside box|Nahuel Molina|5 Jun 2022|International Friendly
+766|45|5-0|Estonia|N|W|Left foot|Inside box|Papu Gómez|5 Jun 2022|International Friendly
+765|8|5-0|Estonia|N|W|Left foot|Penalty|-|5 Jun 2022|International Friendly
+764|20|4-0|Montpellier|A|W|Left foot|Inside box|Kylian Mbappé|14 May 2022|Ligue 1
+763|6|4-0|Montpellier|A|W|Left foot|Inside box|Kylian Mbappé|14 May 2022|Ligue 1
+762|68|1-1|Lens|H|D|Left foot|Outside box|Neymar|23 Apr 2022|Ligue 1
+761|73|5-1|Lorient|H|W|Left foot|Inside box|Kylian Mbappé|3 Apr 2022|Ligue 1
+760|82|3-0|Venezuela|H|W|Right foot|Inside box|Ángel Di María|26 Mar 2022|World Cup Qualifier
+759|38|5-1|Lille|A|W|Left foot|Inside box|-|6 Feb 2022|Ligue 1
+758|76|4-1|Club Brugge|H|W|Left foot|Penalty|-|7 Dec 2021|Champions League Group
+757|38|4-1|Club Brugge|H|W|Left foot|Outside box|Kylian Mbappé|7 Dec 2021|Champions League Group
+756|87|3-1|Nantes|H|W|Left foot|Outside box|Kylian Mbappé|20 Nov 2021|Ligue 1
+755|74|3-2|RB Leipzig|H|W|Left foot|Penalty|-|19 Oct 2021|Champions League Group
+754|67|3-2|RB Leipzig|H|W|Left foot|Inside box|-|19 Oct 2021|Champions League Group
+753|38|3-0|Uruguay|H|W|Left foot|Outside box|Giovani Lo Celso|10 Oct 2021|World Cup Qualifier
+752|74|2-0|Manchester City|H|W|Left foot|Outside box|Kylian Mbappé|28 Sep 2021|Champions League Group
+751|88|3-0|Bolivia|H|W|Left foot|Inside box|-|10 Sep 2021|World Cup Qualifier
+750|64|3-0|Bolivia|H|W|Right foot|Inside box|-|10 Sep 2021|World Cup Qualifier
+749|14|3-0|Bolivia|H|W|Left foot|Outside box|Leandro Paredes|10 Sep 2021|World Cup Qualifier
+748|90+3|3-0|Ecuador|N|W|Left foot|Free kick|-|3 Jul 2021|Copa America Quarter-final
+747|42|4-1|Bolivia|N|W|Left foot|Outside box|Sergio Agüero|28 Jun 2021|Copa America Group
+746|33|4-1|Bolivia|N|W|Left foot|Penalty|-|28 Jun 2021|Copa America Group
+745|33|1-1|Chile|N|D|Left foot|Free kick|-|14 Jun 2021|Copa America Group
+744|24|1-1|Chile|H|D|Left foot|Penalty|-|3 Jun 2021|World Cup Qualifier
+743|28|1-2|Celta Vigo|H|L|Header|Inside box|Sergio Busquets|16 May 2021|La Liga
+742|25|3-3|Levante|A|D|Left foot|Inside box|-|11 May 2021|La Liga
+741|69|3-2|Valencia|A|W|Left foot|Free kick|-|2 May 2021|La Liga
+740|57|3-2|Valencia|A|W|Left foot|Inside box|-|2 May 2021|La Liga
+739|23|1-2|Granada|H|L|Left foot|Inside box|Antoine Griezmann|29 Apr 2021|La Liga
+738|33|5-2|Getafe|H|W|Left foot|Inside box|-|22 Apr 2021|La Liga
+737|8|5-2|Getafe|H|W|Left foot|Inside box|Sergio Busquets|22 Apr 2021|La Liga
+736|72|4-0|Athletic Bilbao|N|W|Left foot|Inside box|Jordi Alba|17 Apr 2021|Copa del Rey Final
+735|68|4-0|Athletic Bilbao|N|W|Left foot|Inside box|Frenkie de Jong|17 Apr 2021|Copa del Rey Final
+734|89|6-1|Real Sociedad|A|W|Left foot|Inside box|Jordi Alba|21 Mar 2021|La Liga
+733|56|6-1|Real Sociedad|A|W|Left foot|Inside box|Sergio Busquets|21 Mar 2021|La Liga
+732|90|4-1|Huesca|H|W|Left foot|Outside box|Francisco Trincão|15 Mar 2021|La Liga
+731|13|4-1|Huesca|H|W|Left foot|Outside box|Sergio Busquets|15 Mar 2021|La Liga
+730|37|1-1|Paris Saint-Germain|A|D|Left foot|Outside box|Pedri|10 Mar 2021|Champions League Round of 16
+729|85|2-0|Sevilla|A|W|Right foot|Inside box|-|27 Feb 2021|La Liga
+728|68|3-0|Elche|H|W|Left foot|Inside box|Frenkie de Jong|24 Feb 2021|La Liga
+727|48|3-0|Elche|H|W|Left foot|Inside box|Martin Braithwaite|24 Feb 2021|La Liga
+726|32|1-1|Cádiz|H|D|Left foot|Penalty|-|21 Feb 2021|La Liga
+725|27|1-4|Paris Saint-Germain|H|L|Left foot|Penalty|-|16 Feb 2021|Champions League Round of 16
+724|75|5-1|Alavés|H|W|Left foot|Outside box|Antoine Griezmann|13 Feb 2021|La Liga
+723|45+1|5-1|Alavés|H|W|Left foot|Outside box|Sergio Busquets|13 Feb 2021|La Liga
+722|59|3-2|Real Betis|A|W|Left foot|Inside box|Ousmane Dembélé|7 Feb 2021|La Liga
+721|20|2-1|Athletic Bilbao|H|W|Left foot|Free kick|-|31 Jan 2021|La Liga
+720|69|2-1|Rayo Vallecano|A|W|Left foot|Inside box|Antoine Griezmann|27 Jan 2021|Copa del Rey Round of 16
+719|42|4-0|Granada|A|W|Left foot|Free kick|-|9 Jan 2021|La Liga
+718|35|4-0|Granada|A|W|Left foot|Inside box|Antoine Griezmann|9 Jan 2021|La Liga
+717|62|3-2|Athletic Bilbao|A|W|Left foot|Inside box|Antoine Griezmann|6 Jan 2021|La Liga
+716|38|3-2|Athletic Bilbao|A|W|Left foot|Inside box|Pedri|6 Jan 2021|La Liga
+715|65|3-0|Real Valladolid|A|W|Left foot|Inside box|Pedri|22 Dec 2020|La Liga
+714|45+4|2-2|Valencia|H|D|Header|Inside box|-|19 Dec 2020|La Liga
+713|76|1-0|Levante|H|W|Left foot|Inside box|Frenkie de Jong|13 Dec 2020|La Liga
+712|73|4-0|Osasuna|H|W|Left foot|Outside box|Francisco Trincão|29 Nov 2020|La Liga
+711|82|5-2|Real Betis|H|W|Left foot|Inside box|Sergi Roberto|7 Nov 2020|La Liga
+710|61|5-2|Real Betis|H|W|Left foot|Penalty|-|7 Nov 2020|La Liga
+709|5|2-1|Dynamo Kyiv|H|W|Left foot|Penalty|-|4 Nov 2020|Champions League Group
+708|90+1|2-0|Juventus|A|W|Left foot|Penalty|-|28 Oct 2020|Champions League Group
+707|27|5-1|Ferencváros|H|W|Left foot|Penalty|-|20 Oct 2020|Champions League Group
+706|13|1-0|Ecuador|H|W|Left foot|Penalty|-|8 Oct 2020|World Cup Qualifier
+705|35|4-0|Villarreal|H|W|Left foot|Penalty|-|27 Sep 2020|La Liga
+704|23|3-1|Napoli|H|W|Left foot|Inside box|-|8 Aug 2020|Champions League Round of 16
+703|75|5-0|Alavés|A|W|Left foot|Inside box|Jordi Alba|19 Jul 2020|La Liga
+702|34|5-0|Alavés|A|W|Left foot|Inside box|Riqui Puig|19 Jul 2020|La Liga
+701|62|1-2|Osasuna|H|L|Left foot|Free kick|-|16 Jul 2020|La Liga
+700|50|2-2|Atlético Madrid|H|D|Left foot|Penalty|-|30 Jun 2020|La Liga
+699|69|2-0|Leganés|H|W|Left foot|Penalty|-|16 Jun 2020|La Liga
+698|90+3|4-0|Mallorca|A|W|Right foot|Inside box|Luis Suárez|13 Jun 2020|La Liga
+697|81|1-0|Real Sociedad|H|W|Left foot|Penalty|-|7 Mar 2020|La Liga
+696|87|5-0|Eibar|H|W|Left foot|Inside box|-|22 Feb 2020|La Liga
+695|40|5-0|Eibar|H|W|Left foot|Inside box|-|22 Feb 2020|La Liga
+694|37|5-0|Eibar|H|W|Left foot|Inside box|Arturo Vidal|22 Feb 2020|La Liga
+693|14|5-0|Eibar|H|W|Left foot|Inside box|Ivan Rakitić|22 Feb 2020|La Liga
+692|89|5-0|Leganés|H|W|Left foot|Inside box|Ivan Rakitić|30 Jan 2020|Copa del Rey Round of 16
+691|59|5-0|Leganés|H|W|Left foot|Inside box|-|30 Jan 2020|Copa del Rey Round of 16
+690|76|1-0|Granada|H|W|Right foot|Inside box|Arturo Vidal|19 Jan 2020|La Liga
+689|51|2-3|Atlético Madrid|N|L|Right foot|Inside box|Luis Suárez|9 Jan 2020|Supercopa de Espana Semi-final
+688|69|4-1|Alavés|H|W|Left foot|Outside box|Luis Suárez|21 Dec 2019|La Liga
+687|83|5-2|Mallorca|H|W|Left foot|Inside box|Luis Suárez|7 Dec 2019|La Liga
+686|41|5-2|Mallorca|H|W|Left foot|Outside box|Ivan Rakitić|7 Dec 2019|La Liga
+685|17|5-2|Mallorca|H|W|Left foot|Outside box|Antoine Griezmann|7 Dec 2019|La Liga
+684|86|1-0|Atlético Madrid|A|W|Left foot|Outside box|Luis Suárez|1 Dec 2019|La Liga
+683|33|3-1|Borussia Dortmund|H|W|Left foot|Inside box|Luis Suárez|27 Nov 2019|Champions League Group
+682|90+2|2-2|Uruguay|N|D|Left foot|Penalty|-|18 Nov 2019|International Friendly
+681|13|1-0|Brazil|N|W|Left foot|Inside box|-|15 Nov 2019|International Friendly
+680|48|4-1|Celta Vigo|H|W|Left foot|Free kick|-|9 Nov 2019|La Liga
+679|45+1|4-1|Celta Vigo|H|W|Left foot|Free kick|-|9 Nov 2019|La Liga
+678|23|4-1|Celta Vigo|H|W|Left foot|Penalty|-|9 Nov 2019|La Liga
+677|38|1-3|Levante|A|L|Left foot|Penalty|-|2 Nov 2019|La Liga
+676|75|5-1|Real Valladolid|H|W|Left foot|Inside box|Ivan Rakitić|29 Oct 2019|La Liga
+675|34|5-1|Real Valladolid|H|W|Left foot|Free kick|-|29 Oct 2019|La Liga
+674|3|2-1|Slavia Prague|A|W|Left foot|Inside box|Arthur|23 Oct 2019|Champions League Group
+673|58|3-0|Eibar|A|W|Left foot|Inside box|Antoine Griezmann|19 Oct 2019|La Liga
+672|78|4-0|Sevilla|H|W|Left foot|Free kick|-|6 Oct 2019|La Liga
+671|57|1-1|Paraguay|N|D|Left foot|Penalty|-|20 Jun 2019|Copa America Group
+670|38|5-1|Nicaragua|H|W|Left foot|Inside box|-|7 Jun 2019|International Friendly
+669|37|5-1|Nicaragua|H|W|Left foot|Inside box|Giovani Lo Celso|7 Jun 2019|International Friendly
+668|73|1-2|Valencia|N|L|Left foot|Inside box|-|25 May 2019|Copa del Rey Final
+667|32|2-2|Eibar|A|D|Left foot|Inside box|Ivan Rakitić|19 May 2019|La Liga
+666|31|2-2|Eibar|A|D|Left foot|Inside box|Arturo Vidal|19 May 2019|La Liga
+665|82|3-0|Liverpool|H|W|Left foot|Free kick|-|1 May 2019|Champions League Semi-final
+664|75|3-0|Liverpool|H|W|Left foot|Inside box|-|1 May 2019|Champions League Semi-final
+663|62|1-0|Levante|H|W|Left foot|Inside box|Arturo Vidal|27 Apr 2019|La Liga
+662|20|3-0|Manchester United|H|W|Right foot|Outside box|-|16 Apr 2019|Champions League Quarter-final
+661|16|3-0|Manchester United|H|W|Left foot|Outside box|-|16 Apr 2019|Champions League Quarter-final
+660|87|2-0|Atlético Madrid|H|W|Left foot|Inside box|-|6 Apr 2019|La Liga
+659|90|4-4|Villarreal|A|D|Left foot|Free kick|-|2 Apr 2019|La Liga
+658|89|2-0|Espanyol|H|W|Left foot|Inside box|Malcom|30 Mar 2019|La Liga
+657|71|2-0|Espanyol|H|W|Left foot|Free kick|-|30 Mar 2019|La Liga
+656|85|4-1|Real Betis|A|W|Left foot|Inside box|Ivan Rakitić|17 Mar 2019|La Liga
+655|45+2|4-1|Real Betis|A|W|Left foot|Inside box|Luis Suárez|17 Mar 2019|La Liga
+654|18|4-1|Real Betis|A|W|Left foot|Free kick|-|17 Mar 2019|La Liga
+653|78|5-1|Lyon|H|W|Right foot|Inside box|-|13 Mar 2019|Champions League Round of 16
+652|18|5-1|Lyon|H|W|Left foot|Penalty|-|13 Mar 2019|Champions League Round of 16
+651|51|3-1|Rayo Vallecano|H|W|Left foot|Penalty|-|9 Mar 2019|La Liga
+650|85|4-2|Sevilla|A|W|Left foot|Inside box|-|23 Feb 2019|La Liga
+649|67|4-2|Sevilla|A|W|Right foot|Inside box|Ousmane Dembélé|23 Feb 2019|La Liga
+648|26|4-2|Sevilla|A|W|Left foot|Inside box|Ivan Rakitić|23 Feb 2019|La Liga
+647|43|1-0|Real Valladolid|H|W|Left foot|Penalty|-|16 Feb 2019|La Liga
+646|64|2-2|Valencia|H|D|Left foot|Outside box|Arturo Vidal|2 Feb 2019|La Liga
+645|39|2-2|Valencia|H|D|Left foot|Penalty|-|2 Feb 2019|La Liga
+644|90+2|6-1|Sevilla|H|W|Left foot|Inside box|Jordi Alba|30 Jan 2019|Copa del Rey Quarter-final
+643|69|2-0|Girona|A|W|Left foot|Inside box|Jordi Alba|27 Jan 2019|La Liga
+642|90+2|3-1|Leganés|H|W|Right foot|Inside box|Jordi Alba|20 Jan 2019|La Liga
+641|54|3-0|Levante|H|W|Left foot|Inside box|Nélson Semedo|17 Jan 2019|Copa del Rey Round of 16
+640|53|3-0|Eibar|H|W|Left foot|Inside box|Luis Suárez|13 Jan 2019|La Liga
+639|20|2-1|Getafe|A|W|Left foot|Inside box|-|6 Jan 2019|La Liga
+638|45|2-0|Celta Vigo|H|W|Left foot|Inside box|Jordi Alba|22 Dec 2018|La Liga
+637|60|5-0|Levante|A|W|Left foot|Inside box|Arturo Vidal|16 Dec 2018|La Liga
+636|47|5-0|Levante|A|W|Left foot|Inside box|-|16 Dec 2018|La Liga
+635|43|5-0|Levante|A|W|Right foot|Inside box|Sergio Busquets|16 Dec 2018|La Liga
+634|65|4-0|Espanyol|A|W|Left foot|Free kick|-|8 Dec 2018|La Liga
+633|17|4-0|Espanyol|A|W|Left foot|Free kick|-|8 Dec 2018|La Liga
+632|61|2-1|PSV Eindhoven|A|W|Left foot|Inside box|Ousmane Dembélé|28 Nov 2018|Champions League Group
+631|90+2|3-4|Real Betis|H|L|Left foot|Inside box|Arturo Vidal|11 Nov 2018|La Liga
+630|68|3-4|Real Betis|H|L|Left foot|Penalty|-|11 Nov 2018|La Liga
+629|12|4-2|Sevilla|H|W|Left foot|Outside box|Luis Suárez|20 Oct 2018|La Liga
+628|23|1-1|Valencia|A|D|Left foot|Outside box|Luis Suárez|7 Oct 2018|La Liga
+627|90|4-2|Tottenham Hotspur|A|W|Left foot|Inside box|Jordi Alba|3 Oct 2018|Champions League Group
+626|56|4-2|Tottenham Hotspur|A|W|Left foot|Inside box|Jordi Alba|3 Oct 2018|Champions League Group
+625|19|2-2|Girona|H|D|Left foot|Inside box|Arturo Vidal|23 Sep 2018|La Liga
+624|87|4-0|PSV Eindhoven|H|W|Right foot|Inside box|Luis Suárez|18 Sep 2018|Champions League Group
+623|77|4-0|PSV Eindhoven|H|W|Left foot|Inside box|Ivan Rakitić|18 Sep 2018|Champions League Group
+622|31|4-0|PSV Eindhoven|H|W|Left foot|Free kick|-|18 Sep 2018|Champions League Group
+621|61|8-2|Huesca|H|W|Left foot|Inside box|Philippe Coutinho|2 Sep 2018|La Liga
+620|16|8-2|Huesca|H|W|Right foot|Inside box|Ivan Rakitić|2 Sep 2018|La Liga
+619|90+2|3-0|Alavés|H|W|Left foot|Inside box|Luis Suárez|18 Aug 2018|La Liga
+618|64|3-0|Alavés|H|W|Left foot|Free kick|-|18 Aug 2018|La Liga
+617|14|2-1|Nigeria|N|W|Right foot|Inside box|Éver Banega|26 Jun 2018|World Cup Group
+616|66|4-0|Haiti|H|W|Left foot|Inside box|Cristian Pavón|30 May 2018|International Friendly
+615|58|4-0|Haiti|H|W|Right foot|Inside box|-|30 May 2018|International Friendly
+614|17|4-0|Haiti|H|W|Left foot|Penalty|-|30 May 2018|International Friendly
+613|45|5-1|Villarreal|H|W|Left foot|Inside box|Andrés Iniesta|9 May 2018|La Liga
+612|52|2-2|Real Madrid|H|D|Left foot|Inside box|Luis Suárez|6 May 2018|La Liga
+611|85|4-2|Deportivo La Coruña|A|W|Left foot|Inside box|Luis Suárez|29 Apr 2018|La Liga
+610|82|4-2|Deportivo La Coruña|A|W|Right foot|Inside box|Luis Suárez|29 Apr 2018|La Liga
+609|38|4-2|Deportivo La Coruña|A|W|Left foot|Inside box|Luis Suárez|29 Apr 2018|La Liga
+608|31|5-0|Sevilla|N|W|Left foot|Inside box|Jordi Alba|21 Apr 2018|Copa del Rey Final
+607|87|3-1|Leganés|H|W|Left foot|Inside box|Ousmane Dembélé|7 Apr 2018|La Liga
+606|32|3-1|Leganés|H|W|Left foot|Inside box|Philippe Coutinho|7 Apr 2018|La Liga
+605|27|3-1|Leganés|H|W|Left foot|Free kick|-|7 Apr 2018|La Liga
+604|89|2-2|Sevilla|A|D|Left foot|Outside box|Philippe Coutinho|31 Mar 2018|La Liga
+603|30|2-0|Athletic Bilbao|H|W|Left foot|Outside box|Ousmane Dembélé|18 Mar 2018|La Liga
+602|63|3-0|Chelsea|H|W|Left foot|Inside box|Luis Suárez|14 Mar 2018|Champions League Round of 16
+601|3|3-0|Chelsea|H|W|Right foot|Inside box|Luis Suárez|14 Mar 2018|Champions League Round of 16
+600|26|1-0|Atlético Madrid|H|W|Left foot|Free kick|-|4 Mar 2018|La Liga
+599|21|1-1|Las Palmas|A|D|Left foot|Free kick|-|1 Mar 2018|La Liga
+598|36|6-1|Girona|H|W|Left foot|Free kick|-|24 Feb 2018|La Liga
+597|30|6-1|Girona|H|W|Left foot|Inside box|Luis Suárez|24 Feb 2018|La Liga
+596|75|1-1|Chelsea|A|D|Left foot|Inside box|Andrés Iniesta|20 Feb 2018|Champions League Round of 16
+595|84|2-1|Alavés|H|W|Left foot|Free kick|-|28 Jan 2018|La Liga
+594|25|2-0|Espanyol|H|W|Left foot|Outside box|-|25 Jan 2018|Copa del Rey Quarter-final
+593|80|5-0|Real Betis|A|W|Left foot|Inside box|Luis Suárez|21 Jan 2018|La Liga
+592|64|5-0|Real Betis|A|W|Left foot|Inside box|Sergio Busquets|21 Jan 2018|La Liga
+591|85|4-2|Real Sociedad|A|W|Left foot|Free kick|-|14 Jan 2018|La Liga
+590|15|5-0|Celta Vigo|H|W|Left foot|Inside box|Jordi Alba|11 Jan 2018|Copa del Rey Round of 16
+589|13|5-0|Celta Vigo|H|W|Left foot|Inside box|Jordi Alba|11 Jan 2018|Copa del Rey Round of 16
+588|12|3-0|Levante|H|W|Left foot|Inside box|Jordi Alba|7 Jan 2018|La Liga
+587|64|3-0|Real Madrid|A|W|Left foot|Penalty|-|23 Dec 2017|La Liga
+586|83|2-0|Villarreal|A|W|Left foot|Inside box|Sergio Busquets|10 Dec 2017|La Liga
+585|22|2-2|Celta Vigo|H|D|Left foot|Inside box|Paulinho|2 Dec 2017|La Liga
+584|37|2-0|Athletic Bilbao|A|W|Left foot|Inside box|Jordi Alba|28 Oct 2017|La Liga
+583|61|3-1|Olympiacos|H|W|Left foot|Free kick|-|18 Oct 2017|Champions League Group
+582|62|3-1|Ecuador|A|W|Left foot|Inside box|Enzo Pérez|11 Oct 2017|World Cup Qualifier
+581|20|3-1|Ecuador|A|W|Left foot|Inside box|-|11 Oct 2017|World Cup Qualifier
+580|12|3-1|Ecuador|A|W|Left foot|Inside box|Ángel Di María|11 Oct 2017|World Cup Qualifier
+579|77|3-0|Las Palmas|H|W|Left foot|Inside box|Luis Suárez|1 Oct 2017|La Liga
+578|70|3-0|Las Palmas|H|W|Left foot|Inside box|Denis Suárez|1 Oct 2017|La Liga
+577|87|6-1|Eibar|H|W|Left foot|Inside box|Aleix Vidal|19 Sep 2017|La Liga
+576|62|6-1|Eibar|H|W|Left foot|Inside box|Paulinho|19 Sep 2017|La Liga
+575|59|6-1|Eibar|H|W|Left foot|Inside box|Sergio Busquets|19 Sep 2017|La Liga
+574|21|6-1|Eibar|H|W|Left foot|Penalty|-|19 Sep 2017|La Liga
+573|67|3-0|Juventus|H|W|Left foot|Inside box|Andrés Iniesta|12 Sep 2017|Champions League Group
+572|45|3-0|Juventus|H|W|Left foot|Inside box|Luis Suárez|12 Sep 2017|Champions League Group
+571|67|5-0|Espanyol|H|W|Left foot|Inside box|Jordi Alba|9 Sep 2017|La Liga
+570|35|5-0|Espanyol|H|W|Right foot|Inside box|Jordi Alba|9 Sep 2017|La Liga
+569|26|5-0|Espanyol|H|W|Left foot|Inside box|Ivan Rakitić|9 Sep 2017|La Liga
+568|66|2-0|Alavés|A|W|Left foot|Inside box|Paco Alcácer|26 Aug 2017|La Liga
+567|55|2-0|Alavés|A|W|Left foot|Inside box|Jordi Alba|26 Aug 2017|La Liga
+566|77|1-3|Real Madrid|H|L|Left foot|Penalty|-|13 Aug 2017|Supercopa de Espana Final
+565|30|3-1|Alavés|N|W|Left foot|Outside box|Neymar|27 May 2017|Copa del Rey Final
+564|90+2|4-2|Eibar|H|W|Right foot|Inside box|-|21 May 2017|La Liga
+563|75|4-2|Eibar|H|W|Left foot|Penalty|-|21 May 2017|La Liga
+562|82|4-1|Villarreal|H|W|Left foot|Penalty|-|6 May 2017|La Liga
+561|45|4-1|Villarreal|H|W|Left foot|Outside box|Sergio Busquets|6 May 2017|La Liga
+560|61|7-1|Osasuna|H|W|Left foot|Outside box|Ivan Rakitić|26 Apr 2017|La Liga
+559|12|7-1|Osasuna|H|W|Left foot|Inside box|-|26 Apr 2017|La Liga
+558|90+2|3-2|Real Madrid|A|W|Left foot|Inside box|Jordi Alba|23 Apr 2017|La Liga
+557|33|3-2|Real Madrid|A|W|Left foot|Inside box|Ivan Rakitić|23 Apr 2017|La Liga
+556|37|3-2|Real Sociedad|H|W|Left foot|Inside box|-|15 Apr 2017|La Liga
+555|17|3-2|Real Sociedad|H|W|Left foot|Outside box|Luis Suárez|15 Apr 2017|La Liga
+554|33|3-0|Sevilla|H|W|Left foot|Inside box|-|5 Apr 2017|La Liga
+553|28|3-0|Sevilla|H|W|Right foot|Inside box|Luis Suárez|5 Apr 2017|La Liga
+552|16|1-0|Chile|H|W|Left foot|Penalty|-|23 Mar 2017|World Cup Qualifier
+551|53|4-2|Valencia|H|W|Right foot|Inside box|Javier Mascherano|19 Mar 2017|La Liga
+550|45|4-2|Valencia|H|W|Left foot|Penalty|-|19 Mar 2017|La Liga
+549|50|6-1|Paris Saint-Germain|H|W|Left foot|Penalty|-|8 Mar 2017|Champions League Round of 16
+548|64|5-0|Celta Vigo|H|W|Left foot|Inside box|-|4 Mar 2017|La Liga
+547|24|5-0|Celta Vigo|H|W|Left foot|Outside box|-|4 Mar 2017|La Liga
+546|9|6-1|Sporting Gijón|H|W|Header|Inside box|Javier Mascherano|1 Mar 2017|La Liga
+545|86|2-1|Atlético Madrid|A|W|Left foot|Inside box|-|26 Feb 2017|La Liga
+544|90|2-1|Leganés|H|W|Left foot|Penalty|-|19 Feb 2017|La Liga
+543|4|2-1|Leganés|H|W|Right foot|Inside box|Luis Suárez|19 Feb 2017|La Liga
+542|59|6-0|Alavés|A|W|Left foot|Inside box|-|11 Feb 2017|La Liga
+541|40|3-0|Athletic Bilbao|H|W|Left foot|Free kick|-|4 Feb 2017|La Liga
+540|33|2-1|Atlético Madrid|A|W|Left foot|Outside box|Ivan Rakitić|1 Feb 2017|Copa del Rey Semi-final
+539|55|5-2|Real Sociedad|H|W|Left foot|Penalty|-|26 Jan 2017|Copa del Rey Quarter-final
+538|50|4-0|Eibar|A|W|Left foot|Inside box|Luis Suárez|22 Jan 2017|La Liga
+537|52|5-0|Las Palmas|H|W|Right foot|Inside box|-|14 Jan 2017|La Liga
+536|78|3-1|Athletic Bilbao|H|W|Left foot|Free kick|-|11 Jan 2017|Copa del Rey Round of 16
+535|90|1-1|Villarreal|A|D|Left foot|Free kick|-|8 Jan 2017|La Liga
+534|52|1-2|Athletic Bilbao|A|L|Left foot|Free kick|-|5 Jan 2017|Copa del Rey Round of 16
+533|90|4-1|Espanyol|H|W|Left foot|Inside box|Luis Suárez|18 Dec 2016|La Liga
+532|90+2|3-0|Osasuna|A|W|Left foot|Inside box|-|10 Dec 2016|La Liga
+531|72|3-0|Osasuna|A|W|Left foot|Inside box|Jordi Alba|10 Dec 2016|La Liga
+530|16|4-0|Borussia Mönchengladbach|H|W|Left foot|Inside box|Arda Turan|6 Dec 2016|Champions League Group
+529|59|1-1|Real Sociedad|A|D|Left foot|Inside box|Neymar|27 Nov 2016|La Liga
+528|55|2-0|Celtic|A|W|Left foot|Penalty|-|23 Nov 2016|Champions League Group
+527|24|2-0|Celtic|A|W|Left foot|Inside box|Neymar|23 Nov 2016|Champions League Group
+526|9|3-0|Colombia|H|W|Left foot|Free kick|-|15 Nov 2016|World Cup Qualifier
+525|43|2-1|Sevilla|A|W|Left foot|Outside box|Neymar|6 Nov 2016|La Liga
+524|21|1-3|Manchester City|A|L|Left foot|Inside box|Neymar|1 Nov 2016|Champions League Group
+523|90+4|3-2|Valencia|A|W|Left foot|Penalty|-|22 Oct 2016|La Liga
+522|22|3-2|Valencia|A|W|Left foot|Inside box|Ivan Rakitić|22 Oct 2016|La Liga
+521|69|4-0|Manchester City|H|W|Left foot|Inside box|Luis Suárez|19 Oct 2016|Champions League Group
+520|61|4-0|Manchester City|H|W|Left foot|Outside box|Andrés Iniesta|19 Oct 2016|Champions League Group
+519|17|4-0|Manchester City|H|W|Left foot|Inside box|Andrés Iniesta|19 Oct 2016|Champions League Group
+518|58|4-0|Deportivo La Coruña|H|W|Left foot|Inside box|Neymar|15 Oct 2016|La Liga
+517|55|5-1|Leganés|A|W|Left foot|Penalty|-|17 Sep 2016|La Liga
+516|15|5-1|Leganés|A|W|Left foot|Inside box|Luis Suárez|17 Sep 2016|La Liga
+515|60|7-0|Celtic|H|W|Left foot|Inside box|Luis Suárez|13 Sep 2016|Champions League Group
+514|27|7-0|Celtic|H|W|Left foot|Inside box|Neymar|13 Sep 2016|Champions League Group
+513|3|7-0|Celtic|H|W|Left foot|Inside box|Neymar|13 Sep 2016|Champions League Group
+512|43|1-0|Uruguay|H|W|Left foot|Outside box|-|1 Sep 2016|World Cup Qualifier
+511|58|6-2|Real Betis|H|W|Left foot|Outside box|Arda Turan|20 Aug 2016|La Liga
+510|37|6-2|Real Betis|H|W|Left foot|Outside box|Sergi Roberto|20 Aug 2016|La Liga
+509|55|3-0|Sevilla|H|W|Header|Inside box|Lucas Digne|17 Aug 2016|Supercopa de Espana Final
+508|32|4-0|USA|A|W|Left foot|Free kick|-|21 Jun 2016|Copa America Semi-final
+507|60|4-1|Venezuela|N|W|Left foot|Inside box|Nicolás Gaitán|18 Jun 2016|Copa America Quarter-final
+506|87|5-0|Panama|N|W|Left foot|Inside box|Marcos Rojo|10 Jun 2016|Copa America Group
+505|78|5-0|Panama|N|W|Left foot|Free kick|-|10 Jun 2016|Copa America Group
+504|68|5-0|Panama|N|W|Left foot|Inside box|Gonzalo Higuaín|10 Jun 2016|Copa America Group
+503|8|5-0|Espanyol|H|W|Left foot|Free kick|-|8 May 2016|La Liga
+502|13|6-0|Sporting Gijón|H|W|Header|Inside box|-|23 Apr 2016|La Liga
+501|73|8-0|Deportivo La Coruña|A|W|Left foot|Inside box|Luis Suárez|20 Apr 2016|La Liga
+500|63|1-2|Valencia|H|L|Right foot|Inside box|Jordi Alba|17 Apr 2016|La Liga
+499|30|2-0|Bolivia|H|W|Left foot|Penalty|-|30 Mar 2016|World Cup Qualifier
+498|86|3-1|Arsenal|H|W|Left foot|Inside box|-|16 Mar 2016|Champions League Round of 16
+497|41|6-0|Getafe|H|W|Left foot|Outside box|Arda Turan|12 Mar 2016|La Liga
+496|76|4-0|Eibar|A|W|Left foot|Penalty|-|6 Mar 2016|La Liga
+495|42|4-0|Eibar|A|W|Left foot|Inside box|Munir El Haddadi|6 Mar 2016|La Liga
+494|72|5-1|Rayo Vallecano|A|W|Left foot|Inside box|Sergio Busquets|3 Mar 2016|La Liga
+493|53|5-1|Rayo Vallecano|A|W|Left foot|Inside box|-|3 Mar 2016|La Liga
+492|23|5-1|Rayo Vallecano|A|W|Left foot|Inside box|Neymar|3 Mar 2016|La Liga
+491|31|2-1|Sevilla|H|W|Left foot|Free kick|-|28 Feb 2016|La Liga
+490|83|2-0|Arsenal|A|W|Left foot|Penalty|-|23 Feb 2016|Champions League Round of 16
+489|71|2-0|Arsenal|A|W|Left foot|Inside box|Neymar|23 Feb 2016|Champions League Round of 16
+488|31|3-1|Sporting Gijón|A|W|Left foot|Inside box|Luis Suárez|17 Feb 2016|La Liga
+487|25|3-1|Sporting Gijón|A|W|Left foot|Outside box|Luis Suárez|17 Feb 2016|La Liga
+486|28|6-1|Celta Vigo|H|W|Left foot|Free kick|-|14 Feb 2016|La Liga
+485|74|7-0|Valencia|H|W|Left foot|Inside box|-|3 Feb 2016|Copa del Rey Semi-final
+484|59|7-0|Valencia|H|W|Left foot|Inside box|Luis Suárez|3 Feb 2016|Copa del Rey Semi-final
+483|29|7-0|Valencia|H|W|Left foot|Inside box|Neymar|3 Feb 2016|Copa del Rey Semi-final
+482|30|2-1|Atlético Madrid|H|W|Left foot|Inside box|Jordi Alba|30 Jan 2016|La Liga
+481|51|2-1|Málaga|A|W|Left foot|Inside box|Adriano Correia|23 Jan 2016|La Liga
+480|7|6-0|Athletic Bilbao|H|W|Left foot|Penalty|-|17 Jan 2016|La Liga
+479|58|4-0|Granada|H|W|Left foot|Inside box|-|9 Jan 2016|La Liga
+478|14|4-0|Granada|H|W|Left foot|Inside box|Luis Suárez|9 Jan 2016|La Liga
+477|8|4-0|Granada|H|W|Left foot|Inside box|Arda Turan|9 Jan 2016|La Liga
+476|44|4-1|Espanyol|H|W|Left foot|Free kick|-|6 Jan 2016|Copa del Rey Round of 16
+475|13|4-1|Espanyol|H|W|Left foot|Inside box|Andrés Iniesta|6 Jan 2016|Copa del Rey Round of 16
+474|33|4-0|Real Betis|H|W|Right foot|Inside box|Neymar|30 Dec 2015|La Liga
+473|36|3-0|River Plate|N|W|Left foot|Inside box|Neymar|20 Dec 2015|Club World Cup Final
+472|39|2-2|Deportivo La Coruña|H|D|Left foot|Free kick|-|12 Dec 2015|La Liga
+471|20|1-1|Bayer Leverkusen|A|D|Right foot|Inside box|Ivan Rakitić|9 Dec 2015|Champions League Group
+470|90+1|4-0|Real Sociedad|H|W|Left foot|Inside box|Neymar|28 Nov 2015|La Liga
+469|60|6-1|Roma|H|W|Left foot|Inside box|-|24 Nov 2015|Champions League Group
+468|18|6-1|Roma|H|W|Left foot|Inside box|Luis Suárez|24 Nov 2015|Champions League Group
+467|90|4-1|Levante|H|W|Left foot|Inside box|Marc Bartra|20 Sep 2015|La Liga
+466|61|4-1|Levante|H|W|Left foot|Penalty|-|20 Sep 2015|La Liga
+465|77|2-1|Atlético Madrid|A|W|Left foot|Inside box|Luis Suárez|12 Sep 2015|La Liga
+464|89|2-2|Mexico|N|D|Left foot|Inside box|Sergio Agüero|9 Sep 2015|International Friendly
+463|75|7-0|Bolivia|N|W|Left foot|Inside box|Sergio Agüero|4 Sep 2015|International Friendly
+462|67|7-0|Bolivia|N|W|Header|Inside box|Milton Casco|4 Sep 2015|International Friendly
+461|43|1-1|Athletic Bilbao|H|D|Left foot|Inside box|Luis Suárez|17 Aug 2015|Supercopa de Espana Final
+460|16|5-4|Sevilla|N|W|Left foot|Free kick|-|11 Aug 2015|UEFA Super Cup Final
+459|7|5-4|Sevilla|N|W|Left foot|Free kick|-|11 Aug 2015|UEFA Super Cup Final
+458|36|2-2|Paraguay|N|D|Left foot|Penalty|-|13 Jun 2015|Copa America Group
+457|74|3-1|Athletic Bilbao|H|W|Left foot|Inside box|Dani Alves|30 May 2015|Copa del Rey Final
+456|20|3-1|Athletic Bilbao|H|W|Left foot|Inside box|-|30 May 2015|Copa del Rey Final
+455|59|2-2|Deportivo La Coruña|H|D|Right foot|Inside box|Neymar|23 May 2015|La Liga
+454|5|2-2|Deportivo La Coruña|H|D|Header|Inside box|Rafinha|23 May 2015|La Liga
+453|65|1-0|Atlético Madrid|A|W|Left foot|Inside box|Pedro|17 May 2015|La Liga
+452|80|3-0|Bayern Munich|H|W|Right foot|Inside box|Ivan Rakitić|6 May 2015|Champions League Semi-final
+451|77|3-0|Bayern Munich|H|W|Left foot|Outside box|Dani Alves|6 May 2015|Champions League Semi-final
+450|80|8-0|Córdoba|A|W|Left foot|Inside box|Luis Suárez|2 May 2015|La Liga
+449|47|8-0|Córdoba|A|W|Header|Inside box|Dani Alves|2 May 2015|La Liga
+448|47|6-0|Getafe|H|W|Left foot|Inside box|Luis Suárez|28 Apr 2015|La Liga
+447|9|6-0|Getafe|H|W|Left foot|Penalty|-|28 Apr 2015|La Liga
+446|25|2-0|Espanyol|A|W|Left foot|Inside box|Luis Suárez|25 Apr 2015|La Liga
+445|90+4|2-0|Valencia|H|W|Left foot|Inside box|-|18 Apr 2015|La Liga
+444|15|2-2|Sevilla|A|D|Left foot|Inside box|Neymar|11 Apr 2015|La Liga
+443|33|4-0|Almería|H|W|Left foot|Inside box|-|8 Apr 2015|La Liga
+442|55|2-0|Eibar|A|W|Header|Inside box|Ivan Rakitić|14 Mar 2015|La Liga
+441|31|2-0|Eibar|A|W|Left foot|Penalty|-|14 Mar 2015|La Liga
+440|68|6-1|Rayo Vallecano|H|W|Left foot|Inside box|Pedro|8 Mar 2015|La Liga
+439|63|6-1|Rayo Vallecano|H|W|Left foot|Inside box|-|8 Mar 2015|La Liga
+438|56|6-1|Rayo Vallecano|H|W|Left foot|Penalty|-|8 Mar 2015|La Liga
+437|70|3-1|Granada|A|W|Right foot|Inside box|Luis Suárez|28 Feb 2015|La Liga
+436|65|5-0|Levante|H|W|Left foot|Penalty|-|15 Feb 2015|La Liga
+435|59|5-0|Levante|H|W|Right foot|Inside box|Pedro|15 Feb 2015|La Liga
+434|38|5-0|Levante|H|W|Right foot|Inside box|Marc Bartra|15 Feb 2015|La Liga
+433|41|3-1|Villarreal|H|W|Left foot|Inside box|Luis Suárez|11 Feb 2015|Copa del Rey Semi-final
+432|15|5-2|Athletic Bilbao|A|W|Left foot|Free kick|-|8 Feb 2015|La Liga
+431|55|3-2|Villarreal|H|W|Right foot|Outside box|Luis Suárez|1 Feb 2015|La Liga
+430|88|6-0|Elche|A|W|Left foot|Inside box|Marc Bartra|24 Jan 2015|La Liga
+429|55|6-0|Elche|A|W|Left foot|Penalty|-|24 Jan 2015|La Liga
+428|85|1-0|Atlético Madrid|H|W|Left foot|Inside box|-|21 Jan 2015|Copa del Rey Quarter-final
+427|62|4-0|Deportivo La Coruña|A|W|Left foot|Inside box|Ivan Rakitić|18 Jan 2015|La Liga
+426|33|4-0|Deportivo La Coruña|A|W|Left foot|Inside box|Luis Suárez|18 Jan 2015|La Liga
+425|11|4-0|Deportivo La Coruña|A|W|Header|Inside box|Ivan Rakitić|18 Jan 2015|La Liga
+424|87|3-1|Atlético Madrid|H|W|Left foot|Inside box|-|11 Jan 2015|La Liga
+423|45+1|5-0|Elche|H|W|Left foot|Penalty|-|8 Jan 2015|Copa del Rey Round of 16
+422|90|5-0|Córdoba|H|W|Right foot|Inside box|-|20 Dec 2014|La Liga
+421|82|5-0|Córdoba|H|W|Right foot|Inside box|-|20 Dec 2014|La Liga
+420|19|3-1|Paris Saint-Germain|H|W|Right foot|Inside box|Luis Suárez|10 Dec 2014|Champions League Group
+419|81|5-1|Espanyol|H|W|Right foot|Inside box|Pedro|7 Dec 2014|La Liga
+418|50|5-1|Espanyol|H|W|Right foot|Inside box|Luis Suárez|7 Dec 2014|La Liga
+417|45|5-1|Espanyol|H|W|Left foot|Outside box|Xavi|7 Dec 2014|La Liga
+416|87|4-0|APOEL|A|W|Right foot|Inside box|Pedro|25 Nov 2014|Champions League Group
+415|58|4-0|APOEL|A|W|Right foot|Inside box|Dani Alves|25 Nov 2014|Champions League Group
+414|38|4-0|APOEL|A|W|Right foot|Inside box|Rafinha|25 Nov 2014|Champions League Group
+413|78|5-1|Sevilla|H|W|Left foot|Inside box|Neymar|22 Nov 2014|La Liga
+412|73|5-1|Sevilla|H|W|Right foot|Inside box|Neymar|22 Nov 2014|La Liga
+411|21|5-1|Sevilla|H|W|Left foot|Free kick|-|22 Nov 2014|La Liga
+410|57|2-1|Croatia|N|W|Left foot|Penalty|-|12 Nov 2014|International Friendly
+409|76|2-0|Ajax|A|W|Left foot|Inside box|Pedro|5 Nov 2014|Champions League Group
+408|36|2-0|Ajax|A|W|Header|Inside box|Marc Bartra|5 Nov 2014|Champions League Group
+407|24|3-1|Ajax|H|W|Left foot|Inside box|Andrés Iniesta|21 Oct 2014|Champions League Group
+406|74|3-0|Eibar|H|W|Left foot|Inside box|Neymar|18 Oct 2014|La Liga
+405|85|7-0|Hong Kong|A|W|Left foot|Inside box|-|14 Oct 2014|International Friendly
+404|66|7-0|Hong Kong|A|W|Left foot|Inside box|Éver Banega|14 Oct 2014|International Friendly
+403|35|2-0|Rayo Vallecano|A|W|Left foot|Inside box|Gerard Piqué|4 Oct 2014|La Liga
+402|12|2-3|Paris Saint-Germain|A|L|Left foot|Inside box|Andrés Iniesta|30 Sep 2014|Champions League Group
+401|82|6-0|Granada|H|W|Right foot|Inside box|-|27 Sep 2014|La Liga
+400|62|6-0|Granada|H|W|Header|Inside box|Dani Alves|27 Sep 2014|La Liga
+399|77|5-0|Levante|A|W|Right foot|Inside box|-|21 Sep 2014|La Liga
+398|64|3-0|Elche|H|W|Left foot|Inside box|-|24 Aug 2014|La Liga
+397|42|3-0|Elche|H|W|Left foot|Inside box|Sergio Busquets|24 Aug 2014|La Liga
+396|45+1|3-2|Nigeria|N|W|Left foot|Free kick|-|25 Jun 2014|World Cup Group
+395|3|3-2|Nigeria|N|W|Left foot|Inside box|-|25 Jun 2014|World Cup Group
+394|90+1|1-0|Iran|N|W|Left foot|Outside box|Ezequiel Lavezzi|21 Jun 2014|World Cup Group
+393|65|2-1|Bosnia and Herzegovina|N|W|Left foot|Outside box|-|15 Jun 2014|World Cup Group
+392|76|2-0|Slovenia|H|W|Left foot|Inside box|Sergio Agüero|7 Jun 2014|International Friendly
+391|23|2-2|Getafe|H|D|Left foot|Inside box|Dani Alves|3 May 2014|La Liga
+390|83|3-2|Villarreal|A|W|Right foot|Inside box|Cesc Fàbregas|27 Apr 2014|La Liga
+389|74|2-1|Athletic Bilbao|H|W|Left foot|Free kick|-|20 Apr 2014|La Liga
+388|86|3-1|Real Betis|H|W|Right foot|Inside box|-|5 Apr 2014|La Liga
+387|15|3-1|Real Betis|H|W|Left foot|Penalty|-|5 Apr 2014|La Liga
+386|77|1-0|Espanyol|A|W|Left foot|Penalty|-|29 Mar 2014|La Liga
+385|30|3-0|Celta Vigo|H|W|Right foot|Inside box|Andrés Iniesta|26 Mar 2014|La Liga
+384|84|4-3|Real Madrid|A|W|Left foot|Penalty|-|23 Mar 2014|La Liga
+383|65|4-3|Real Madrid|A|W|Left foot|Penalty|-|23 Mar 2014|La Liga
+382|42|4-3|Real Madrid|A|W|Left foot|Inside box|-|23 Mar 2014|La Liga
+381|86|7-0|Osasuna|H|W|Right foot|Inside box|Dani Alves|16 Mar 2014|La Liga
+380|63|7-0|Osasuna|H|W|Left foot|Inside box|Andrés Iniesta|16 Mar 2014|La Liga
+379|18|7-0|Osasuna|H|W|Left foot|Inside box|Alexis Sánchez|16 Mar 2014|La Liga
+378|67|2-1|Manchester City|H|W|Left foot|Inside box|-|12 Mar 2014|Champions League Round of 16
+377|24|4-1|Almería|H|W|Left foot|Free kick|-|2 Mar 2014|La Liga
+376|36|1-3|Real Sociedad|A|L|Left foot|Outside box|Martín Montoya|22 Feb 2014|La Liga
+375|54|2-0|Manchester City|A|W|Left foot|Penalty|-|18 Feb 2014|Champions League Round of 16
+374|68|6-0|Rayo Vallecano|H|W|Left foot|Inside box|Alexis Sánchez|15 Feb 2014|La Liga
+373|36|6-0|Rayo Vallecano|H|W|Left foot|Outside box|Cesc Fàbregas|15 Feb 2014|La Liga
+372|26|1-1|Real Sociedad|A|D|Left foot|Outside box|-|12 Feb 2014|Copa del Rey Semi-final
+371|56|4-1|Sevilla|A|W|Left foot|Outside box|Andrés Iniesta|9 Feb 2014|La Liga
+370|44|4-1|Sevilla|A|W|Left foot|Outside box|Pedro|9 Feb 2014|La Liga
+369|54|2-3|Valencia|H|L|Left foot|Penalty|-|1 Feb 2014|La Liga
+368|63|2-0|Getafe|A|W|Left foot|Inside box|-|16 Jan 2014|Copa del Rey Round of 16
+367|43|2-0|Getafe|A|W|Other|Inside box|Cristian Tello|16 Jan 2014|Copa del Rey Round of 16
+366|90+3|4-0|Getafe|H|W|Left foot|Inside box|Alex Song|8 Jan 2014|Copa del Rey Round of 16
+365|90|4-0|Getafe|H|W|Left foot|Inside box|Martín Montoya|8 Jan 2014|Copa del Rey Round of 16
+364|83|3-1|AC Milan|H|W|Left foot|Inside box|Cesc Fàbregas|6 Nov 2013|Champions League Group
+363|30|3-1|AC Milan|H|W|Left foot|Penalty|-|6 Nov 2013|Champions League Group
+362|23|1-1|AC Milan|A|D|Left foot|Inside box|Andrés Iniesta|22 Oct 2013|Champions League Group
+361|21|2-0|Almería|A|W|Left foot|Outside box|Pedro|28 Sep 2013|La Liga
+360|8|4-1|Real Sociedad|H|W|Header|Inside box|Neymar|24 Sep 2013|La Liga
+359|75|4-0|Ajax|H|W|Left foot|Inside box|Xavi|18 Sep 2013|Champions League Group
+358|55|4-0|Ajax|H|W|Left foot|Inside box|Sergio Busquets|18 Sep 2013|Champions League Group
+357|22|4-0|Ajax|H|W|Left foot|Free kick|-|18 Sep 2013|Champions League Group
+356|75|3-2|Sevilla|H|W|Left foot|Inside box|Neymar|14 Sep 2013|La Liga
+355|53|5-2|Paraguay|A|W|Left foot|Penalty|-|10 Sep 2013|World Cup Qualifier
+354|12|5-2|Paraguay|A|W|Left foot|Penalty|-|10 Sep 2013|World Cup Qualifier
+353|41|3-2|Valencia|A|W|Left foot|Inside box|Neymar|1 Sep 2013|La Liga
+352|39|3-2|Valencia|A|W|Right foot|Inside box|Cesc Fàbregas|1 Sep 2013|La Liga
+351|11|3-2|Valencia|A|W|Left foot|Inside box|Cesc Fàbregas|1 Sep 2013|La Liga
+350|42|7-0|Levante|H|W|Left foot|Penalty|-|18 Aug 2013|La Liga
+349|13|7-0|Levante|H|W|Left foot|Inside box|Pedro|18 Aug 2013|La Liga
+348|49|4-0|Guatemala|A|W|Left foot|Inside box|Ezequiel Lavezzi|14 Jun 2013|International Friendly
+347|40|4-0|Guatemala|A|W|Left foot|Penalty|-|14 Jun 2013|International Friendly
+346|15|4-0|Guatemala|A|W|Left foot|Outside box|Ezequiel Lavezzi|14 Jun 2013|International Friendly
+345|71|4-2|Real Betis|H|W|Left foot|Inside box|Alexis Sánchez|5 May 2013|La Liga
+344|60|4-2|Real Betis|H|W|Left foot|Free kick|-|5 May 2013|La Liga
+343|67|2-2|Athletic Bilbao|A|D|Left foot|Inside box|-|27 Apr 2013|La Liga
+342|38|2-2|Paris Saint-Germain|A|D|Left foot|Inside box|Dani Alves|2 Apr 2013|Champions League Quarter-final
+341|73|2-2|Celta Vigo|A|D|Left foot|Inside box|Cristian Tello|30 Mar 2013|La Liga
+340|43|3-0|Venezuela|H|W|Left foot|Penalty|-|22 Mar 2013|World Cup Qualifier
+339|57|3-1|Rayo Vallecano|H|W|Left foot|Inside box|David Villa|17 Mar 2013|La Liga
+338|40|3-1|Rayo Vallecano|H|W|Left foot|Inside box|David Villa|17 Mar 2013|La Liga
+337|40|4-0|AC Milan|H|W|Left foot|Outside box|Andrés Iniesta|12 Mar 2013|Champions League Round of 16
+336|5|4-0|AC Milan|H|W|Left foot|Inside box|Xavi|12 Mar 2013|Champions League Round of 16
+335|88|2-0|Deportivo La Coruña|H|W|Left foot|Inside box|Alexis Sánchez|9 Mar 2013|La Liga
+334|18|1-2|Real Madrid|A|L|Left foot|Inside box|Dani Alves|2 Mar 2013|La Liga
+333|60|2-1|Sevilla|H|W|Left foot|Inside box|Cristian Tello|23 Feb 2013|La Liga
+332|72|2-1|Granada|A|W|Left foot|Free kick|-|16 Feb 2013|La Liga
+331|49|2-1|Granada|A|W|Right foot|Inside box|-|16 Feb 2013|La Liga
+330|13|6-1|Getafe|H|W|Left foot|Inside box|Thiago Alcântara|10 Feb 2013|La Liga
+329|39|1-1|Valencia|A|D|Left foot|Penalty|-|3 Feb 2013|La Liga
+328|58|5-1|Osasuna|H|W|Left foot|Inside box|Adriano|27 Jan 2013|La Liga
+327|56|5-1|Osasuna|H|W|Left foot|Inside box|David Villa|27 Jan 2013|La Liga
+326|28|5-1|Osasuna|H|W|Left foot|Penalty|-|27 Jan 2013|La Liga
+325|11|5-1|Osasuna|H|W|Right foot|Inside box|Xavi|27 Jan 2013|La Liga
+324|79|4-2|Málaga|A|W|Header|Inside box|Dani Alves|24 Jan 2013|Copa del Rey Quarter-final
+323|6|2-3|Real Sociedad|A|L|Left foot|Inside box|Andrés Iniesta|19 Jan 2013|La Liga
+322|29|2-2|Málaga|H|D|Left foot|Inside box|-|16 Jan 2013|Copa del Rey Quarter-final
+321|26|3-1|Málaga|A|W|Right foot|Inside box|-|13 Jan 2013|La Liga
+320|28|4-0|Espanyol|H|W|Left foot|Penalty|-|6 Jan 2013|La Liga
+319|59|3-1|Real Valladolid|A|W|Left foot|Inside box|Xavi|22 Dec 2012|La Liga
+318|88|4-1|Atlético Madrid|H|W|Left foot|Inside box|-|16 Dec 2012|La Liga
+317|58|4-1|Atlético Madrid|H|W|Left foot|Outside box|Alexis Sánchez|16 Dec 2012|La Liga
+316|73|2-0|Córdoba|A|W|Left foot|Inside box|Alexis Sánchez|12 Dec 2012|Copa del Rey Round of 32
+315|10|2-0|Córdoba|A|W|Left foot|Inside box|David Villa|12 Dec 2012|Copa del Rey Round of 32
+314|25|2-1|Real Betis|A|W|Left foot|Inside box|Andrés Iniesta|9 Dec 2012|La Liga
+313|16|2-1|Real Betis|A|W|Left foot|Inside box|Andrés Iniesta|9 Dec 2012|La Liga
+312|69|5-1|Athletic Bilbao|H|W|Right foot|Inside box|Pedro|1 Dec 2012|La Liga
+311|24|5-1|Athletic Bilbao|H|W|Left foot|Inside box|Xavi|1 Dec 2012|La Liga
+310|51|4-0|Levante|A|W|Left foot|Inside box|Andrés Iniesta|25 Nov 2012|La Liga
+309|46|4-0|Levante|A|W|Left foot|Inside box|Andrés Iniesta|25 Nov 2012|La Liga
+308|39|3-0|Spartak Moscow|A|W|Left foot|Inside box|Pedro|20 Nov 2012|Champions League Group
+307|27|3-0|Spartak Moscow|A|W|Right foot|Outside box|-|20 Nov 2012|Champions League Group
+306|60|3-1|Real Zaragoza|H|W|Left foot|Outside box|Martín Montoya|17 Nov 2012|La Liga
+305|15|3-1|Real Zaragoza|H|W|Left foot|Inside box|Jordi Alba|17 Nov 2012|La Liga
+304|70|4-2|Mallorca|A|W|Left foot|Inside box|Alexis Sánchez|11 Nov 2012|La Liga
+303|43|4-2|Mallorca|A|W|Left foot|Outside box|Sergio Busquets|11 Nov 2012|La Liga
+302|90+1|1-2|Celtic|A|L|Left foot|Inside box|-|7 Nov 2012|Champions League Group
+301|89|5-0|Rayo Vallecano|A|W|Right foot|Inside box|Cesc Fàbregas|27 Oct 2012|La Liga
+300|48|5-0|Rayo Vallecano|A|W|Left foot|Inside box|Martín Montoya|27 Oct 2012|La Liga
+299|76|5-4|Deportivo La Coruña|A|W|Left foot|Inside box|Xavi|20 Oct 2012|La Liga
+298|43|5-4|Deportivo La Coruña|A|W|Right foot|Inside box|Cesc Fàbregas|20 Oct 2012|La Liga
+297|17|5-4|Deportivo La Coruña|A|W|Left foot|Outside box|Cesc Fàbregas|20 Oct 2012|La Liga
+296|28|2-1|Chile|A|W|Left foot|Inside box|Fernando Gago|16 Oct 2012|World Cup Qualifier
+295|79|3-0|Uruguay|H|W|Left foot|Free kick|-|12 Oct 2012|World Cup Qualifier
+294|65|3-0|Uruguay|H|W|Right foot|Inside box|Ángel Di María|12 Oct 2012|World Cup Qualifier
+293|60|2-2|Real Madrid|H|D|Left foot|Free kick|-|7 Oct 2012|La Liga
+292|31|2-2|Real Madrid|H|D|Left foot|Inside box|-|7 Oct 2012|La Liga
+291|80|3-2|Spartak Moscow|H|W|Header|Inside box|Alexis Sánchez|19 Sep 2012|Champions League Group
+290|71|3-2|Spartak Moscow|H|W|Left foot|Inside box|Cristian Tello|19 Sep 2012|Champions League Group
+289|78|4-1|Getafe|A|W|Left foot|Inside box|-|15 Sep 2012|La Liga
+288|74|4-1|Getafe|A|W|Left foot|Penalty|-|15 Sep 2012|La Liga
+287|64|3-1|Paraguay|H|W|Left foot|Free kick|-|7 Sep 2012|World Cup Qualifier
+286|45|1-2|Real Madrid|A|L|Left foot|Free kick|-|29 Aug 2012|Supercopa de Espana Final
+285|79|2-1|Osasuna|A|W|Left foot|Inside box|Jordi Alba|26 Aug 2012|La Liga
+284|74|2-1|Osasuna|A|W|Left foot|Inside box|Alexis Sánchez|26 Aug 2012|La Liga
+283|70|3-2|Real Madrid|H|W|Left foot|Penalty|-|23 Aug 2012|Supercopa de Espana Final
+282|15|5-1|Real Sociedad|H|W|Left foot|Inside box|Cristian Tello|19 Aug 2012|La Liga
+281|10|5-1|Real Sociedad|H|W|Left foot|Inside box|Pedro|19 Aug 2012|La Liga
+280|52|3-1|Germany|A|W|Left foot|Inside box|Gonzalo Higuaín|15 Aug 2012|International Friendly
+279|85|4-3|Brazil|N|W|Left foot|Outside box|-|9 Jun 2012|International Friendly
+278|34|4-3|Brazil|N|W|Left foot|Inside box|Ángel Di María|9 Jun 2012|International Friendly
+277|31|4-3|Brazil|N|W|Left foot|Inside box|Gonzalo Higuaín|9 Jun 2012|International Friendly
+276|31|4-0|Ecuador|H|W|Left foot|Inside box|Gonzalo Higuaín|2 Jun 2012|World Cup Qualifier
+275|20|3-0|Athletic Bilbao|N|W|Right foot|Inside box|Andrés Iniesta|25 May 2012|Copa del Rey Final
+274|78|4-0|Espanyol|H|W|Left foot|Penalty|-|5 May 2012|La Liga
+273|73|4-0|Espanyol|H|W|Left foot|Inside box|Adriano|5 May 2012|La Liga
+272|63|4-0|Espanyol|H|W|Left foot|Penalty|-|5 May 2012|La Liga
+271|11|4-0|Espanyol|H|W|Left foot|Free kick|-|5 May 2012|La Liga
+270|63|4-1|Málaga|H|W|Left foot|Inside box|Andrés Iniesta|2 May 2012|La Liga
+269|60|4-1|Málaga|H|W|Left foot|Penalty|-|2 May 2012|La Liga
+268|34|4-1|Málaga|H|W|Left foot|Penalty|-|2 May 2012|La Liga
+267|90|7-0|Rayo Vallecano|A|W|Left foot|Inside box|Pedro|29 Apr 2012|La Liga
+266|16|7-0|Rayo Vallecano|A|W|Left foot|Inside box|Pedro|29 Apr 2012|La Liga
+265|73|2-1|Levante|A|W|Left foot|Penalty|-|14 Apr 2012|La Liga
+264|64|2-1|Levante|A|W|Left foot|Inside box|Alexis Sánchez|14 Apr 2012|La Liga
+263|44|4-0|Getafe|H|W|Left foot|Inside box|Andrés Iniesta|10 Apr 2012|La Liga
+262|86|4-1|Real Zaragoza|A|W|Left foot|Penalty|-|7 Apr 2012|La Liga
+261|39|4-1|Real Zaragoza|A|W|Left foot|Inside box|Alexis Sánchez|7 Apr 2012|La Liga
+260|42|3-1|AC Milan|H|W|Left foot|Penalty|-|3 Apr 2012|Champions League Quarter-final
+259|11|3-1|AC Milan|H|W|Left foot|Penalty|-|3 Apr 2012|Champions League Quarter-final
+258|57|2-0|Athletic Bilbao|H|W|Left foot|Penalty|-|31 Mar 2012|La Liga
+257|25|2-0|Mallorca|A|W|Left foot|Free kick|-|24 Mar 2012|La Liga
+256|85|5-3|Granada|H|W|Left foot|Inside box|Dani Alves|20 Mar 2012|La Liga
+255|66|5-3|Granada|H|W|Left foot|Inside box|Dani Alves|20 Mar 2012|La Liga
+254|16|5-3|Granada|H|W|Left foot|Inside box|-|20 Mar 2012|La Liga
+253|25|2-0|Sevilla|A|W|Left foot|Inside box|Andrés Iniesta|17 Mar 2012|La Liga
+252|55|2-0|Racing Santander|A|W|Left foot|Penalty|-|11 Mar 2012|La Liga
+251|28|2-0|Racing Santander|A|W|Left foot|Inside box|Cesc Fàbregas|11 Mar 2012|La Liga
+250|85|7-1|Bayer Leverkusen|H|W|Left foot|Outside box|Seydou Keita|7 Mar 2012|Champions League Round of 16
+249|58|7-1|Bayer Leverkusen|H|W|Left foot|Inside box|-|7 Mar 2012|Champions League Round of 16
+248|50|7-1|Bayer Leverkusen|H|W|Right foot|Inside box|Cesc Fàbregas|7 Mar 2012|Champions League Round of 16
+247|42|7-1|Bayer Leverkusen|H|W|Left foot|Inside box|Andrés Iniesta|7 Mar 2012|Champions League Round of 16
+246|25|7-1|Bayer Leverkusen|H|W|Left foot|Inside box|Xavi|7 Mar 2012|Champions League Round of 16
+245|90+2|3-1|Switzerland|A|W|Left foot|Penalty|-|29 Feb 2012|International Friendly
+244|88|3-1|Switzerland|A|W|Left foot|Inside box|Sergio Agüero|29 Feb 2012|International Friendly
+243|20|3-1|Switzerland|A|W|Left foot|Inside box|Sergio Agüero|29 Feb 2012|International Friendly
+242|79|2-1|Atlético Madrid|A|W|Left foot|Free kick|-|26 Feb 2012|La Liga
+241|84|5-1|Valencia|H|W|Left foot|Inside box|Sergio Busquets|19 Feb 2012|La Liga
+240|75|5-1|Valencia|H|W|Left foot|Inside box|-|19 Feb 2012|La Liga
+239|27|5-1|Valencia|H|W|Left foot|Inside box|-|19 Feb 2012|La Liga
+238|21|5-1|Valencia|H|W|Left foot|Inside box|-|19 Feb 2012|La Liga
+237|88|3-1|Bayer Leverkusen|A|W|Left foot|Inside box|Dani Alves|14 Feb 2012|Champions League Round of 16
+236|72|2-1|Real Sociedad|H|W|Left foot|Inside box|Dani Alves|4 Feb 2012|La Liga
+235|81|4-1|Málaga|A|W|Left foot|Inside box|Pedro|22 Jan 2012|La Liga
+234|51|4-1|Málaga|A|W|Left foot|Inside box|Thiago Alcântara|22 Jan 2012|La Liga
+233|32|4-1|Málaga|A|W|Header|Inside box|Adriano|22 Jan 2012|La Liga
+232|86|4-2|Real Betis|H|W|Left foot|Penalty|-|15 Jan 2012|La Liga
+231|12|4-2|Real Betis|H|W|Left foot|Inside box|Alexis Sánchez|15 Jan 2012|La Liga
+230|90|4-0|Osasuna|H|W|Left foot|Inside box|Xavi|4 Jan 2012|Copa del Rey Round of 16
+229|71|4-0|Osasuna|H|W|Header|Inside box|Cesc Fàbregas|4 Jan 2012|Copa del Rey Round of 16
+228|82|4-0|Santos|N|W|Left foot|Inside box|Dani Alves|18 Dec 2011|Club World Cup Final
+227|17|4-0|Santos|N|W|Left foot|Inside box|Xavi|18 Dec 2011|Club World Cup Final
+226|55|5-0|Levante|H|W|Left foot|Inside box|Dani Alves|3 Dec 2011|La Liga
+225|49|4-0|Rayo Vallecano|H|W|Left foot|Inside box|Dani Alves|29 Nov 2011|La Liga
+224|31|3-2|AC Milan|A|W|Left foot|Penalty|-|23 Nov 2011|Champions League Group
+223|43|4-0|Real Zaragoza|H|W|Right foot|Inside box|Cesc Fàbregas|19 Nov 2011|La Liga
+222|61|2-1|Colombia|A|W|Left foot|Inside box|-|15 Nov 2011|World Cup Qualifier
+221|90|2-2|Athletic Bilbao|A|D|Left foot|Inside box|-|6 Nov 2011|La Liga
+220|90+2|4-0|Viktoria Plzeň|A|W|Left foot|Inside box|Gerard Piqué|1 Nov 2011|Champions League Group
+219|45+2|4-0|Viktoria Plzeň|A|W|Left foot|Inside box|Adriano|1 Nov 2011|Champions League Group
+218|24|4-0|Viktoria Plzeň|A|W|Left foot|Penalty|-|1 Nov 2011|Champions League Group
+217|30|5-0|Mallorca|H|W|Left foot|Inside box|Dani Alves|29 Oct 2011|La Liga
+216|21|5-0|Mallorca|H|W|Right foot|Inside box|Adriano|29 Oct 2011|La Liga
+215|13|5-0|Mallorca|H|W|Left foot|Penalty|-|29 Oct 2011|La Liga
+214|69|3-0|Racing Santander|H|W|Right foot|Inside box|-|15 Oct 2011|La Liga
+213|11|3-0|Racing Santander|H|W|Right foot|Inside box|Andrés Iniesta|15 Oct 2011|La Liga
+212|25|4-1|Chile|H|W|Left foot|Inside box|Gonzalo Higuaín|7 Oct 2011|World Cup Qualifier
+211|56|5-0|BATE Borisov|A|W|Left foot|Inside box|Dani Alves|28 Sep 2011|Champions League Group
+210|38|5-0|BATE Borisov|A|W|Header|Inside box|-|28 Sep 2011|Champions League Group
+209|90+1|5-0|Atlético Madrid|H|W|Left foot|Inside box|David Villa|24 Sep 2011|La Liga
+208|78|5-0|Atlético Madrid|H|W|Left foot|Inside box|-|24 Sep 2011|La Liga
+207|26|5-0|Atlético Madrid|H|W|Left foot|Inside box|Pedro|24 Sep 2011|La Liga
+206|79|8-0|Osasuna|H|W|Left foot|Inside box|David Villa|17 Sep 2011|La Liga
+205|41|8-0|Osasuna|H|W|Left foot|Inside box|Cesc Fàbregas|17 Sep 2011|La Liga
+204|5|8-0|Osasuna|H|W|Left foot|Inside box|Dani Alves|17 Sep 2011|La Liga
+203|74|5-0|Villarreal|H|W|Left foot|Inside box|Thiago Alcântara|29 Aug 2011|La Liga
+202|51|5-0|Villarreal|H|W|Right foot|Inside box|Andrés Iniesta|29 Aug 2011|La Liga
+201|39|2-0|FC Porto|N|W|Left foot|Inside box|-|26 Aug 2011|UEFA Super Cup Final
+200|88|3-2|Real Madrid|H|W|Left foot|Inside box|Adriano|17 Aug 2011|Supercopa de Espana Final
+199|44|3-2|Real Madrid|H|W|Right foot|Inside box|Gerard Piqué|17 Aug 2011|Supercopa de Espana Final
+198|45+1|2-2|Real Madrid|A|D|Left foot|Inside box|-|14 Aug 2011|Supercopa de Espana Final
+197|43|4-0|Albania|H|W|Left foot|Inside box|Ezequiel Lavezzi|20 Jun 2011|International Friendly
+196|54|3-1|Manchester United|N|W|Left foot|Outside box|Andrés Iniesta|28 May 2011|Champions League Final
+195|87|2-0|Real Madrid|A|W|Right foot|Inside box|Sergio Busquets|27 Apr 2011|Champions League Semi-final
+194|76|2-0|Real Madrid|A|W|Left foot|Inside box|Ibrahim Afellay|27 Apr 2011|Champions League Semi-final
+193|87|2-0|Osasuna|H|W|Right foot|Inside box|Dani Alves|23 Apr 2011|La Liga
+192|53|1-1|Real Madrid|A|D|Left foot|Penalty|-|16 Apr 2011|La Liga
+191|42|1-0|Shakhtar Donetsk|A|W|Left foot|Inside box|Dani Alves|12 Apr 2011|Champions League Quarter-final
+190|90+1|3-1|Almería|H|W|Left foot|Inside box|-|9 Apr 2011|La Liga
+189|52|3-1|Almería|H|W|Left foot|Penalty|-|9 Apr 2011|La Liga
+188|72|3-1|Arsenal|H|W|Left foot|Penalty|-|8 Mar 2011|Champions League Round of 16
+187|49|3-1|Arsenal|H|W|Left foot|Inside box|Andrés Iniesta|8 Mar 2011|Champions League Round of 16
+186|77|1-0|Valencia|A|W|Left foot|Inside box|Adriano|2 Mar 2011|La Liga
+185|38|3-0|Mallorca|A|W|Header|Inside box|Seydou Keita|26 Feb 2011|La Liga
+184|78|2-1|Athletic Bilbao|H|W|Right foot|Inside box|Dani Alves|20 Feb 2011|La Liga
+183|90|2-1|Portugal|N|W|Left foot|Penalty|-|9 Feb 2011|International Friendly
+182|78|3-0|Atlético Madrid|H|W|Left foot|Inside box|-|5 Feb 2011|La Liga
+181|28|3-0|Atlético Madrid|H|W|Left foot|Inside box|-|5 Feb 2011|La Liga
+180|16|3-0|Atlético Madrid|H|W|Left foot|Outside box|Dani Alves|5 Feb 2011|La Liga
+179|89|3-0|Hércules|A|W|Left foot|Inside box|Dani Alves|29 Jan 2011|La Liga
+178|87|3-0|Hércules|A|W|Left foot|Inside box|Dani Alves|29 Jan 2011|La Liga
+177|15|5-0|Almería|H|W|Left foot|Inside box|Andrés Iniesta|26 Jan 2011|Copa del Rey Semi-final
+176|9|5-0|Almería|H|W|Left foot|Outside box|Pedro|26 Jan 2011|Copa del Rey Semi-final
+175|33|3-0|Racing Santander|H|W|Left foot|Penalty|-|22 Jan 2011|La Liga
+174|37|1-3|Real Betis|A|L|Left foot|Inside box|Xavi|19 Jan 2011|Copa del Rey Quarter-final
+173|73|5-0|Real Betis|H|W|Left foot|Inside box|Xavi|12 Jan 2011|Copa del Rey Quarter-final
+172|63|5-0|Real Betis|H|W|Left foot|Inside box|-|12 Jan 2011|Copa del Rey Quarter-final
+171|44|5-0|Real Betis|H|W|Left foot|Inside box|Andrés Iniesta|12 Jan 2011|Copa del Rey Quarter-final
+170|51|4-0|Deportivo La Coruña|A|W|Left foot|Free kick|-|8 Jan 2011|La Liga
+169|86|5-0|Real Sociedad|H|W|Left foot|Inside box|-|12 Dec 2010|La Liga
+168|46|5-0|Real Sociedad|H|W|Left foot|Inside box|Dani Alves|12 Dec 2010|La Liga
+167|82|3-0|Osasuna|A|W|Left foot|Penalty|-|4 Dec 2010|La Liga
+166|64|3-0|Osasuna|A|W|Left foot|Inside box|David Villa|4 Dec 2010|La Liga
+165|63|3-0|Panathinaikos|A|W|Left foot|Inside box|Adriano|24 Nov 2010|Champions League Group
+164|67|8-0|Almería|A|W|Left foot|Inside box|-|20 Nov 2010|La Liga
+163|36|8-0|Almería|A|W|Left foot|Inside box|-|20 Nov 2010|La Liga
+162|16|8-0|Almería|A|W|Left foot|Outside box|David Villa|20 Nov 2010|La Liga
+161|90+2|1-0|Brazil|N|W|Left foot|Inside box|Ezequiel Lavezzi|17 Nov 2010|International Friendly
+160|83|3-1|Villarreal|H|W|Left foot|Inside box|Pedro|13 Nov 2010|La Liga
+159|58|3-1|Villarreal|H|W|Right foot|Inside box|Pedro|13 Nov 2010|La Liga
+158|67|5-1|AD Ceuta|H|W|Left foot|Inside box|Thiago Alcântara|10 Nov 2010|Copa del Rey Round of 32
+157|23|3-1|Getafe|A|W|Left foot|Inside box|David Villa|7 Nov 2010|La Liga
+156|31|1-1|FC Copenhagen|A|D|Right foot|Inside box|-|2 Nov 2010|Champions League Group
+155|63|5-0|Sevilla|H|W|Left foot|Outside box|-|30 Oct 2010|La Liga
+154|4|5-0|Sevilla|H|W|Left foot|Inside box|-|30 Oct 2010|La Liga
+153|65|2-0|Real Zaragoza|A|W|Left foot|Inside box|-|23 Oct 2010|La Liga
+152|41|2-0|Real Zaragoza|A|W|Left foot|Inside box|David Villa|23 Oct 2010|La Liga
+151|90+1|2-0|FC Copenhagen|H|W|Left foot|Inside box|Éric Abidal|20 Oct 2010|Champions League Group
+150|18|2-0|FC Copenhagen|H|W|Left foot|Outside box|Andrés Iniesta|20 Oct 2010|Champions League Group
+149|20|1-1|Mallorca|H|D|Left foot|Outside box|Pedro|3 Oct 2010|La Liga
+148|12|2-1|Atlético Madrid|A|W|Left foot|Inside box|Pedro|19 Sep 2010|La Liga
+147|45|5-1|Panathinaikos|H|W|Left foot|Inside box|Pedro|14 Sep 2010|Champions League Group
+146|22|5-1|Panathinaikos|H|W|Left foot|Inside box|Xavi|14 Sep 2010|Champions League Group
+145|11|4-1|Spain|H|W|Left foot|Inside box|Carlos Tévez|7 Sep 2010|International Friendly
+144|3|3-0|Racing Santander|A|W|Right foot|Inside box|Andrés Iniesta|29 Aug 2010|La Liga
+143|90+1|4-0|Sevilla|H|W|Left foot|Inside box|Andrés Iniesta|21 Aug 2010|Supercopa de Espana Final
+142|43|4-0|Sevilla|H|W|Right foot|Inside box|Dani Alves|21 Aug 2010|Supercopa de Espana Final
+141|25|4-0|Sevilla|H|W|Left foot|Inside box|Xavi|21 Aug 2010|Supercopa de Espana Final
+140|74|4-0|Real Valladolid|H|W|Left foot|Inside box|Yaya Touré|16 May 2010|La Liga
+139|61|4-0|Real Valladolid|H|W|Right foot|Inside box|Yaya Touré|16 May 2010|La Liga
+138|5|3-2|Sevilla|A|W|Left foot|Inside box|Maxwell|8 May 2010|La Liga
+137|90+3|4-1|Tenerife|H|W|Right foot|Inside box|Dani Alves|4 May 2010|La Liga
+136|16|4-1|Tenerife|H|W|Right foot|Inside box|Zlatan Ibrahimović|4 May 2010|La Liga
+135|87|4-1|Villarreal|A|W|Left foot|Inside box|Dani Alves|1 May 2010|La Liga
+134|18|4-1|Villarreal|A|W|Left foot|Inside box|Xavi|1 May 2010|La Liga
+133|32|2-0|Real Madrid|A|W|Right foot|Inside box|Xavi|10 Apr 2010|La Liga
+132|88|4-1|Arsenal|H|W|Left foot|Inside box|-|6 Apr 2010|Champions League Quarter-final
+131|42|4-1|Arsenal|H|W|Left foot|Inside box|Seydou Keita|6 Apr 2010|Champions League Quarter-final
+130|37|4-1|Arsenal|H|W|Right foot|Inside box|Pedro|6 Apr 2010|Champions League Quarter-final
+129|21|4-1|Arsenal|H|W|Left foot|Outside box|-|6 Apr 2010|Champions League Quarter-final
+128|67|4-1|Athletic Bilbao|H|W|Left foot|Inside box|Pedro|3 Apr 2010|La Liga
+127|78|4-2|Real Zaragoza|A|W|Left foot|Outside box|Andrés Iniesta|21 Mar 2010|La Liga
+126|65|4-2|Real Zaragoza|A|W|Left foot|Inside box|-|21 Mar 2010|La Liga
+125|4|4-2|Real Zaragoza|A|W|Header|Inside box|Pedro|21 Mar 2010|La Liga
+124|60|4-0|VfB Stuttgart|H|W|Left foot|Outside box|Dani Alves|17 Mar 2010|Champions League Round of 16
+123|13|4-0|VfB Stuttgart|H|W|Left foot|Outside box|-|17 Mar 2010|Champions League Round of 16
+122|82|3-0|Valencia|H|W|Right foot|Inside box|Thierry Henry|14 Mar 2010|La Liga
+121|80|3-0|Valencia|H|W|Left foot|Inside box|Thierry Henry|14 Mar 2010|La Liga
+120|56|3-0|Valencia|H|W|Left foot|Inside box|Xavi|14 Mar 2010|La Liga
+119|66|2-2|Almería|A|D|Left foot|Inside box|-|6 Mar 2010|La Liga
+118|42|2-2|Almería|A|D|Left foot|Free kick|-|6 Mar 2010|La Liga
+117|84|2-1|Málaga|H|W|Right foot|Inside box|Dani Alves|27 Feb 2010|La Liga
+116|7|2-1|Getafe|H|W|Left foot|Outside box|Yaya Touré|6 Feb 2010|La Liga
+115|54|3-0|Real Valladolid|A|W|Left foot|Inside box|Zlatan Ibrahimović|23 Jan 2010|La Liga
+114|90+1|4-0|Sevilla|H|W|Left foot|Inside box|Éric Abidal|16 Jan 2010|La Liga
+113|85|4-0|Sevilla|H|W|Left foot|Inside box|Dani Alves|16 Jan 2010|La Liga
+112|75|5-0|Tenerife|A|W|Left foot|Outside box|Bojan Krkić|10 Jan 2010|La Liga
+111|45+1|5-0|Tenerife|A|W|Right foot|Inside box|Bojan Krkić|10 Jan 2010|La Liga
+110|36|5-0|Tenerife|A|W|Left foot|Inside box|Bojan Krkić|10 Jan 2010|La Liga
+109|110|2-1|Estudiantes|N|W|Other|Inside box|Dani Alves|19 Dec 2009|Club World Cup Final
+108|55|3-1|Atlante|N|W|Left foot|Inside box|Zlatan Ibrahimović|16 Dec 2009|Club World Cup Semi-final
+107|86|2-1|Dynamo Kyiv|A|W|Left foot|Free kick|-|9 Dec 2009|Champions League Group
+106|80|3-1|Deportivo La Coruña|A|W|Header|Inside box|Pedro|5 Dec 2009|La Liga
+105|26|3-1|Deportivo La Coruña|A|W|Left foot|Outside box|Dani Alves|5 Dec 2009|La Liga
+104|61|1-2|Spain|A|L|Left foot|Penalty|-|14 Nov 2009|International Friendly
+103|64|5-0|Cultural Leonesa|H|W|Left foot|Inside box|Pedro|10 Nov 2009|Copa del Rey Round of 32
+102|86|4-2|Mallorca|H|W|Left foot|Penalty|-|7 Nov 2009|La Liga
+101|80|6-1|Real Zaragoza|H|W|Left foot|Inside box|Andrés Iniesta|25 Oct 2009|La Liga
+100|25|2-0|Dynamo Kyiv|H|W|Left foot|Inside box|Andrés Iniesta|29 Sep 2009|Champions League Group
+099|63|4-1|Racing Santander|A|W|Left foot|Outside box|Xavi|22 Sep 2009|La Liga
+098|23|4-1|Racing Santander|A|W|Left foot|Inside box|Xavi|22 Sep 2009|La Liga
+097|90+3|5-2|Atlético Madrid|H|W|Right foot|Inside box|Dani Alves|19 Sep 2009|La Liga
+096|15|5-2|Atlético Madrid|H|W|Left foot|Inside box|Xavi|19 Sep 2009|La Liga
+095|78|2-0|Getafe|A|W|Header|Inside box|Zlatan Ibrahimović|12 Sep 2009|La Liga
+094|68|3-0|Athletic Bilbao|H|W|Left foot|Penalty|-|23 Aug 2009|Supercopa de Espana Final
+093|50|3-0|Athletic Bilbao|H|W|Right foot|Inside box|Zlatan Ibrahimović|23 Aug 2009|Supercopa de Espana Final
+092|70|2-0|Manchester United|N|W|Header|Inside box|Xavi|27 May 2009|Champions League Final
+091|55|4-1|Athletic Bilbao|N|W|Left foot|Inside box|-|13 May 2009|Copa del Rey Final
+090|75|6-2|Real Madrid|A|W|Left foot|Inside box|Xavi|2 May 2009|La Liga
+089|35|6-2|Real Madrid|A|W|Left foot|Inside box|Xavi|2 May 2009|La Liga
+088|23|2-2|Valencia|A|D|Left foot|Inside box|Andrés Iniesta|25 Apr 2009|La Liga
+087|18|1-0|Getafe|A|W|Left foot|Inside box|Xavi|18 Apr 2009|La Liga
+086|38|4-0|Bayern Munich|H|W|Right foot|Inside box|Thierry Henry|8 Apr 2009|Champions League Quarter-final
+085|9|4-0|Bayern Munich|H|W|Left foot|Inside box|Samuel Eto'o|8 Apr 2009|Champions League Quarter-final
+084|25|4-0|Venezuela|H|W|Left foot|Inside box|Carlos Tévez|28 Mar 2009|World Cup Qualifier
+083|26|6-0|Málaga|H|W|Right foot|Inside box|Xavi|22 Mar 2009|La Liga
+082|40|5-2|Lyon|H|W|Left foot|Inside box|Samuel Eto'o|11 Mar 2009|Champions League Round of 16
+081|31|2-0|Athletic Bilbao|H|W|Left foot|Penalty|-|7 Mar 2009|La Liga
+080|81|1-1|Mallorca|A|D|Left foot|Inside box|-|4 Mar 2009|Copa del Rey Semi-final
+079|30|3-4|Atlético Madrid|A|L|Left foot|Inside box|Thierry Henry|1 Mar 2009|La Liga
+078|83|2-0|France|A|W|Left foot|Inside box|Carlos Tévez|11 Feb 2009|International Friendly
+077|81|2-1|Racing Santander|A|W|Right foot|Inside box|-|1 Feb 2009|La Liga
+076|65|2-1|Racing Santander|A|W|Right foot|Inside box|-|1 Feb 2009|La Liga
+075|76|4-1|Numancia|H|W|Right foot|Inside box|-|24 Jan 2009|La Liga
+074|49|4-1|Numancia|H|W|Left foot|Inside box|Dani Alves|24 Jan 2009|La Liga
+073|21|5-0|Deportivo La Coruña|H|W|Left foot|Inside box|Xavi|17 Jan 2009|La Liga
+072|84|3-2|Osasuna|A|W|Left foot|Outside box|-|11 Jan 2009|La Liga
+071|79|3-1|Atlético Madrid|A|W|Right foot|Inside box|Andrés Iniesta|6 Jan 2009|Copa del Rey Round of 16
+070|57|3-1|Atlético Madrid|A|W|Left foot|Penalty|-|6 Jan 2009|Copa del Rey Round of 16
+069|11|3-1|Atlético Madrid|A|W|Left foot|Inside box|Dani Alves|6 Jan 2009|Copa del Rey Round of 16
+068|90+1|2-0|Real Madrid|H|W|Left foot|Inside box|Thierry Henry|13 Dec 2008|La Liga
+067|90+2|3-0|Sevilla|A|W|Left foot|Outside box|Alexander Hleb|29 Nov 2008|La Liga
+066|78|3-0|Sevilla|A|W|Left foot|Outside box|Xavi|29 Nov 2008|La Liga
+065|49|5-2|Sporting CP|A|W|Left foot|Inside box|Dani Alves|26 Nov 2008|Champions League Group
+064|51|2-0|Recreativo Huelva|A|W|Left foot|Inside box|Xavi|16 Nov 2008|La Liga
+063|86|1-0|Benidorm|H|W|Left foot|Inside box|-|12 Nov 2008|Copa del Rey Round of 32
+062|61|1-1|FC Basel|H|D|Left foot|Outside box|Thierry Henry|4 Nov 2008|Champions League Group
+061|19|4-1|Málaga|A|W|Left foot|Inside box|-|1 Nov 2008|La Liga
+060|4|5-0|FC Basel|A|W|Left foot|Inside box|Dani Alves|22 Oct 2008|Champions League Group
+059|5|2-1|Uruguay|H|W|Header|Inside box|Juan Román Riquelme|11 Oct 2008|World Cup Qualifier
+058|8|6-1|Atlético Madrid|H|W|Left foot|Free kick|-|4 Oct 2008|La Liga
+057|90+4|2-1|Shakhtar Donetsk|A|W|Left foot|Inside box|Xavi|1 Oct 2008|Champions League Group
+056|87|2-1|Shakhtar Donetsk|A|W|Right foot|Inside box|Bojan Krkić|1 Oct 2008|Champions League Group
+055|90+13|2-1|Espanyol|A|W|Left foot|Penalty|-|27 Sep 2008|La Liga
+054|89|6-1|Sporting Gijón|A|W|Header|Inside box|Xavi|21 Sep 2008|La Liga
+053|85|6-1|Sporting Gijón|A|W|Left foot|Inside box|Andrés Iniesta|21 Sep 2008|La Liga
+052|70|1-1|Racing Santander|H|D|Left foot|Penalty|-|13 Sep 2008|La Liga
+051|17|4-1|Mexico|N|W|Left foot|Inside box|Julio Cruz|4 Jun 2008|International Friendly
+050|5|6-0|Valencia|H|W|Left foot|Penalty|-|4 May 2008|La Liga
+049|44|5-1|Levante|H|W|Left foot|Inside box|Xavi|24 Feb 2008|La Liga
+048|79|3-2|Celtic|A|W|Left foot|Inside box|-|20 Feb 2008|Champions League Round of 16
+047|18|3-2|Celtic|A|W|Left foot|Inside box|Deco|20 Feb 2008|Champions League Round of 16
+046|58|2-2|Lyon|A|D|Left foot|Penalty|-|27 Nov 2007|Champions League Group
+045|81|3-0|Recreativo Huelva|H|W|Left foot|Penalty|-|24 Nov 2007|La Liga
+044|37|1-2|Colombia|A|L|Left foot|Inside box|Juan Román Riquelme|20 Nov 2007|World Cup Qualifier
+043|41|2-0|Rangers|H|W|Left foot|Inside box|-|7 Nov 2007|Champions League Group
+042|80|2-0|Almería|H|W|Left foot|Penalty|-|28 Oct 2007|La Liga
+041|43|2-0|Venezuela|A|W|Left foot|Outside box|Carlos Tévez|16 Oct 2007|World Cup Qualifier
+040|19|3-0|Atlético Madrid|H|W|Left foot|Inside box|Ronaldinho|7 Oct 2007|La Liga
+039|66|2-0|VfB Stuttgart|A|W|Right foot|Inside box|Thierry Henry|2 Oct 2007|Champions League Group
+038|50|4-1|Levante|A|W|Left foot|Inside box|Deco|29 Sep 2007|La Liga
+037|10|4-1|Real Zaragoza|H|W|Left foot|Inside box|Deco|26 Sep 2007|La Liga
+036|5|4-1|Real Zaragoza|H|W|Left foot|Outside box|Thierry Henry|26 Sep 2007|La Liga
+035|79|2-1|Sevilla|H|W|Left foot|Penalty|-|22 Sep 2007|La Liga
+034|72|2-1|Sevilla|H|W|Left foot|Inside box|Thierry Henry|22 Sep 2007|La Liga
+033|82|3-0|Lyon|H|W|Left foot|Inside box|Andrés Iniesta|19 Sep 2007|Champions League Group
+032|61|3-0|Mexico|N|W|Left foot|Inside box|Carlos Tévez|11 Jul 2007|Copa America Semi-final
+031|62|4-0|Peru|N|W|Left foot|Inside box|Juan Román Riquelme|8 Jul 2007|Copa America Quarter-final
+030|51|5-1|Gimnàstic|A|W|Left foot|Inside box|-|17 Jun 2007|La Liga
+029|34|5-1|Gimnàstic|A|W|Left foot|Outside box|Deco|17 Jun 2007|La Liga
+028|57|2-2|Espanyol|H|D|Right foot|Inside box|Deco|9 Jun 2007|La Liga
+027|43|2-2|Espanyol|H|D|Other|Inside box|-|9 Jun 2007|La Liga
+026|74|4-3|Algeria|N|W|Left foot|Inside box|Pablo Aimar|5 Jun 2007|International Friendly
+025|55|4-3|Algeria|N|W|Left foot|Penalty|-|5 Jun 2007|International Friendly
+024|80|6-0|Atlético Madrid|A|W|Left foot|Inside box|Giovanni van Bronckhorst|20 May 2007|La Liga
+023|39|6-0|Atlético Madrid|A|W|Left foot|Inside box|Samuel Eto'o|20 May 2007|La Liga
+022|45|5-2|Getafe|H|W|Left foot|Inside box|Deco|18 Apr 2007|Copa del Rey Semi-final
+021|29|5-2|Getafe|H|W|Right foot|Inside box|-|18 Apr 2007|Copa del Rey Semi-final
+020|45|2-1|Deportivo La Coruña|H|W|Left foot|Inside box|Ronaldinho|31 Mar 2007|La Liga
+019|86|4-0|Recreativo Huelva|A|W|Left foot|Inside box|-|17 Mar 2007|La Liga
+018|90+1|3-3|Real Madrid|H|D|Left foot|Inside box|Ronaldinho|10 Mar 2007|La Liga
+017|28|3-3|Real Madrid|H|D|Left foot|Inside box|-|10 Mar 2007|La Liga
+016|11|3-3|Real Madrid|H|D|Left foot|Inside box|Samuel Eto'o|10 Mar 2007|La Liga
+015|80|3-1|Sevilla|H|W|Right foot|Inside box|Xavi|15 Oct 2006|La Liga
+014|89|1-1|Werder Bremen|A|D|Left foot|Inside box|Deco|27 Sep 2006|Champions League Group
+013|36|3-0|Osasuna|H|W|Left foot|Inside box|Samuel Eto'o|9 Sep 2006|La Liga
+012|59|3-2|Celta Vigo|A|W|Left foot|Inside box|Andrés Iniesta|28 Aug 2006|La Liga
+011|88|6-0|Serbia and Montenegro|N|W|Right foot|Inside box|Carlos Tévez|16 Jun 2006|World Cup Group
+010|6|2-3|Croatia|N|L|Left foot|Outside box|-|1 Mar 2006|International Friendly
+009|84|5-1|Real Betis|H|W|Left foot|Inside box|-|18 Feb 2006|La Liga
+008|42|2-1|Real Zaragoza|H|W|Header|Inside box|Ludovic Giuly|1 Feb 2006|Copa del Rey Quarter-final
+007|83|3-0|Mallorca|A|W|Left foot|Inside box|Ronaldinho|29 Jan 2006|La Liga
+006|75|3-0|Mallorca|A|W|Right foot|Inside box|Sylvinho|29 Jan 2006|La Liga
+005|82|2-0|Alavés|H|W|Left foot|Inside box|-|22 Jan 2006|La Liga
+004|50|2-1|Athletic Bilbao|H|W|Left foot|Inside box|-|15 Jan 2006|La Liga
+003|51|4-1|Racing Santander|H|W|Left foot|Inside box|Samuel Eto'o|27 Nov 2005|La Liga
+002|34|5-0|Panathinaikos|H|W|Left foot|Inside box|-|2 Nov 2005|Champions League Group
+001|90+1|2-0|Albacete|H|W|Left foot|Inside box|Ronaldinho|1 May 2005|La Liga

@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every Messi Goal</title>
+<meta name="description" content="All 937 official goals Lionel Messi scored for Barcelona, Argentina, PSG and Inter Miami, in order, each with its path drawn on a pitch.">
+<meta property="og:title" content="Every Messi Goal">
+<meta property="og:description" content="All 937 official goals for Barcelona, Argentina, PSG and Inter Miami, each traced on the pitch.">
+<meta name="theme-color" content="#0b110f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123824'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='34' fill='%23f1eee0'%3E10%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Big+Shoulders+Display:wght@700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Floodlit night match: dark turf, chalk lines, one colour per team (Barcelona, Argentina, PSG, Inter Miami).
+   Layout: header + per-year histogram, then a three-pane app (goal list | pitch | goal card). */
+:root{
+  --bg:#0b110f;
+  --panel:#111916;
+  --panel2:#16201c;
+  --rule:#22302a;
+  --text:#ecf1ea;
+  --muted:#8fa197;
+  --chalk:#f1eee0;
+  --turf1:#123824;
+  --turf2:#154029;
+  --bar:#f0506b;
+  --arg:#8fd3ff;
+  --psg:#7088ff;
+  --mia:#ff9fce;
+  --display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;
+  --body:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text)}
+body{font-family:var(--body);font-size:15px;line-height:1.45;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--chalk);outline-offset:2px}
+.wrap{max-width:1720px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono)}
+
+/* ---------- header ---------- */
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 40px;align-items:end;padding:30px 0 22px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(50px,7vw,112px);line-height:.86;letter-spacing:.004em;margin:.12em 0 .14em;text-wrap:balance}
+@media (min-width:981px){h1{white-space:nowrap}}
+h1 .o{color:transparent;-webkit-text-stroke:2px var(--chalk)}
+.lede{max-width:64ch;color:var(--muted);margin:0;font-size:16px}
+.lede b{color:var(--text);font-weight:600}
+.totals{display:grid;grid-template-columns:auto;gap:10px;min-width:300px}
+.big{display:flex;align-items:baseline;gap:12px}
+.big .num{font-family:var(--display);font-weight:900;font-size:clamp(72px,9vw,132px);line-height:.8;font-variant-numeric:tabular-nums}
+.big .lbl{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;line-height:1.3}
+.teams{display:grid;gap:6px}
+.trow{display:grid;grid-template-columns:110px 44px 1fr;align-items:center;gap:10px;font-size:13px}
+.trow .tn{display:flex;align-items:center;gap:8px}
+.trow .dot{width:9px;height:9px;border-radius:50%;background:var(--tc)}
+.trow .ct{font-family:var(--mono);text-align:right;font-variant-numeric:tabular-nums}
+.trow .track{height:6px;background:var(--panel2);border-radius:3px;overflow:hidden}
+.trow .fill{height:100%;background:var(--tc);border-radius:3px}
+
+/* ---------- year histogram ---------- */
+.years{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:14px 0 10px;overflow-x:auto}
+.yhead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px}
+.yhead h2{font-family:var(--display);font-weight:800;font-size:20px;text-transform:uppercase;letter-spacing:.02em;margin:0}
+.yhead .hint{font-size:12px;color:var(--muted)}
+.ybars{display:grid;grid-template-columns:repeat(22,minmax(34px,1fr));gap:6px;min-width:820px;align-items:end;height:136px}
+.ybar{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-end;height:100%;border-radius:6px;padding:0 2px;position:relative}
+.ybar .cnt{font-family:var(--mono);font-size:11px;text-align:center;color:var(--muted);margin-bottom:3px;font-variant-numeric:tabular-nums}
+.ybar .stack{display:flex;flex-direction:column-reverse;border-radius:3px 3px 0 0;overflow:hidden;opacity:.92;transition:opacity .15s}
+.ybar .stack i{display:block;background:var(--tc)}
+.ybar .yr{font-family:var(--mono);font-size:11px;text-align:center;color:var(--muted);margin-top:5px}
+.ybar:hover .stack{opacity:1}
+.ybar:hover .cnt,.ybar:hover .yr{color:var(--text)}
+.ybar[aria-pressed="true"] .yr{color:var(--bg);background:var(--chalk);border-radius:3px}
+.ybar[aria-pressed="true"] .cnt{color:var(--text)}
+.ybars.has-sel .ybar[aria-pressed="false"] .stack{opacity:.35}
+.ybar:focus-visible{outline:2px solid var(--chalk)}
+
+/* ---------- app ---------- */
+.app{display:grid;grid-template-columns:minmax(300px,370px) minmax(0,1fr) minmax(320px,390px);gap:14px;height:calc(100vh - 28px);min-height:640px;max-height:1100px;margin:14px 0 18px}
+.pane{background:var(--panel);border:1px solid var(--rule);border-radius:14px;min-height:0}
+.listpane{display:flex;flex-direction:column;overflow:hidden}
+.filters{padding:12px;border-bottom:1px solid var(--rule);display:grid;gap:9px}
+.search{display:flex;align-items:center;gap:8px;background:var(--panel2);border:1px solid var(--rule);border-radius:9px;padding:0 10px}
+.search svg{flex:none;opacity:.6}
+.search input{all:unset;flex:1;height:36px;font-size:14px;color:var(--text)}
+.search input::placeholder{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{border:1px solid var(--rule);background:transparent;border-radius:999px;padding:4px 10px;font-size:12.5px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;color:var(--muted);transition:background .12s,color .12s,border-color .12s}
+.chip:hover{color:var(--text);border-color:#33453c}
+.chip[aria-pressed="true"]{background:var(--chalk);color:#0b110f;border-color:var(--chalk);font-weight:600}
+.chip .dot{width:8px;height:8px;border-radius:50%;background:var(--tc)}
+.chip .n{font-family:var(--mono);font-size:11px;opacity:.75}
+.frow{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12.5px;color:var(--muted)}
+.frow .res b{color:var(--text);font-family:var(--mono);font-weight:500}
+.linkbtn{all:unset;cursor:pointer;color:var(--chalk);font-size:12.5px;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#55685e}
+.linkbtn:hover{text-decoration-color:var(--chalk)}
+.list{overflow:auto;flex:1;overscroll-behavior:contain}
+.ygrp{position:sticky;top:0;z-index:2;background:color-mix(in srgb,var(--panel) 92%,transparent);backdrop-filter:blur(6px);display:flex;justify-content:space-between;align-items:baseline;padding:8px 14px 6px;border-bottom:1px solid var(--rule)}
+.ygrp b{font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:.02em}
+.ygrp span{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.row{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 12px 8px 14px;border-bottom:1px solid #1a2520;cursor:pointer;position:relative;content-visibility:auto;contain-intrinsic-size:auto 54px}
+.row::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:3px;border-radius:0 3px 3px 0;background:var(--tc);opacity:.55}
+.row:hover{background:#151f1b}
+.row[aria-current="true"]{background:#1b2722}
+.row[aria-current="true"]::before{opacity:1;width:4px}
+.row .mid{min-width:0}
+.row .no{font-family:var(--mono);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.row[aria-current="true"] .no{color:var(--text)}
+.row .m1{display:block;font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .m1 .sc{font-family:var(--mono);font-weight:500;font-size:12.5px;color:var(--muted);margin-left:4px}
+.row .m1 .star{color:#ffd98a;margin-right:4px;font-size:12px}
+.row .m2{display:block;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .rt{text-align:right;display:grid;gap:2px;justify-items:end}
+.row .min{font-family:var(--mono);font-size:12px;font-variant-numeric:tabular-nums}
+.row .kd{font-family:var(--mono);font-size:10px;letter-spacing:.04em;color:var(--muted);border:1px solid var(--rule);border-radius:4px;padding:0 4px;line-height:15px}
+.empty{padding:30px 16px;color:var(--muted);text-align:center}
+
+/* ---------- pitch ---------- */
+.pitchpane{display:flex;flex-direction:column;overflow:hidden;position:relative}
+.pbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid var(--rule);flex-wrap:wrap}
+.pbar .now{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1}
+.pbar .now b{color:var(--text);font-weight:600}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:9px;padding:2px;background:var(--panel2)}
+.seg button{all:unset;cursor:pointer;font-size:12.5px;padding:5px 11px;border-radius:7px;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--chalk);color:#0b110f;font-weight:600}
+.seg button:focus-visible{outline:2px solid var(--chalk)}
+.pitchwrap{flex:1;min-height:0;position:relative;display:flex;align-items:center;justify-content:center;padding:6px 8px 0;background:radial-gradient(120% 70% at 50% 0%,#17251f 0%,var(--panel) 62%)}
+svg.pitch{width:100%;height:100%;display:block}
+.pfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid var(--rule);flex-wrap:wrap}
+.ctrls{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.btn{border:1px solid var(--rule);background:var(--panel2);border-radius:9px;height:34px;padding:0 12px;display:inline-flex;align-items:center;gap:7px;cursor:pointer;font-size:13px;white-space:nowrap}
+.btn:hover{border-color:#3a4d43}
+.btn[aria-pressed="true"]{background:var(--chalk);color:#0b110f;border-color:var(--chalk)}
+.btn svg{width:14px;height:14px}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--muted);flex-wrap:wrap}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend svg{width:26px;height:8px}
+.bodysplit{display:none;width:100%;gap:8px;align-items:center;font-size:12px;color:var(--muted)}
+.bodysplit .bar{flex:1;display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--panel2)}
+.bodysplit .bar i{display:block;height:100%}
+.bodysplit .keys{display:flex;gap:12px;flex-wrap:wrap}
+.bodysplit .keys b{color:var(--text);font-family:var(--mono);font-weight:500}
+.mode-breakdown .bodysplit{display:flex;flex-wrap:wrap}
+.mode-breakdown .legend,.mode-breakdown .ctrls .tr-only{display:none}
+
+/* SVG pitch parts */
+.pl{fill:none;stroke:var(--chalk);stroke-opacity:.62;stroke-width:.13}
+.pl-f{fill:var(--chalk);fill-opacity:.7}
+.goalframe{fill:none;stroke:var(--chalk);stroke-width:.24;stroke-linejoin:round}
+.pass{fill:none;stroke:var(--chalk);stroke-opacity:.75;stroke-width:.2;stroke-dasharray:.7 .55;stroke-linecap:round}
+.run{fill:none;stroke:var(--tc);stroke-width:.28;stroke-dasharray:.05 .62;stroke-linecap:round}
+.shotg{fill:none;stroke:#000;stroke-opacity:.35;stroke-width:.32;stroke-linecap:round}
+.shot{fill:none;stroke:var(--tc);stroke-width:.42;stroke-linecap:round;filter:url(#glow)}
+.lbl{font-family:var(--mono);font-size:1.35px;fill:var(--chalk);paint-order:stroke;stroke:#0b1a12;stroke-width:.32px;stroke-linejoin:round}
+.lbl.min{font-size:1.6px;font-weight:600}
+.tok circle{stroke:#0b1a12;stroke-width:.14}
+.tok text{font-family:var(--display);font-weight:900;font-size:1.25px;text-anchor:middle;dominant-baseline:central}
+.zone{fill:var(--chalk);fill-opacity:.05;stroke:var(--chalk);stroke-opacity:.22;stroke-width:.12;stroke-dasharray:.5 .4}
+.znum{font-family:var(--display);font-weight:900;fill:var(--chalk);text-anchor:middle}
+.zlbl{font-family:var(--mono);fill:var(--muted);text-anchor:middle;font-size:1.25px;letter-spacing:.05px;text-transform:uppercase}
+.zpct{font-family:var(--mono);fill:var(--chalk);fill-opacity:.7;text-anchor:middle;font-size:1.3px}
+
+/* ---------- goal card ---------- */
+.card{overflow:auto;padding:18px 18px 20px;display:flex;flex-direction:column;gap:14px}
+.card>*{flex-shrink:0}
+.ctop{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.badge{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;border:1px solid var(--rule);border-radius:999px;padding:3px 10px 3px 8px}
+.badge .dot{width:9px;height:9px;border-radius:50%;background:var(--tc)}
+.sig{font-size:12px;color:#ffd98a;font-family:var(--mono)}
+.gnum{font-family:var(--display);font-weight:900;font-size:clamp(84px,7.4vw,124px);line-height:.78;letter-spacing:-.01em;color:var(--tc);font-variant-numeric:tabular-nums;display:flex;align-items:flex-start;gap:6px}
+.gnum small{font-size:.28em;line-height:1;color:var(--muted);font-weight:800;margin-top:.18em}
+.gtitle{font-family:var(--display);font-weight:800;font-size:28px;line-height:1.02;text-transform:uppercase;letter-spacing:.01em;margin:0;text-wrap:balance}
+.gtitle .sc{font-family:var(--mono);font-weight:500;font-size:.72em;letter-spacing:0;padding:0 .25em;white-space:nowrap}
+.gmeta{font-size:13px;color:var(--muted);margin-top:4px}
+.gname{font-weight:600;color:var(--text);font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.stats div{background:var(--panel2);padding:8px 10px;min-width:0}
+.stats dt{font-family:var(--mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.stats dd{margin:2px 0 0;font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.desc{margin:0;font-size:15px;line-height:1.55;max-width:62ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;border-radius:6px;padding:3px 8px;background:var(--panel2);border:1px solid var(--rule)}
+.tag.ms{border-color:color-mix(in srgb,var(--tc) 55%,var(--rule));color:var(--text)}
+.tag.gold{border-color:#6b5a2e;color:#ffd98a}
+.mouth h3,.runs h3{font-family:var(--mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:0 0 6px;font-weight:500}
+.mouth svg{width:100%;height:auto;display:block}
+.runs{display:grid;gap:4px;font-size:13px}
+.runs .r{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--rule);padding:3px 0}
+.runs .r span:last-child{font-family:var(--mono);color:var(--text)}
+.runs .r span:first-child{color:var(--muted)}
+.note{font-size:12px;color:var(--muted);border-left:2px solid var(--rule);padding-left:10px;margin:0}
+.navrow{display:flex;gap:6px}
+.navrow .btn{flex:1;justify-content:center}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--rule);padding:22px 0 40px;color:var(--muted);font-size:13px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 40px}
+footer h4{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;margin:0 0 6px;color:var(--text);font-weight:500}
+footer p{margin:0 0 6px;max-width:62ch}
+footer a{color:var(--chalk);text-underline-offset:3px;text-decoration-color:#55685e}
+
+/* ---------- responsive ---------- */
+@media (max-width:1380px){
+  .app{grid-template-columns:minmax(290px,350px) minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+  .stagecol{display:flex;flex-direction:column;gap:14px;overflow:auto;min-height:0}
+  .stagecol .pitchpane{flex:none;height:min(78vh,860px)}
+  .stagecol .card{overflow:visible}
+}
+@media (min-width:1381px){ .stagecol{display:contents} }
+@media (max-width:980px){
+  .top{grid-template-columns:1fr}
+  .totals{min-width:0}
+  .app{display:flex;flex-direction:column-reverse;height:auto;max-height:none;min-height:0}
+  .listpane{height:78vh}
+  .stagecol{overflow:visible}
+  .stagecol .pitchpane{height:auto}
+  .pitchwrap{flex:none;aspect-ratio:76/66.2}
+}
+@media (max-width:520px){
+  .wrap{padding:0 14px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .legend{gap:10px}
+  .pbar .now{display:none}
+  .btn{padding:0 10px;font-size:12.5px}
+  .legend{font-size:11.5px}
+}
+@media (prefers-reduced-motion:reduce){ *{transition:none!important} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <div class="eyebrow">Lionel Messi · 1 May 2005 – <span id="thru">1 Nov 2026</span></div>
+      <h1><span class="o">Every</span> Messi Goal</h1>
+      <p class="lede">All <b id="totalTxt">937</b> official goals for Barcelona, Argentina, Paris Saint-Germain and Inter Miami, in order. Pick any goal to watch its path drawn on the pitch: the pass, the carry, the shot and where it beat the goalkeeper.</p>
+    </div>
+    <div class="totals" aria-label="Goals by team">
+      <div class="big"><span class="num" id="bigTotal">937</span><span class="lbl">official<br>career goals</span></div>
+      <div class="teams" id="teamRows"></div>
+    </div>
+  </header>
+
+  <section class="years" aria-label="Goals per calendar year">
+    <div class="yhead"><h2>Goals per year</h2><span class="hint">Click a year to filter the list</span></div>
+    <div class="ybars" id="ybars"></div>
+  </section>
+
+  <main class="app" id="app">
+    <aside class="pane listpane" aria-label="Goal list">
+      <div class="filters">
+        <label class="search" for="q">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="Opponent, competition, assist, year" autocomplete="off">
+        </label>
+        <div class="chips" id="teamChips" role="group" aria-label="Team"></div>
+        <div class="chips" id="kindChips" role="group" aria-label="Goal type"></div>
+        <div class="chips" id="footChips" role="group" aria-label="Body part"></div>
+        <div class="frow">
+          <span class="res" id="resTxt"></span>
+          <span style="display:flex;gap:12px">
+            <button class="linkbtn" id="orderBtn" type="button">Newest first</button>
+            <button class="linkbtn" id="resetBtn" type="button">Reset</button>
+          </span>
+        </div>
+      </div>
+      <div class="list" id="list" role="list"></div>
+    </aside>
+
+    <div class="stagecol">
+      <section class="pane pitchpane" id="pitchpane" aria-label="Pitch">
+        <div class="pbar">
+          <div class="now" id="nowTxt"></div>
+          <div class="seg" role="group" aria-label="View">
+            <button type="button" id="vTraj" aria-pressed="true">Goal path</button>
+            <button type="button" id="vBd" aria-pressed="false">Breakdown</button>
+          </div>
+        </div>
+        <div class="pitchwrap"><svg class="pitch" id="pitch" viewBox="-4 -5.2 76 66.2" role="img" aria-label="Pitch with the selected goal's path"></svg></div>
+        <div class="pfoot">
+          <div class="ctrls">
+            <button class="btn" type="button" id="prevBtn" title="Previous goal (←)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 5-7 7 7 7"/></svg><span>Prev</span></button>
+            <button class="btn tr-only" type="button" id="replayBtn" title="Replay (R)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Replay</span></button>
+            <button class="btn" type="button" id="nextBtn" title="Next goal (→)"><span>Next</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m9 5 7 7-7 7"/></svg></button>
+            <button class="btn tr-only" type="button" id="autoBtn" aria-pressed="false" title="Play through the list"><span>Auto-play</span></button>
+          </div>
+          <div class="legend" aria-hidden="true">
+            <span><svg viewBox="0 0 26 8"><path d="M1 4H25" stroke="#f1eee0" stroke-opacity=".75" stroke-width="1.6" stroke-dasharray="4 3"/></svg>Pass</span>
+            <span><svg viewBox="0 0 26 8"><path d="M2 4H25" stroke="var(--tc,#f1eee0)" stroke-width="2.2" stroke-dasharray=".1 4.2" stroke-linecap="round"/></svg>Messi on the ball</span>
+            <span><svg viewBox="0 0 26 8"><path d="M1 4H25" stroke="var(--tc,#f1eee0)" stroke-width="3" stroke-linecap="round"/></svg>Shot</span>
+          </div>
+          <div class="bodysplit" id="bodysplit"></div>
+        </div>
+      </section>
+
+      <section class="pane card" id="card" aria-live="polite" aria-label="Selected goal"></section>
+    </div>
+  </main>
+
+  <footer>
+    <div>
+      <h4>Data</h4>
+      <p>Goal-by-goal records (career number, date, opponent, minute, body part, goal type, assist) from <a href="https://www.messivsronaldo.app/messi-all-goals/">messivsronaldo.app</a>. Argentina venues and the score after each international goal from Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_international_goals_scored_by_Lionel_Messi">list of Messi's international goals</a>. Counts run through <span id="thru2">1 Nov 2026</span>; goals in the 2026 MLS Cup Playoffs are not included yet.</p>
+    </div>
+    <div>
+      <h4>How the paths are drawn</h4>
+      <p>There is no public tracking data for most of these goals, so every path is a reconstruction. The <b id="sigCount">66</b> signature goals marked ★ have write-ups from match reports, and for <b id="reconCount">40</b> of them the pass, run, shot and finish were also placed by hand from those reports. Every other path is modeled from the recorded goal type, body part and assist: a penalty starts on the spot, a free kick outside the box, and so on. Read those as a sketch of how the goal was scored, not as exact positions. Each goal card says which kind of path you are looking at.</p>
+    </div>
+    <div>
+      <h4>Keyboard</h4>
+      <p>← and → step through the current list. R replays the goal. The page address names the selected goal (for example #goal-900), so you can link to one.</p>
+    </div>
+  </footer>
+</div>
+
+<script type="application/json" id="goal-data">__DATA__</script>
+<script>
+(() => {
+"use strict";
+const DATA = JSON.parse(document.getElementById("goal-data").textContent);
+const G = DATA.goals;
+const byN = n => G[n - 1];
+
+const TEAM = {
+  BAR:{name:"Barcelona", c:"var(--bar)", hex:"#f0506b"},
+  ARG:{name:"Argentina", c:"var(--arg)", hex:"#8fd3ff"},
+  PSG:{name:"Paris Saint-Germain", short:"PSG", c:"var(--psg)", hex:"#7088ff"},
+  MIA:{name:"Inter Miami", c:"var(--mia)", hex:"#ff9fce"}
+};
+const TEAM_ORDER = ["BAR","ARG","PSG","MIA"];
+const KIND = {IB:"Inside box", OB:"Outside box", FK:"Free kick", PK:"Penalty", HD:"Header"};
+const KIND_SHORT = {IB:"BOX", OB:"OUT", FK:"FK", PK:"PEN", HD:"HEAD"};
+const FOOT = {L:"Left foot", R:"Right foot", H:"Head", O:"Other"};
+const kindOf = g => g.t === "PK" ? "PK" : g.t === "FK" ? "FK" : g.b === "H" ? "HD" : g.t === "OB" ? "OB" : "IB";
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const fmtDate = iso => { const [y,m,d] = iso.split("-").map(Number); return `${d} ${MONTHS[m-1]} ${y}`; };
+const dash = s => s.replace(/-/g, "–");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ord = n => { const s = ["th","st","nd","rd"], v = n % 100; return n + (s[(v-20)%10] || s[v] || s[0]); };
+const WORDS = ["zero","one","two","three","four","five","six"];
+const ORDW = ["","first","second","third","fourth","fifth","sixth"];
+
+/* ------------------------------------------------------------------
+   Signature goals: paths placed from match reports.
+   Coordinates in metres: x across the pitch (0 = left touchline,
+   68 = right, as Messi attacks upward), y = distance from goal line.
+   S = shot origin, run = Messi's carry before the shot, pass = where
+   the final ball came from, tgt = [-1 left post .. 1 right post,
+   0 ground .. 1 crossbar], bow > 0 bends the flight to the left.
+------------------------------------------------------------------- */
+const SIG = {
+  1:{t:"The first of many", d:"Ronaldinho scooped a pass over the Albacete defence and the 17-year-old lifted a left-footed lob over the goalkeeper. An almost identical finish minutes earlier had been ruled out for offside; this one stood, and Ronaldinho hoisted him onto his back to celebrate.", pass:[41,33], run:[[36.6,17],[35.9,14.2]], S:[35.7,13.6], tgt:[0.1,0.62], lob:1},
+  10:{d:"Two minutes after setting up Carlos Tévez's equaliser, he put Argentina 2–1 up with a left-footed shot from outside the area: his first international goal. Croatia came back to win 3–2 in stoppage time."},
+  11:{d:"Came off the bench and scored Argentina's sixth against Serbia and Montenegro, set up by Carlos Tévez. At 18 years and 357 days he became Argentina's youngest scorer at a World Cup."},
+  18:{d:"Completed a hat-trick in stoppage time to rescue a 3–3 draw against Real Madrid at Camp Nou. He was 19."},
+  21:{t:"The Getafe goal", d:"Collected the ball in his own half near the right touchline and ran some 60 metres, slaloming past Getafe players, before rounding the goalkeeper and finishing from a tight angle. It drew instant comparisons with Diego Maradona's 1986 goal against England.", run:[[57,58],[53.5,52],[50,44],[47,35],[45,26],[42.5,17],[40,9.5],[39.2,5.4],[41,3.8]], S:[41.3,3.5], tgt:[-0.15,0.2], bow:-0.02},
+  27:{t:"The hand goal", d:"With Barcelona a goal down, he bundled the ball in with his hand from close range and the goal stood. He scored again after the break, but Espanyol equalised late and the match finished 2–2.", run:[[31.5,6.2]], S:[33,2.9], tgt:[-0.2,0.35]},
+  32:{t:"The Mexico chip", d:"Ran onto Carlos Tévez's pass on the right of the area and chipped Oswaldo Sánchez from a tight angle with his left foot in the 2007 Copa América semi-final.", pass:[30,31], run:[[44,19],[46,14]], S:[46.4,12.6], tgt:[-0.35,0.82], lob:1},
+  92:{t:"Rome, 2009", d:"Rose to meet Xavi's cross from the right and looped a header over Edwin van der Sar to put Barcelona 2–0 up in the Champions League final in Rome.", pass:[55,25], S:[34.5,8.8], tgt:[-0.6,0.72], lob:1, h:0.6},
+  109:{d:"Bundled Dani Alves's cross in with his chest in the 110th minute to win the Club World Cup final, completing Barcelona's six trophies of 2009.", pass:[60,17], S:[36,4.2], tgt:[0.25,0.35]},
+  129:{d:"The first of four against Arsenal: a fierce left-footed shot from the edge of the area into the top corner.", run:[[33,27],[35.5,21.5]], S:[35.8,20], tgt:[-0.82,0.86], bow:0.06, h:0.3},
+  132:{d:"His fourth of the night: four goals in a single Champions League quarter-final, a competition record."},
+  194:{t:"The Bernabéu slalom", d:"Took Sergio Busquets's pass about 35 metres out and slalomed through the Real Madrid defence before poking a right-footed finish past Iker Casillas, sealing a 2–0 win in the Champions League semi-final first leg.", pass:[38,47], run:[[42,38],[39.5,32],[36,26],[32,19],[28.5,12.5],[27,9.6]], S:[26.8,9], tgt:[0.6,0.1], bow:-0.03},
+  196:{t:"Wembley, 2011", d:"Received from Andrés Iniesta, turned and drove a low left-footed shot from 25 metres past Edwin van der Sar to put Barcelona 2–1 up in the Champions League final. They won 3–1.", pass:[29,30], run:[[35.5,25.5],[37,23.6]], S:[37.2,23], tgt:[-0.62,0.12], bow:0.05, h:0.08},
+  250:{d:"His fifth goal of the night against Bayer Leverkusen, the first time a player had scored five in a Champions League match."},
+  279:{d:"Completed a hat-trick with a curling left-footed shot from outside the area to win a seven-goal friendly against Brazil 4–3 at MetLife Stadium.", run:[[46,28],[43,22.5]], S:[42,21], tgt:[-0.86,0.5], bow:0.16, h:0.25},
+  313:{d:"His 85th goal of 2012, equalling Gerd Müller's 1972 record for goals in a calendar year."},
+  314:{t:"86 in a year", d:"Nine minutes after equalling it, he broke Gerd Müller's 40-year-old record with his 86th goal of 2012. He finished the year on 91."},
+  337:{d:"Andrés Iniesta found him at the edge of the area and he curled a left-footed shot into the far corner. Barcelona beat Milan 4–0 to overturn a 2–0 first-leg defeat.", pass:[29,27], run:[[39,20],[37.8,18]], S:[37.6,17.6], tgt:[-0.8,0.45], bow:0.14, h:0.2},
+  384:{d:"Completed a hat-trick from the penalty spot in a 4–3 win at the Bernabéu: the goals that made him El Clásico's all-time top scorer."},
+  393:{d:"His first World Cup goal since 2006: he exchanged passes with Gonzalo Higuaín, moved onto his left foot and curled the ball in off the post at the Maracanã.", run:[[47,33],[43,27],[40,22.5],[38,20]], S:[37.6,19.2], tgt:[-0.93,0.3], bow:0.14, h:0.2},
+  394:{d:"Deep in stoppage time of a goalless game, he took Ezequiel Lavezzi's pass on the right, shifted inside and curled a left-footed shot into the far corner to beat Iran.", pass:[57,27], run:[[47,23],[44.5,21.5]], S:[44,21], tgt:[-0.86,0.62], bow:0.22, h:0.3},
+  396:{d:"A free kick on the stroke of half-time against Nigeria: his second goal of the game and fourth of the group stage."},
+  411:{d:"A free kick that took him to 251 La Liga goals, level with Telmo Zarra's record."},
+  412:{t:"Passing Zarra", d:"His 252nd La Liga goal, breaking the competition's scoring record of 251 held by Telmo Zarra since 1955."},
+  414:{d:"His 72nd Champions League goal, taking him past Raúl's 71 to become the competition's all-time top scorer at the time."},
+  451:{d:"Opened the scoring 13 minutes from time with a low left-footed shot from the edge of the area past Manuel Neuer.", pass:[57,24], run:[[43,21],[40.5,19.4]], S:[40,19], tgt:[-0.88,0.08], bow:0.05, h:0.06},
+  452:{t:"The Boateng goal", d:"Ivan Rakitić slipped him in on the right of the box. Messi checked back inside, leaving Jérôme Boateng on the ground, and chipped Manuel Neuer with his right foot.", pass:[36,33], run:[[45.5,15],[43.5,12.6],[40.6,11.2]], S:[40.2,11], tgt:[0.05,0.62], lob:1},
+  456:{t:"The Copa final run", d:"Picked the ball up on the right touchline near halfway, slipped between three Athletic Club players, cut inside and beat the goalkeeper at his near post. One of the finest goals of his career.", run:[[64,45],[62.5,37],[60,30],[56.5,23],[51.5,17],[46.5,12],[43.6,9.8]], S:[43.2,9.4], tgt:[0.78,0.15], bow:0.03},
+  460:{d:"His second direct free kick in the first 16 minutes of the UEFA Super Cup in Tbilisi. Barcelona beat Sevilla 5–4 after extra time."},
+  500:{d:"His 500th official career goal: a right-footed finish from Jordi Alba's pass in a 2–1 home defeat by Valencia."},
+  508:{t:"Passing Batistuta", d:"A curling free kick into the top corner against the United States: his 55th international goal, overtaking Gabriel Batistuta as Argentina's all-time top scorer.", S:[36.5,23.5], tgt:[-0.84,0.88], bow:0.22, h:0.7},
+  558:{t:"Shirt to the Bernabéu", d:"With the last kick of the game he swept Jordi Alba's cut-back into the corner to win El Clásico 3–2. It was his 500th goal for Barcelona, and he celebrated by holding his shirt up to the Bernabéu crowd.", pass:[15,8], run:[[28,13]], S:[28.2,12.6], tgt:[0.7,0.15], bow:-0.04},
+  600:{d:"His 600th career goal: a free kick over the wall past Jan Oblak, the only goal of the game against Atlético Madrid."},
+  617:{d:"Brought down Éver Banega's long pass on his thigh, nudged it on with his left foot and finished with his right into the far corner.", pass:[30,50], run:[[43,15.5],[41.8,13.8]], S:[41.5,13.3], tgt:[-0.78,0.5], bow:-0.05, h:0.2},
+  661:{d:"A curling left-footed shot from outside the area to put Barcelona ahead against Manchester United."},
+  662:{d:"Four minutes after his first, a right-footed shot from the edge of the box squirmed under David de Gea."},
+  665:{t:"The Liverpool free kick", d:"A free kick from about 35 yards that flew into the top corner past Alisson: his 600th goal for Barcelona, in a 3–0 semi-final first-leg win.", S:[37.5,31.5], tgt:[-0.86,0.9], bow:0.2, h:0.85},
+  700:{t:"Panenka", d:"His 700th career goal: a Panenka penalty, chipped down the middle as Jan Oblak dived.", S:[34,11], tgt:[0,0.58], lob:1, h:0.5},
+  714:{d:"Jaume Domènech saved his penalty and Messi headed in the rebound: his 643rd goal for Barcelona, equalling Pelé's record for goals with one club.", pass:[33.6,1.3], passLabel:"Penalty saved", S:[34.8,4.4], tgt:[0.3,0.4]},
+  715:{t:"Passing Pelé", d:"His 644th goal for Barcelona, breaking Pelé's record for the most goals for a single club."},
+  752:{d:"His first goal for Paris Saint-Germain: a one-two with Kylian Mbappé and a curling shot into the top corner past Ederson.", run:[[49,29],[45.5,23.8],[42.5,21]], pass:[39.5,15.8], passLast:1, S:[41.2,20.2], tgt:[-0.8,0.84], bow:0.18, h:0.3},
+  788:{d:"Argentina had lost their opener to Saudi Arabia and were goalless against Mexico when he took Ángel Di María's pass and drove a low left-footed shot from 25 metres into the bottom corner.", pass:[53,31], run:[[40,26],[38.2,25.2]], S:[38,25], tgt:[-0.9,0.08], bow:0.04, h:0.06},
+  789:{d:"In his 1,000th senior match, he finished low through a crowded penalty area from Nicolás Otamendi's pass to open the scoring against Australia.", pass:[44,14], S:[31.5,13], tgt:[0.82,0.08], bow:-0.03},
+  792:{d:"Sent Hugo Lloris the wrong way from the spot to open the scoring in the World Cup final in Lusail."},
+  793:{t:"Lusail, extra time", d:"Hugo Lloris saved from Lautaro Martínez and Messi forced the rebound over the line for 3–2. Kylian Mbappé's hat-trick took the final to penalties, which Argentina won 4–2.", pass:[30.5,1.4], passLabel:"Lautaro shot, saved", S:[33.4,2.8], tgt:[0.15,0.25]},
+  800:{d:"His 800th career goal: an 89th-minute free kick against Panama at the Monumental, in Argentina's first home game as world champions."},
+  808:{t:"Miami debut", d:"On his Inter Miami debut, a stoppage-time free kick into the top corner beat Cruz Azul 2–1.", S:[37,24.5], tgt:[-0.85,0.88], bow:0.22, h:0.75},
+  817:{d:"Opened the scoring in the Leagues Cup final with a shot from outside the area. Miami won on penalties for the club's first trophy."},
+  838:{d:"Diverted Enzo Fernández's shot into the net to seal a 2–0 Copa América semi-final win over Canada."},
+  866:{d:"A free kick that beat Porto 2–1 at the 2025 Club World Cup."},
+  900:{t:"Nine hundred", d:"Sergio Reguilón worked the ball to him on the edge of the box and he placed a left-footed shot past Brian Schwake after seven minutes. Only Cristiano Ronaldo had reached 900 before him. Miami went out of the Champions Cup on away goals.", pass:[22,19], run:[[33,14.5]], S:[33.6,13.6], tgt:[0.62,0.18], bow:0.03},
+  912:{d:"Rodrigo De Paul's pass split Algeria's midfield; Messi turned, drove forward and beat Luca Zidane from outside the area.", pass:[34,47], run:[[34.5,37],[33.6,29],[33.2,25.8]], S:[33.1,25], tgt:[0.78,0.22], bow:0.06, h:0.15},
+  913:{d:"Alexis Mac Allister's long-range shot was parried by Luca Zidane and Messi reacted first to turn in the rebound with his right foot.", pass:[33.5,1.4], passLabel:"Mac Allister shot, parried", S:[31,5.8], tgt:[-0.3,0.18]},
+  914:{t:"Level with Klose", d:"Nicolás González cut the ball back from the left and Messi swept it low into the bottom corner: his first World Cup hat-trick and a 16th World Cup goal, level with Miroslav Klose's record.", pass:[15,12], run:[[34.6,15.6]], S:[35,15.3], tgt:[-0.86,0.07], bow:0.06},
+  915:{t:"Record breaker", d:"Swept home a low finish before half-time against Austria: his 17th World Cup goal, one clear of Miroslav Klose as the tournament's all-time top scorer.", pass:[52,22], S:[32,11.5], tgt:[0.7,0.08]},
+  916:{d:"Added an 18th World Cup goal in the fifth minute of stoppage time, finishing in traffic inside the box.", S:[35.5,7.5], tgt:[-0.4,0.25]},
+  917:{d:"On as a substitute on the hour, he curled an 80th-minute free kick around the wall against Jordan. It made him the first player to score in seven consecutive World Cup matches.", S:[38.5,23.5], tgt:[-0.82,0.6], bow:0.24, h:0.6},
+  918:{d:"Lisandro Martínez picked out his run with a long ball over the Cape Verde defence; Messi controlled it and lifted his finish over Vozinha.", pass:[29,54], run:[[37,16.5],[36.3,13]], S:[36.2,12.2], tgt:[0.1,0.62], lob:1},
+  919:{t:"The last World Cup goal", d:"Four minutes after setting up Cristian Romero, he equalised at 2–2 against Egypt with a powerful finish inside the box; Enzo Fernández won it in stoppage time. It was his 21st and final World Cup goal.", pass:[58,21], S:[35,10.6], tgt:[0.55,0.45], h:0.2},
+  924:{d:"A low free kick that took a deflection off a Montréal defender before beating Thomas Gillier.", S:[31,19.5], tgt:[0.35,0.08], bow:0.1, h:0.1},
+  926:{d:"Completed the hat-trick with a left-footed chip over Thomas Gillier.", pass:[30,30], run:[[36,15],[36.2,13]], S:[36.2,12.6], tgt:[0,0.6], lob:1},
+  927:{d:"His fourth of the night, another free kick, in the sixth minute of stoppage time: his first four-goal game in MLS."},
+  929:{d:"Headed in Luis Suárez's cross to open the scoring in the Campeones Cup final against Cruz Azul: his 100th goal for Inter Miami.", pass:[14,19], S:[33.5,8], tgt:[-0.55,0.5]},
+  931:{d:"A free kick from a tight angle on the right that drew Miami level at Columbus, before the Crew won it in stoppage time.", S:[54.5,14.5], tgt:[0.85,0.75], bow:0.18, h:0.6},
+  932:{t:"Farewell", d:"In his farewell match for Argentina, at the Monumental, he scored a 71st-minute penalty: his 126th and last international goal, in his 208th cap."},
+  937:{d:"Set up Germán Berterame's equaliser, then scored the winner seven minutes from time to beat New England 2–1."}
+};
+const SIG_SET = new Set(Object.keys(SIG).map(Number));
+
+/* ------------------------------------------------------------------
+   Modeled paths for every other goal: seeded by the goal number so the
+   same goal always draws the same way.
+------------------------------------------------------------------- */
+function rng(seed){ let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const LEFT_LANE = /Alba|Neymar|Mbapp|Adriano|Nuno Mendes|Noah Allen|Rojo|Reguil|Bronckhorst|Abidal|Maxwell|Digne|Sylvinho|Nicolás González|Henry|Villa|Tello|Papu|Alexis|Casco|Ian Fray|Lucas/;
+const RIGHT_LANE = /Alves|Sergi Roberto|Montoya|Weigandt|Montiel|Molina|Hakimi|Mukiele|Di Mar|Dembél|Giuly|Rafinha|Aleix|Semedo|Malcom|Pedro|Lavezzi|Trincão|Allende|Segovia|Pavón/;
+const STRIKER = /Suárez|Eto'o|Ibrahimovi|Higua|Agüero|Lautaro|Tévez|Josef|Campana|Berterame|Bojan|Cruz|Alcácer|Braithwaite|Griezmann|Silvetti|Munir|Taylor/;
+function inBox(x, y){ return y < 16.5 && x > 13.84 && x < 54.16; }
+
+function model(g){
+  const R = rng(g.n * 7919 + 101);
+  const k = kindOf(g);
+  const sideF = g.b === "L" ? 1 : g.b === "R" ? -1 : (R() < 0.5 ? -1 : 1); // left-footers attack from the right channel
+  const sgn = () => (R() < 0.5 ? -1 : 1);
+  let S, run = [], pass = null, tgt, bow = 0, h = 0.1, lob = 0;
+  const foot = g.b === "L" ? 1 : g.b === "R" ? -1 : 0;
+  if (k === "PK"){
+    S = [34, 11]; tgt = [sgn() * (0.45 + R() * 0.45), 0.06 + R() * 0.55]; if (R() < 0.07) tgt[0] = 0; h = 0.12;
+  } else if (k === "FK"){
+    const d = 18.5 + R() * 11, a = (R() - 0.5) * 0.9 + sideF * 0.14;
+    S = [34 + d * Math.sin(a), d * Math.cos(a)];
+    if (inBox(S[0], S[1])) S[1] = 17 + R() * 2;
+    tgt = [(R() < 0.65 ? -sideF : sideF) * (0.58 + R() * 0.34), 0.5 + R() * 0.45];
+    bow = (foot || 1) * (0.14 + R() * 0.12); h = 0.65 + R() * 0.2;
+  } else if (k === "OB"){
+    const d = 17.5 + R() * 12, a = (R() - 0.5) * 1.15 + sideF * 0.26;
+    S = [clamp(34 + d * Math.sin(a), 4, 64), d * Math.cos(a)];
+    if (inBox(S[0], S[1])) S[1] = 16.8 + R() * 3;
+    tgt = [(R() < 0.6 ? -sideF : sideF) * (0.45 + R() * 0.47), R() * 0.85];
+    bow = (foot || 1) * (0.06 + R() * 0.14); h = 0.2 + R() * 0.15;
+  } else if (k === "HD"){
+    S = [34 + (R() - 0.5) * 11, 3.6 + R() * 7.4];
+    tgt = [sgn() * (0.15 + R() * 0.7), 0.15 + R() * 0.6]; h = 0.3;
+  } else if (g.b === "O"){
+    S = [34 + (R() - 0.5) * 7, 1.6 + R() * 4]; tgt = [(R() - 0.5) * 0.8, 0.1 + R() * 0.3];
+  } else {
+    const y = 3.6 + Math.pow(R(), 1.15) * 12.4;
+    S = [clamp(34 + sideF * R() * 6 + (R() - 0.5) * 14, 15.5, 52.5), y];
+    tgt = [sgn() * (0.2 + R() * 0.72), Math.pow(R(), 1.6) * 0.7];
+    bow = foot * (0.01 + R() * 0.04); h = 0.1;
+  }
+  // final ball
+  if (g.a && k !== "PK" && k !== "FK"){
+    let P;
+    if (LEFT_LANE.test(g.a)) P = [6 + R() * 12, 8 + R() * 22];
+    else if (RIGHT_LANE.test(g.a)) P = [50 + R() * 12, 8 + R() * 22];
+    else if (STRIKER.test(g.a)) P = [24 + R() * 20, 11 + R() * 14];
+    else P = [24 + R() * 20, 22 + R() * 16];
+    if (k === "HD" || g.b === "O"){ pass = P; }
+    else {
+      // Messi receives a few metres before the shot, then carries it in
+      const dx = P[0] - S[0], dy = P[1] - S[1], L = Math.hypot(dx, dy) || 1;
+      const back = 1.5 + R() * (k === "OB" ? 5 : 4);
+      const recv = [clamp(S[0] + dx / L * back + (R() - 0.5) * 2, 2, 66), Math.max(S[1] + dy / L * back, S[1] + 0.8)];
+      pass = P; run = [recv];
+    }
+  } else if (k === "IB" || k === "OB"){
+    // no assist: a carry of 6 to 16 metres
+    const len = 6 + R() * 10, ang = (R() - 0.5) * 1.4 + sideF * 0.45;
+    const st = [clamp(S[0] + Math.sin(ang) * len, 3, 65), S[1] + Math.cos(ang) * len];
+    const mid = [(st[0] + S[0]) / 2 + (R() - 0.5) * 3, (st[1] + S[1]) / 2];
+    run = [st, mid];
+  }
+  return {S, run, pass, tgt, bow, h, lob, k};
+}
+
+function geom(g){
+  const sig = SIG[g.n];
+  if (sig && sig.S){
+    return {S:sig.S, run:sig.run || [], pass:sig.pass || null, passLabel:sig.passLabel, passLast:!!sig.passLast,
+      tgt:sig.tgt, bow:sig.bow || 0, h:sig.h != null ? sig.h : (sig.lob ? 0.9 : kindOf(g) === "FK" ? 0.7 : 0.12),
+      lob:!!sig.lob, k:kindOf(g), recon:true};
+  }
+  const m = model(g); m.recon = false; return m;
+}
+
+/* ------------------------------------------------------------------
+   Words for each goal
+------------------------------------------------------------------- */
+const ARTICLE = {"Netherlands":"the Netherlands","United Arab Emirates":"the United Arab Emirates","USA":"the United States"};
+const oppName = o => ARTICLE[o] || o;
+function minutePhrase(m){
+  if (m.includes("+")){
+    const [a, b] = m.split("+").map(Number);
+    const which = a === 45 ? "first-half" : a === 90 ? "second-half" : a === 105 ? "extra-time" : "";
+    return `in the ${ordW(b)} minute of ${which ? which + " " : ""}stoppage time`;
+  }
+  const v = Number(m);
+  return v > 90 ? `in the ${ord(v)} minute, in extra time` : `in the ${ord(v)} minute`;
+}
+const ordW = n => (n <= 6 ? ORDW[n] : ord(n));
+function stageText(st){
+  if (!st) return "";
+  return ({Group:"group stage", Final:"final", "Semi-final":"semi-final", "Quarter-final":"quarter-final", "Round of 16":"round of 16", "Round of 32":"round of 32"}[st] || st);
+}
+function compText(g){
+  const st = stageText(g.st), c = g.comp;
+  let m;
+  if (c === "International friendly") return "an international friendly";
+  if ((m = /^World Cup qualifier \((\d{4})\)$/.exec(c))) return `a ${m[1]} World Cup qualifier`;
+  if (c === "MLS Cup Playoffs") return st ? `the MLS Cup Playoffs (${st})` : "the MLS Cup Playoffs";
+  if (["La Liga", "Ligue 1", "MLS"].includes(c)) return c;
+  return st ? `the ${c} ${st}` : `the ${c}`;
+}
+function action(g){
+  const k = kindOf(g), i = g.n % 3, f = g.b === "L" ? "left" : "right";
+  if (k === "PK") return ["Scored from the penalty spot", "Converted a penalty", "Beat the goalkeeper from the spot"][i];
+  if (k === "FK") return ["Scored directly from a free kick", "Curled a free kick past the goalkeeper", "Found the net from a direct free kick"][i];
+  if (k === "HD") return ["Scored with a header", "Headed in", "Nodded the ball in"][i];
+  if (g.b === "O") return "Bundled the ball in from close range";
+  if (k === "OB") return [`Struck a ${f}-footed shot from outside the area`, `Scored from distance with his ${f} foot`, `Beat the goalkeeper from outside the box with his ${f} foot`][i];
+  return [`Finished with his ${f} foot from inside the area`, `A ${f}-footed finish inside the box`, `Scored with his ${f} foot from inside the area`][i];
+}
+function genDesc(g){
+  const team = TEAM[g.team].name;
+  let s1 = action(g);
+  if (g.a) s1 += g.n % 2 ? `, set up by ${g.a}` : ` after a pass from ${g.a}`;
+  s1 += `, ${minutePhrase(g.m)}`;
+  if (g.af) s1 += `, to make it ${dash(g.af)}`;
+  s1 += ".";
+  const fs = dash(g.fs), opp = oppName(g.opp);
+  const verb = g.r === "W" ? `beat ${opp} ${fs}` : g.r === "D" ? `drew ${fs} with ${opp}` : `lost ${fs} to ${opp}`;
+  const where = g.ven ? `at ${g.ven}` : g.v === "H" ? "at home" : g.v === "A" ? "away" : "at a neutral venue";
+  let s2 = `${team} ${verb} ${where} in ${compText(g)}${g.fn ? ` (${g.fn})` : ""}.`;
+  let s3 = "";
+  if (g.mt === 2) s3 = g.mi === 1 ? "The first of his two goals in the game." : "His second of the game.";
+  else if (g.mt === 3) s3 = g.mi === 3 ? "It completed a hat-trick." : g.mi === 1 ? "The first of a hat-trick." : "The second of his hat-trick.";
+  else if (g.mt >= 4) s3 = g.mi === g.mt ? `His ${ORDW[g.mt]} goal of the night.` : `Goal ${WORDS[g.mi]} of ${WORDS[g.mt]} in the match.`;
+  if (g.wc) s3 += `${s3 ? " " : ""}World Cup goal No. ${g.wc}.`;
+  return [s1, s2, s3].filter(Boolean).join(" ");
+}
+function title(g){
+  const sig = SIG[g.n];
+  return sig && sig.t ? sig.t : null;
+}
+
+/* ------------------------------------------------------------------
+   Header totals and year histogram
+------------------------------------------------------------------- */
+const totals = DATA.meta.totals;
+document.getElementById("bigTotal").textContent = DATA.meta.total;
+document.getElementById("totalTxt").textContent = DATA.meta.total;
+document.getElementById("thru").textContent = fmtDate(DATA.meta.through);
+document.getElementById("thru2").textContent = fmtDate(DATA.meta.through);
+document.getElementById("sigCount").textContent = SIG_SET.size;
+document.getElementById("reconCount").textContent = Object.values(SIG).filter(x => x.S).length;
+const maxT = Math.max(...Object.values(totals));
+document.getElementById("teamRows").innerHTML = TEAM_ORDER.map(t => `
+  <div class="trow" style="--tc:${TEAM[t].c}"><span class="tn"><i class="dot"></i>${TEAM[t].short || TEAM[t].name}</span>
+  <span class="ct">${totals[t]}</span><span class="track"><span class="fill" style="display:block;width:${(totals[t] / maxT * 100).toFixed(1)}%"></span></span></div>`).join("");
+
+const years = {};
+for (const g of G){ const y = +g.d.slice(0, 4); (years[y] ||= {total:0, BAR:0, ARG:0, PSG:0, MIA:0}); years[y].total++; years[y][g.team]++; }
+const yearKeys = Object.keys(years).map(Number).sort((a, b) => a - b);
+const maxY = Math.max(...yearKeys.map(y => years[y].total));
+const ybars = document.getElementById("ybars");
+ybars.style.gridTemplateColumns = `repeat(${yearKeys.length},minmax(34px,1fr))`;
+const BAR_MAX_PX = 104;
+ybars.innerHTML = yearKeys.map(y => {
+  const Y = years[y], hPx = Math.max(2, Y.total / maxY * BAR_MAX_PX);
+  const segs = TEAM_ORDER.filter(t => Y[t]).map(t => `<i style="--tc:${TEAM[t].c};height:${(Y[t] / Y.total * 100).toFixed(2)}%"></i>`).join("");
+  const split = TEAM_ORDER.filter(t => Y[t]).map(t => `${TEAM[t].name} ${Y[t]}`).join(", ");
+  return `<button class="ybar" type="button" data-y="${y}" aria-pressed="false" title="${y}: ${split}" aria-label="${y}: ${Y.total} goals (${split})">
+    <span class="cnt">${Y.total}</span><span class="stack" style="height:${hPx.toFixed(1)}px">${segs}</span><span class="yr">${y}</span></button>`;
+}).join("");
+
+/* ------------------------------------------------------------------
+   Filters and list
+------------------------------------------------------------------- */
+const state = {team:"ALL", kind:"ALL", foot:"ALL", sig:false, year:null, q:"", order:"asc", cur:1, view:"traj", auto:false};
+const kindCounts = {}; for (const g of G){ const k = kindOf(g); kindCounts[k] = (kindCounts[k] || 0) + 1; }
+function chipsHTML(items, key){
+  return items.map(([v, label, extra]) => `<button type="button" class="chip" data-k="${key}" data-v="${v}" aria-pressed="${state[key] === v}">${extra || ""}${label}</button>`).join("");
+}
+document.getElementById("teamChips").innerHTML = chipsHTML([["ALL","All teams"], ...TEAM_ORDER.map(t => [t, TEAM[t].short || TEAM[t].name, `<i class="dot" style="--tc:${TEAM[t].c}"></i>`])], "team");
+document.getElementById("kindChips").innerHTML = chipsHTML([["ALL","Any type"], ["IB","Inside box"], ["OB","Outside box"], ["FK","Free kick"], ["PK","Penalty"], ["HD","Header"], ["SIG","★ Signature"]], "kind");
+document.getElementById("footChips").innerHTML = chipsHTML([["ALL","Any foot"], ["L","Left foot"], ["R","Right foot"]], "foot");
+
+function matches(g){
+  if (state.team !== "ALL" && g.team !== state.team) return false;
+  if (state.kind === "SIG"){ if (!SIG_SET.has(g.n)) return false; }
+  else if (state.kind !== "ALL" && kindOf(g) !== state.kind) return false;
+  if (state.foot !== "ALL" && g.b !== state.foot) return false;
+  if (state.year && +g.d.slice(0, 4) !== state.year) return false;
+  if (state.q){
+    const hay = `${g.n} ${g.opp} ${g.comp} ${g.st || ""} ${g.a || ""} ${g.d.slice(0,4)} ${TEAM[g.team].name} ${g.ven || ""} ${fmtDate(g.d)}`.toLowerCase();
+    if (!state.q.split(/\s+/).every(w => hay.includes(w))) return false;
+  }
+  return true;
+}
+let view = [];
+const listEl = document.getElementById("list");
+function rowHTML(g){
+  const star = SIG_SET.has(g.n) ? `<span class="star" aria-label="Signature goal">★</span>` : "";
+  const comp = g.st ? `${g.comp} · ${g.st}` : g.comp;
+  return `<button type="button" class="row" role="listitem" data-n="${g.n}" style="--tc:${TEAM[g.team].c}" aria-current="${g.n === state.cur}">
+    <span class="no">${String(g.n).padStart(3, "0")}</span>
+    <span class="mid"><span class="m1">${star}${esc(g.opp)}<span class="sc">${dash(g.fs)}</span></span><span class="m2">${fmtDate(g.d)} · ${esc(comp)}</span></span>
+    <span class="rt"><span class="min">${g.m}'</span><span class="kd">${g.b === "H" ? "" : g.b + "·"}${KIND_SHORT[kindOf(g)]}</span></span></button>`;
+}
+function renderList(){
+  view = G.filter(matches);
+  if (state.order === "desc") view.reverse();
+  document.getElementById("resTxt").innerHTML = `<b>${view.length}</b> of ${G.length} goals`;
+  if (!view.length){ listEl.innerHTML = `<div class="empty">No goals match these filters. Try clearing the search or picking “All teams”.</div>`; return; }
+  let html = "", yr = null;
+  const yc = {}; for (const g of view){ const y = g.d.slice(0, 4); yc[y] = (yc[y] || 0) + 1; }
+  for (const g of view){
+    const y = g.d.slice(0, 4);
+    if (y !== yr){ yr = y; html += `<div class="ygrp" role="presentation"><b>${y}</b><span>${yc[y]} goal${yc[y] > 1 ? "s" : ""}</span></div>`; }
+    html += rowHTML(g);
+  }
+  listEl.innerHTML = html;
+  markCurrent(false);
+  if (state.view === "breakdown") drawBreakdown();
+}
+function markCurrent(scroll){
+  listEl.querySelectorAll('.row[aria-current="true"]').forEach(r => r.setAttribute("aria-current", "false"));
+  const r = listEl.querySelector(`.row[data-n="${state.cur}"]`);
+  if (!r) return;
+  r.setAttribute("aria-current", "true");
+  if (!scroll) return;
+  // scroll only the list panel, never the page
+  const lr = listEl.getBoundingClientRect(), rr = r.getBoundingClientRect(), sticky = 38;
+  if (rr.top < lr.top + sticky) listEl.scrollTop -= (lr.top + sticky - rr.top);
+  else if (rr.bottom > lr.bottom) listEl.scrollTop += (rr.bottom - lr.bottom);
+}
+document.querySelector(".filters").addEventListener("click", e => {
+  const c = e.target.closest(".chip"); if (!c) return;
+  state[c.dataset.k] = c.dataset.v;
+  c.parentElement.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === c));
+  renderList(); keepSelectionVisible();
+});
+let qT;
+document.getElementById("q").addEventListener("input", e => { clearTimeout(qT); qT = setTimeout(() => { state.q = e.target.value.trim().toLowerCase(); renderList(); }, 120); });
+document.getElementById("orderBtn").addEventListener("click", e => {
+  state.order = state.order === "asc" ? "desc" : "asc";
+  e.target.textContent = state.order === "asc" ? "Newest first" : "Oldest first";
+  renderList(); markCurrent(true);
+});
+document.getElementById("resetBtn").addEventListener("click", () => {
+  Object.assign(state, {team:"ALL", kind:"ALL", foot:"ALL", year:null, q:""});
+  document.getElementById("q").value = "";
+  document.querySelectorAll(".filters .chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.v === "ALL"));
+  syncYears(); renderList(); markCurrent(true);
+});
+ybars.addEventListener("click", e => {
+  const b = e.target.closest(".ybar"); if (!b) return;
+  const y = +b.dataset.y; state.year = state.year === y ? null : y;
+  syncYears(); renderList(); keepSelectionVisible();
+  if (state.year) document.getElementById("app").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"start"});
+});
+function syncYears(){
+  ybars.classList.toggle("has-sel", !!state.year);
+  ybars.querySelectorAll(".ybar").forEach(b => b.setAttribute("aria-pressed", +b.dataset.y === state.year));
+}
+function keepSelectionVisible(){
+  if (!view.length) return;
+  if (!view.some(g => g.n === state.cur)) select(view[0].n, {animate:true, scroll:true});
+  else markCurrent(true);
+}
+listEl.addEventListener("click", e => { const r = e.target.closest(".row"); if (r){ stopAuto(); select(+r.dataset.n, {animate:true}); } });
+
+/* ------------------------------------------------------------------
+   Pitch
+------------------------------------------------------------------- */
+const svg = document.getElementById("pitch");
+const NS = "http://www.w3.org/2000/svg";
+function pitchStatic(){
+  let s = `<defs>
+    <pattern id="net" width=".42" height=".42" patternUnits="userSpaceOnUse"><path d="M0 0L.42 .42M.42 0L0 .42" stroke="#f1eee0" stroke-opacity=".35" stroke-width=".045"/></pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111916" stop-opacity="0"/><stop offset="1" stop-color="#111916" stop-opacity="1"/></linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation=".35" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <radialGradient id="lamp" cx=".5" cy="0" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>`;
+  s += `<rect x="-4" y="-5.2" width="76" height="66.2" fill="#0f2419"/>`;
+  for (let i = 0; i < 12; i++){ const y = i * 5.5, h = Math.min(5.5, 61 - y); if (h > 0) s += `<rect x="0" y="${y}" width="68" height="${h}" fill="${i % 2 ? "var(--turf1)" : "var(--turf2)"}"/>`; }
+  s += `<rect x="0" y="0" width="68" height="61" fill="url(#lamp)"/>`;
+  s += `<g class="pl">
+    <path d="M0 61V0H68V61"/>
+    <rect x="13.84" y="0" width="40.32" height="16.5"/>
+    <rect x="24.84" y="0" width="18.32" height="5.5"/>
+    <path d="M26.69 16.5A9.15 9.15 0 0 0 41.31 16.5"/>
+    <path d="M0 52.5H68"/>
+    <circle cx="34" cy="52.5" r="9.15"/>
+    <path d="M1 0A1 1 0 0 1 0 1M67 0A1 1 0 0 0 68 1"/>
+  </g>
+  <circle class="pl-f" cx="34" cy="11" r=".24"/><circle class="pl-f" cx="34" cy="52.5" r=".26"/>
+  <rect x="30.34" y="-2.1" width="7.32" height="2.1" fill="url(#net)"/>
+  <path class="goalframe" d="M30.34 0V-2.1H37.66V0"/>
+  <rect x="-4" y="54.5" width="76" height="6.8" fill="url(#fade)"/>
+  <text class="lbl" x="66.6" y="51.6" text-anchor="end" opacity=".55">HALFWAY</text>
+  <text class="lbl" x="53.6" y="18" text-anchor="end" opacity=".55">16.5 m</text>`;
+  s += `<g id="bd" style="display:none"></g>`;
+  s += `<g id="tr">
+    <path id="pPass" class="pass"/>
+    <path id="pRun" class="run"/>
+    <g id="wall"></g>
+    <path id="pShotG" class="shotg"/>
+    <path id="pShot" class="shot"/>
+    <g id="asst" class="tok"><circle r=".7" fill="#dfe6df"/><text class="lbl" id="asstLbl" x="0" y="-1.3" text-anchor="middle"></text></g>
+    <g id="keeper" class="tok"><rect x="-1.1" y="-.42" width="2.2" height=".84" rx=".42" fill="#c8ccc4" fill-opacity=".8"/></g>
+    <circle id="origin" r="1.15" fill="none" stroke-width=".16"/>
+    <text id="minLbl" class="lbl min"></text>
+    <g id="p10" class="tok"><circle r="1.05"/><text fill="#0b110f">10</text></g>
+    <ellipse id="shadow" rx=".55" ry=".3" fill="#000" fill-opacity=".45"/>
+    <circle id="ball" r=".55" fill="#fff" stroke="#0b1a12" stroke-width=".12"/>
+    <circle id="ripple" r="0" fill="none" stroke="#fff" stroke-width=".18"/>
+  </g>`;
+  svg.innerHTML = s;
+}
+pitchStatic();
+const $ = id => document.getElementById(id);
+const el = {pass:$("pPass"), run:$("pRun"), shot:$("pShot"), shotG:$("pShotG"), wall:$("wall"), asst:$("asst"), asstLbl:$("asstLbl"), keeper:$("keeper"),
+  origin:$("origin"), minLbl:$("minLbl"), p10:$("p10"), shadow:$("shadow"), ball:$("ball"), ripple:$("ripple"), tr:$("tr"), bd:$("bd")};
+
+/* geometry helpers */
+const lerp = (a, b, t) => a + (b - a) * t;
+const P = (p) => `${p[0].toFixed(2)} ${p[1].toFixed(2)}`;
+function catmull(pts){
+  if (pts.length < 2) return "";
+  let d = `M${P(pts[0])}`;
+  for (let i = 0; i < pts.length - 1; i++){
+    const p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+    const c1 = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6];
+    const c2 = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6];
+    d += ` C${P(c1)} ${P(c2)} ${P(p2)}`;
+  }
+  return d;
+}
+function quadCtrl(A, B, bow){
+  const dx = B[0] - A[0], dy = B[1] - A[1], L = Math.hypot(dx, dy) || 1;
+  const left = [dy / L, -dx / L]; // shooter's left when facing from A to B
+  return [(A[0] + B[0]) / 2 + left[0] * bow * L, (A[1] + B[1]) / 2 + left[1] * bow * L];
+}
+const quadAt = (A, C, B, t) => [(1-t)*(1-t)*A[0] + 2*(1-t)*t*C[0] + t*t*B[0], (1-t)*(1-t)*A[1] + 2*(1-t)*t*C[1] + t*t*B[1]];
+const LIFT = 2.1; // screen metres per metre of ball height
+
+function build(g){
+  const gm = geom(g);
+  const S = gm.S;
+  const runPts = gm.run.length ? (gm.passLast ? [...gm.run] : [...gm.run, S]) : [];
+  const recv = gm.passLast ? S : (runPts[0] || S);
+  const E = [34 + gm.tgt[0] * 3.42, -1.05];
+  const C = quadCtrl(S, E, gm.bow);
+  const shotLen = Math.hypot(E[0] - S[0], E[1] - S[1]);
+  const endH = gm.tgt[1] * 2.44;
+  const hPeak = gm.lob ? Math.max(gm.h, 0.9) * 3.4 : gm.h * 2.6 * Math.min(1, shotLen / 18);
+  const heightAt = t => hPeak * 4 * t * (1 - t) * (gm.lob ? 1 : 0.8) + endH * t * t;
+  const air = []; for (let i = 0; i <= 40; i++){ const t = i / 40, q = quadAt(S, C, E, t); air.push([q[0], q[1] - heightAt(t) * LIFT / 2.4]); }
+  let passGeom = null;
+  if (gm.pass){
+    const A = gm.pass, B = recv, L = Math.hypot(B[0] - A[0], B[1] - A[1]);
+    const lofted = L > 24 || gm.k === "HD";
+    passGeom = {A, B, C:quadCtrl(A, B, lofted ? 0.06 : 0.015), L, h:lofted ? Math.min(3.2, L / 9) : 0.25};
+  }
+  const runLen = runPts.length > 1 ? runPts.slice(1).reduce((s, p, i) => s + Math.hypot(p[0] - runPts[i][0], p[1] - runPts[i][1]), 0) : 0;
+  return {g, gm, S, E, C, air, heightAt, passGeom, runPts, runLen, recv};
+}
+
+function setPath(p, d){ p.setAttribute("d", d || ""); const L = d ? p.getTotalLength() : 0; p.style.strokeDasharray = ""; p.style.strokeDashoffset = ""; p.dataset.len = L; return L; }
+// solid shot lines grow with a dash offset
+function reveal(p, t){
+  const L = +p.dataset.len || 0; if (!L) return;
+  p.style.strokeDasharray = `${L} ${L}`; p.style.strokeDashoffset = ((1 - t) * L).toFixed(3);
+}
+// the dotted carry is redrawn from samples so its own dot pattern survives
+let runSamples = [];
+function sampleRun(){
+  runSamples = [];
+  const L = +el.run.dataset.len || 0; if (!L) return;
+  for (let i = 0; i <= 160; i++){ const q = el.run.getPointAtLength(L * i / 160); runSamples.push([q.x, q.y]); }
+}
+function runPointAt(t){
+  if (!runSamples.length) return null;
+  const f = clamp(t, 0, 1) * (runSamples.length - 1), i = Math.floor(f), r = f - i;
+  const a = runSamples[i], b = runSamples[Math.min(i + 1, runSamples.length - 1)];
+  return [lerp(a[0], b[0], r), lerp(a[1], b[1], r)];
+}
+function revealRun(t){
+  if (!runSamples.length) return;
+  el.run.style.opacity = t > 0 ? 1 : 0;
+  if (t >= 1){ el.run.setAttribute("d", el.run.dataset.full); return; }
+  const n = Math.max(1, Math.floor(t * (runSamples.length - 1)));
+  const pts = runSamples.slice(0, n + 1).map(P); const end = runPointAt(t); if (end) pts.push(P(end));
+  el.run.setAttribute("d", "M" + pts.join(" L"));
+}
+function place(node, x, y){ node.setAttribute("transform", `translate(${x.toFixed(2)} ${y.toFixed(2)})`); }
+
+let anim = null, current = null;
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+
+function drawGoal(g, animate){
+  const B = build(g);
+  current = B;
+  const tc = TEAM[g.team].c;
+  el.tr.style.setProperty("--tc", tc);
+  document.getElementById("pitchpane").style.setProperty("--tc", tc);
+  el.p10.querySelector("circle").setAttribute("fill", TEAM[g.team].hex);
+  el.origin.setAttribute("stroke", TEAM[g.team].hex);
+  // static parts
+  setPath(el.pass, B.passGeom ? `M${P(B.passGeom.A)} Q${P(B.passGeom.C)} ${P(B.passGeom.B)}` : "");
+  const runD = B.runPts.length > 1 ? catmull(B.runPts) : "";
+  el.run.dataset.full = runD; setPath(el.run, runD); sampleRun();
+  setPath(el.shotG, `M${P(B.S)} Q${P(B.C)} ${P(B.E)}`);
+  setPath(el.shot, "M" + B.air.map(P).join(" L"));
+  // free-kick wall
+  el.wall.innerHTML = "";
+  if (B.gm.k === "FK"){
+    const dx = 34 - B.S[0], dy = 0 - B.S[1], L = Math.hypot(dx, dy), u = [dx / L, dy / L], pp = [-u[1], u[0]];
+    const W = [B.S[0] + u[0] * 9.15, B.S[1] + u[1] * 9.15];
+    for (let i = 0; i < 4; i++){ const o = (i - 1.5) * 0.78; const c = document.createElementNS(NS, "circle"); c.setAttribute("cx", (W[0] + pp[0] * o).toFixed(2)); c.setAttribute("cy", (W[1] + pp[1] * o).toFixed(2)); c.setAttribute("r", ".42"); c.setAttribute("fill", "#c8ccc4"); c.setAttribute("fill-opacity", ".75"); c.setAttribute("stroke", "#0b1a12"); c.setAttribute("stroke-width", ".1"); el.wall.appendChild(c); }
+  }
+  // assister
+  if (B.passGeom){
+    place(el.asst, B.passGeom.A[0], B.passGeom.A[1]);
+    const sig = SIG[g.n];
+    const label = sig && sig.passLabel ? sig.passLabel : (g.a ? g.a.split(" ").slice(-1)[0] : "");
+    el.asstLbl.textContent = label;
+    el.asst.querySelector("circle").style.display = sig && sig.passLabel ? "none" : "";
+    el.asst.style.display = label ? "" : "none";
+  } else el.asst.style.display = "none";
+  // minute label beside the shot origin
+  const right = B.S[0] < 58;
+  el.minLbl.setAttribute("x", (B.S[0] + (right ? 1.6 : -1.6)).toFixed(2));
+  el.minLbl.setAttribute("y", (B.S[1] - 0.2).toFixed(2));
+  el.minLbl.setAttribute("text-anchor", right ? "start" : "end");
+  el.minLbl.textContent = `${g.m}'`;
+  place(el.origin, B.S[0], B.S[1]);
+  updateMouth(g, B, 0);
+  if (anim) cancelAnimationFrame(anim.raf);
+  if (!animate || reduceMotion.matches){ frameAt(B, Infinity); finishMouth(B); return Promise.resolve(); }
+  return play(B);
+}
+
+function phases(B){
+  const ph = [];
+  const k = B.gm.k;
+  if (B.passGeom && !B.gm.passLast) ph.push({type:"pass", dur:clamp(B.passGeom.L / 26, 0.4, 1.15) * 1000});
+  if (B.runPts.length > 1) ph.push({type:"run", dur:clamp(B.runLen / 15, 0.45, 3.4) * 1000});
+  if (B.passGeom && B.gm.passLast) ph.push({type:"pass", dur:clamp(B.passGeom.L / 26, 0.4, 1.0) * 1000});
+  ph.push({type:"setup", dur:k === "FK" || k === "PK" ? 380 : 120});
+  ph.push({type:"shot", dur:(B.gm.lob || k === "FK" ? 1000 : clamp(Math.hypot(B.E[0] - B.S[0], B.E[1] - B.S[1]) / 30, 0.45, 0.9) * 1000)});
+  ph.push({type:"net", dur:650});
+  let t = 0; for (const p of ph){ p.t0 = t; t += p.dur; }
+  return {ph, total:t};
+}
+const ease = t => t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+const easeOut = t => 1 - Math.pow(1 - t, 2);
+
+function frameAt(B, ms){
+  const {ph, total} = phases(B);
+  const T = Math.min(ms, total);
+  const prog = type => { const p = ph.find(x => x.type === type); if (!p) return 1; return clamp((T - p.t0) / p.dur, 0, 1); };
+  const pPass = prog("pass"), pRun = prog("run"), pShot = prog("shot"), pNet = prog("net");
+  const passPh = ph.find(x => x.type === "pass"), runPh = ph.find(x => x.type === "run");
+  const runT = runPh ? (T < runPh.t0 ? 0 : ease(pRun)) : 1;
+  // paths
+  if (B.passGeom){
+    el.pass.style.opacity = passPh && T >= passPh.t0 ? 1 : 0;
+    el.pass.setAttribute("d", passSub(B, pPass));
+  }
+  if (B.runPts.length > 1) revealRun(runT);
+  reveal(el.shot, pShot); reveal(el.shotG, pShot);
+  // ball and player
+  let ballPos, hgt = 0, tokPos = B.passGeom && !B.gm.passLast ? B.recv : (B.runPts[0] || B.S);
+  if (passPh && !B.gm.passLast && pPass < 1){
+    const t = ease(pPass); ballPos = quadAt(B.passGeom.A, B.passGeom.C, B.passGeom.B, t); hgt = B.passGeom.h * 4 * t * (1 - t);
+  } else if (runPh && pRun < 1){
+    ballPos = runPointAt(runT) || B.S; tokPos = ballPos;
+  } else if (passPh && B.gm.passLast && pPass < 1){
+    const t = ease(pPass); ballPos = quadAt(B.passGeom.A, B.passGeom.C, B.passGeom.B, t); hgt = B.passGeom.h * 4 * t * (1 - t);
+    const r0 = B.runPts[B.runPts.length - 1]; tokPos = [lerp(r0[0], B.S[0], t), lerp(r0[1], B.S[1], t)];
+  } else if (pShot <= 0){
+    ballPos = B.S; tokPos = B.S;
+  } else {
+    const t = B.gm.lob || B.gm.k === "FK" ? pShot : easeOut(pShot);
+    ballPos = quadAt(B.S, B.C, B.E, t); hgt = B.heightAt(t); tokPos = B.S;
+  }
+  if (pShot > 0 || T >= total) tokPos = B.S;
+  const lift = hgt * LIFT / 2.4;
+  place(el.p10, tokPos[0] + (pShot > 0 ? -0.9 : -0.2), tokPos[1] + (pShot > 0 ? 1.3 : 0.9));
+  el.shadow.setAttribute("cx", ballPos[0].toFixed(2)); el.shadow.setAttribute("cy", (ballPos[1] + 0.15).toFixed(2));
+  el.shadow.setAttribute("rx", (0.55 - Math.min(0.25, hgt * 0.06)).toFixed(2));
+  el.ball.setAttribute("cx", ballPos[0].toFixed(2)); el.ball.setAttribute("cy", (ballPos[1] - lift).toFixed(2));
+  el.ball.setAttribute("r", (0.55 * (1 + Math.min(0.6, hgt * 0.12))).toFixed(2));
+  // keeper shuffles toward the shot, a beat late
+  const kx = 34 + (B.E[0] - 34) * 0.55 * easeOut(clamp((pShot - 0.35) / 0.65, 0, 1));
+  place(el.keeper, kx, 0.85);
+  // ripple
+  if (pNet > 0 && pNet < 1){ el.ripple.setAttribute("cx", B.E[0].toFixed(2)); el.ripple.setAttribute("cy", (B.E[1] - B.gm.tgt[1] * 0.8).toFixed(2)); el.ripple.setAttribute("r", (0.4 + pNet * 2.4).toFixed(2)); el.ripple.setAttribute("stroke-opacity", (1 - pNet).toFixed(2)); }
+  else el.ripple.setAttribute("r", 0);
+  el.origin.style.opacity = pShot > 0 || T >= total ? 1 : 0.0;
+  el.minLbl.style.opacity = pShot > 0 || T >= total ? 1 : 0;
+  updateMouth(B.g, B, pShot);
+  return T >= total;
+}
+function passSub(B, t){
+  const {A, C, B:E} = B.passGeom;
+  if (t >= 1) return `M${P(A)} Q${P(C)} ${P(E)}`;
+  const pts = []; for (let i = 0; i <= 24; i++){ const q = quadAt(A, C, E, ease(t) * i / 24); pts.push(P(q)); }
+  return "M" + pts.join(" L");
+}
+function play(B){
+  return new Promise(resolve => {
+    const t0 = performance.now();
+    anim = {raf:0};
+    const step = now => {
+      const done = frameAt(B, now - t0);
+      if (done){ finishMouth(B); anim = null; resolve(); return; }
+      anim.raf = requestAnimationFrame(step);
+    };
+    frameAt(B, 0);
+    anim.raf = requestAnimationFrame(step);
+  });
+}
+
+/* ------------------------------------------------------------------
+   Breakdown view: what kind of goals the current list holds
+------------------------------------------------------------------- */
+function drawBreakdown(){
+  const c = {IB:0, OB:0, FK:0, PK:0, HD:0}, body = {L:0, R:0, H:0, O:0};
+  for (const g of view){ c[kindOf(g)]++; body[g.b]++; }
+  const n = view.length || 1;
+  const pct = v => `${Math.round(v / n * 100)}%`;
+  const big = v => Math.min(7.5, 3.2 + Math.sqrt(v) * 0.3);
+  el.bd.innerHTML = `
+    <rect class="zone" x="3" y="17.6" width="62" height="17.4" rx=".8"/>
+    <rect class="zone" x="14.6" y=".8" width="38.8" height="15" rx=".6"/>
+    <circle class="zone" cx="34" cy="10.6" r="3" style="fill-opacity:.1"/>
+    <text class="znum" x="21" y="10.4" font-size="${big(c.IB)}">${c.IB}</text><text class="zlbl" x="21" y="12.7">Inside box</text><text class="zpct" x="21" y="14.5">${pct(c.IB)}</text>
+    <text class="znum" x="47" y="10.4" font-size="${big(c.HD)}">${c.HD}</text><text class="zlbl" x="47" y="12.7">Headers</text><text class="zpct" x="47" y="14.5">${pct(c.HD)}</text>
+    <text class="znum" x="34" y="11.6" font-size="2.6">${c.PK}</text><text class="zlbl" x="34" y="15.2">Penalties · ${pct(c.PK)}</text>
+    <text class="znum" x="20" y="28.4" font-size="${big(c.OB)}">${c.OB}</text><text class="zlbl" x="20" y="30.8">Outside box, open play</text><text class="zpct" x="20" y="32.6">${pct(c.OB)}</text>
+    <text class="znum" x="48" y="28.4" font-size="${big(c.FK)}">${c.FK}</text><text class="zlbl" x="48" y="30.8">Direct free kicks</text><text class="zpct" x="48" y="32.6">${pct(c.FK)}</text>
+    <text class="znum" x="34" y="40.6" font-size="4.6" fill-opacity=".9">${view.length}</text><text class="zlbl" x="34" y="42.6">goals in the current list</text>`;
+  const cols = {L:"var(--chalk)", R:"#9fb3a6", H:"#5f7a6b", O:"#3c5246"};
+  document.getElementById("bodysplit").innerHTML = `<span>Body part</span>
+    <span class="bar">${["L","R","H","O"].filter(k => body[k]).map(k => `<i style="width:${body[k] / n * 100}%;background:${cols[k]}" title="${FOOT[k]}: ${body[k]}"></i>`).join("")}</span>
+    <span class="keys">${["L","R","H","O"].map(k => `<span><span style="display:inline-block;width:8px;height:8px;border-radius:2px;background:${cols[k]};margin-right:5px"></span>${FOOT[k]} <b>${body[k]}</b></span>`).join("")}</span>`;
+}
+function setView(v){
+  state.view = v;
+  $("vTraj").setAttribute("aria-pressed", v === "traj");
+  $("vBd").setAttribute("aria-pressed", v === "breakdown");
+  $("pitchpane").classList.toggle("mode-breakdown", v === "breakdown");
+  el.tr.style.display = v === "traj" ? "" : "none";
+  el.bd.style.display = v === "breakdown" ? "" : "none";
+  if (v === "breakdown"){ stopAuto(); drawBreakdown(); }
+  else if (current) drawGoal(current.g, false);
+}
+$("vTraj").addEventListener("click", () => setView("traj"));
+$("vBd").addEventListener("click", () => setView("breakdown"));
+
+/* ------------------------------------------------------------------
+   Goal card
+------------------------------------------------------------------- */
+const card = document.getElementById("card");
+function mouthSVG(){
+  return `<svg viewBox="-0.7 -0.55 8.72 3.35" aria-hidden="true">
+    <rect x="0" y="0" width="7.32" height="2.44" fill="url(#net2)"/>
+    <defs><pattern id="net2" width=".24" height=".24" patternUnits="userSpaceOnUse"><path d="M0 0H.24M0 0V.24" stroke="#f1eee0" stroke-opacity=".22" stroke-width=".02"/></pattern></defs>
+    <path d="M-.6 2.44H7.92" stroke="#5c7266" stroke-width=".03"/>
+    <path d="M0 2.44V0H7.32V2.44" fill="none" stroke="#f1eee0" stroke-width=".09" stroke-linejoin="round"/>
+    <circle id="mRip" r="0" fill="none" stroke="#fff" stroke-width=".035"/>
+    <circle id="mBall" r=".13" fill="#fff" stroke="#0b1a12" stroke-width=".03" opacity="0"/>
+    <text x="0" y="2.72" font-family="JetBrains Mono, monospace" font-size=".17" fill="#8fa197">Left post</text>
+    <text x="7.32" y="2.72" text-anchor="end" font-family="JetBrains Mono, monospace" font-size=".17" fill="#8fa197">Right post</text>
+  </svg>`;
+}
+function mouthXY(B){ return [3.66 + B.gm.tgt[0] * 3.42, 2.44 - B.gm.tgt[1] * 2.3]; }
+function updateMouth(g, B, p){
+  const ball = document.getElementById("mBall"); if (!ball) return;
+  const [x, y] = mouthXY(B);
+  ball.setAttribute("cx", x.toFixed(3)); ball.setAttribute("cy", y.toFixed(3));
+  ball.setAttribute("opacity", p >= 1 ? 1 : 0);
+}
+function finishMouth(B){
+  const ball = document.getElementById("mBall"), rip = document.getElementById("mRip"); if (!ball) return;
+  const [x, y] = mouthXY(B);
+  ball.setAttribute("opacity", 1);
+  rip.setAttribute("cx", x.toFixed(3)); rip.setAttribute("cy", y.toFixed(3));
+  if (reduceMotion.matches) return;
+  const t0 = performance.now();
+  const step = now => { const t = clamp((now - t0) / 700, 0, 1); rip.setAttribute("r", (0.15 + t * 0.6).toFixed(3)); rip.setAttribute("stroke-opacity", (1 - t).toFixed(2)); if (t < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+function renderCard(g){
+  const B = current;
+  const T = TEAM[g.team];
+  const sig = SIG[g.n];
+  const tl = title(g);
+  const yearTotal = years[+g.d.slice(0, 4)].total;
+  const k = kindOf(g);
+  const tags = [];
+  if (sig) tags.push(`<span class="tag gold">★ Signature goal</span>`);
+  for (const m of g.ms || []) tags.push(`<span class="tag ms">${esc(m)}</span>`);
+  if (g.mt >= 3) tags.push(`<span class="tag">${g.mt === 3 ? "Hat-trick" : WORDS[g.mt][0].toUpperCase() + WORDS[g.mt].slice(1) + " goals"} in the match</span>`);
+  if (g.wc) tags.push(`<span class="tag">World Cup goal No. ${g.wc}</span>`);
+  if (g.st === "Final" || g.st === "MLS Cup final") tags.push(`<span class="tag">Cup final</span>`);
+  const minuteNum = parseInt(g.m, 10);
+  if (g.m.startsWith("90+") || minuteNum >= 88 && minuteNum <= 90) tags.push(`<span class="tag">Late goal</span>`);
+  if (minuteNum > 90 && !g.m.includes("+")) tags.push(`<span class="tag">Extra time</span>`);
+  const where = g.ven ? g.ven : g.v === "H" ? "Home" : g.v === "A" ? "Away" : "Neutral venue";
+  const comp = g.st ? `${g.comp} · ${g.st}` : g.comp;
+  const desc = sig && sig.d ? sig.d : genDesc(g);
+  const pathNote = B && B.gm.recon
+    ? "Path placed from match reports, so it is approximate."
+    : "Path modeled from the recorded goal type, foot and assist. A sketch, not tracking data.";
+  card.style.setProperty("--tc", T.c);
+  card.innerHTML = `
+    <div class="ctop"><span class="badge"><i class="dot"></i>${T.name}</span>${sig ? `<span class="sig">★ signature</span>` : `<span class="sig" style="color:var(--muted)">${ord(g.yn)} of ${yearTotal} in ${g.d.slice(0, 4)}</span>`}</div>
+    <div>
+      <div class="gnum"><small>Nº</small>${g.n}</div>
+    </div>
+    <div>
+      ${tl ? `<div class="gname">${esc(tl)}</div>` : ""}
+      <h2 class="gtitle">${esc(T.short || T.name)}<span class="sc">${dash(g.fs)}</span>${esc(g.opp)}</h2>
+      <div class="gmeta">${fmtDate(g.d)} · ${esc(comp)}${g.fn ? ` · ${esc(g.fn)}` : ""}</div>
+    </div>
+    <dl class="stats">
+      <div><dt>Minute</dt><dd class="mono">${g.m}'</dd></div>
+      <div><dt>Goal type</dt><dd>${KIND[k]}</dd></div>
+      <div><dt>Scored with</dt><dd>${FOOT[g.b]}</dd></div>
+      <div><dt>Assist</dt><dd title="${esc(g.a || "None")}">${esc(g.a || "None")}</dd></div>
+      <div><dt>${g.af ? "Score after" : "Result"}</dt><dd class="mono">${g.af ? g.af : (g.r === "W" ? "Won " : g.r === "D" ? "Drew " : "Lost ") + dash(g.fs)}</dd></div>
+      <div><dt>Venue</dt><dd title="${esc(where)}">${esc(where)}</dd></div>
+    </dl>
+    <p class="desc">${esc(desc)}</p>
+    ${tags.length ? `<div class="tags">${tags.join("")}</div>` : ""}
+    <div class="mouth"><h3>Where it went in · seen from the pitch</h3>${mouthSVG()}</div>
+    <div class="runs"><h3>Running count</h3>
+      <div class="r"><span>Career goal</span><span>${g.n} of ${G.length}</span></div>
+      <div class="r"><span>${esc(T.name)} goal</span><span>${g.tn} of ${totals[g.team]}</span></div>
+      <div class="r"><span>Goal of ${g.d.slice(0, 4)}</span><span>${g.yn} of ${yearTotal}</span></div>
+      ${g.mt > 1 ? `<div class="r"><span>In this match</span><span>${g.mi} of ${g.mt}</span></div>` : ""}
+    </div>
+    <p class="note">${pathNote}</p>
+    <div class="navrow">
+      <button class="btn" type="button" data-step="-1">← Previous</button>
+      <button class="btn" type="button" data-step="1">Next →</button>
+    </div>`;
+  if (B) updateMouth(g, B, 1);
+}
+card.addEventListener("click", e => { const b = e.target.closest("[data-step]"); if (b){ stopAuto(); step(+b.dataset.step); } });
+
+/* ------------------------------------------------------------------
+   Selection, stepping, auto-play, hash
+------------------------------------------------------------------- */
+function select(n, opt = {}){
+  const g = byN(n); if (!g) return;
+  state.cur = n;
+  const T = TEAM[g.team];
+  $("nowTxt").innerHTML = `<b>Nº ${n}</b> · ${esc(T.short || T.name)} ${dash(g.fs)} ${esc(g.opp)} · ${fmtDate(g.d)} · ${g.m}'`;
+  document.documentElement.style.setProperty("--tc", T.c);
+  const p = state.view === "traj" ? drawGoal(g, opt.animate) : (drawGoal(g, false), Promise.resolve());
+  if (state.view === "breakdown"){ el.tr.style.display = "none"; }
+  renderCard(g);
+  if (state.view === "traj" && (!opt.animate || reduceMotion.matches)) updateMouth(g, current, 1);
+  markCurrent(opt.scroll !== false);
+  try { history.replaceState(null, "", `#goal-${n}`); } catch (e) {}
+  return p;
+}
+function step(d){
+  if (!view.length) return;
+  let i = view.findIndex(g => g.n === state.cur);
+  if (i < 0) i = d > 0 ? -1 : view.length;
+  const j = i + d; if (j < 0 || j >= view.length) return false;
+  select(view[j].n, {animate:true});
+  return true;
+}
+$("prevBtn").addEventListener("click", () => { stopAuto(); step(-1); });
+$("nextBtn").addEventListener("click", () => { stopAuto(); step(1); });
+$("replayBtn").addEventListener("click", () => { stopAuto(); if (current) drawGoal(current.g, true); });
+let autoTimer = null;
+function stopAuto(){ state.auto = false; clearTimeout(autoTimer); $("autoBtn").setAttribute("aria-pressed", "false"); }
+async function runAuto(){
+  while (state.auto){
+    const i = view.findIndex(g => g.n === state.cur);
+    if (i < 0 || i >= view.length - 1){ stopAuto(); break; }
+    await select(view[i + 1].n, {animate:true});
+    await new Promise(r => { autoTimer = setTimeout(r, 1300); });
+  }
+}
+$("autoBtn").addEventListener("click", async () => {
+  if (state.auto){ stopAuto(); return; }
+  state.auto = true; $("autoBtn").setAttribute("aria-pressed", "true");
+  if (current) await drawGoal(current.g, true);
+  await new Promise(r => { autoTimer = setTimeout(r, 900); });
+  runAuto();
+});
+document.addEventListener("keydown", e => {
+  if (e.target.closest("input, textarea") || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === "ArrowRight"){ e.preventDefault(); stopAuto(); step(1); }
+  else if (e.key === "ArrowLeft"){ e.preventDefault(); stopAuto(); step(-1); }
+  else if (e.key === "r" || e.key === "R"){ stopAuto(); if (current && state.view === "traj") drawGoal(current.g, true); }
+});
+function fromHash(){
+  const m = /^#goal-(\d+)$/.exec(location.hash || "");
+  return m && byN(+m[1]) ? +m[1] : null;
+}
+window.addEventListener("hashchange", () => { const n = fromHash(); if (n && n !== state.cur){ stopAuto(); select(n, {animate:true}); } });
+
+renderList();
+const start = fromHash() || 1;
+select(start, {animate:false});
+if (!reduceMotion.matches) setTimeout(() => { if (state.cur === start && state.view === "traj") drawGoal(byN(start), true); }, 450);
+})();
+</script>
+</body>
+</html>
